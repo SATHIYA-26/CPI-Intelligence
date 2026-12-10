@@ -18,7 +18,7 @@ services:
       retries: 10
 
   neo4j:
-    image: neo4j:5-community
+    image: mirror.gcr.io/library/neo4j:5-community
     container_name: cpi-neo4j
     restart: unless-stopped
     environment:

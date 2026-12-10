@@ -2,7 +2,7 @@
 
 > **Positioning:** An evidence-aware, semantic-guided statistical retrieval engine that understands statistical meaning, retrieves exact MoSPI CPI observations, verifies that the evidence supports the answer, and knows when to clarify or abstain.
 
-**Last Updated:** Gate 2 Complete (Layer B Semantic Mappings & Validated CPI Ontology)  
+**Last Updated:** Gate 3 Complete (Live Neo4j Knowledge Graph Built & Verified Against PostgreSQL)  
 **Primary Engineering Focus:** Layer C — Information Retrieval (supported by Layer A Data Foundation and Layer B Semantic Layer)
 
 ---
@@ -130,8 +130,8 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
 | **Gate 0** | Repository Inspection & Plan | Repository inventory, data baseline, architecture reconciliation, `PROJECT_MASTER_REFERENCE.md`, `README.md` | **Done** |
 | **Gate 1** | Phase 1 & 2: Layer A (Data + PostgreSQL) | `.env.example`, `docker-compose.yml`, automated profiling (`reports/data_profile/`), data dictionary, PostgreSQL schema + migrations + ORM + lineage + stable IDs, loader + tests | **Done** *(verified on live PostgreSQL 16 + SQLite test engine)* |
 | **Gate 2** | Phase 3 & 4: Layer B (Standards + Ontology) | SKOS / RDF Data Cube / PROV-O / DCAT mappings, `ontology/cpi_ontology.yaml`, Pydantic validation, official aliases, semantic rules + tests | **Done** |
-| **Gate 3** | Phase 5: Neo4j Knowledge Graph | Idempotent graph loader, Cypher query repository, stable PostgreSQL ID links, cycle/integrity validation tests | **Next** |
-| **Gate 4** | Phase 6: Semantic Intelligence | Deterministic semantic resolution service, alias & hierarchy traversal, ambiguity detection, structured semantic context, Neo4j fallback | Pending |
+| **Gate 3** | Phase 5: Neo4j Knowledge Graph | Idempotent graph loader, Cypher query repository, stable PostgreSQL ID links, cycle/integrity validation tests | **Done** *(verified on live Neo4j 5 + PostgreSQL 16)* |
+| **Gate 4** | Phase 6: Semantic Intelligence | Deterministic semantic resolution service, alias & hierarchy traversal, ambiguity detection, structured semantic context, Neo4j fallback | **Next** |
 | **Gate 5** | Phase 7: Layer C Retrieval Engine | Typed query plans, allow-listed parameterized SQL retrieval functions, evidence bundles, uniqueness/null/provenance/release-status validators | Pending |
 | **Gate 6** | Phase 8: 5-Role LangGraph Workflow | Shared typed state, 5 coordinated nodes, conditional routing, bounded retries, observability traces, Ollama/deterministic fallback | Pending |
 | **Gate 7** | Phase 9: Evaluation & Guardrails | Manual query-plan & observation ground truth, Cases A–P guardrail tests, metrics calculator, `evaluation_report.json` & `.md` | Pending |
@@ -168,8 +168,17 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
 - **Custom CPI Ontology & Taxonomy:** [cpi_ontology.yaml](file:///D:/Internship-New-Venture/CPI-Intelligence/ontology/cpi_ontology.yaml) + source-generated [classifications_taxonomy.yaml](file:///D:/Internship-New-Venture/CPI-Intelligence/ontology/classifications_taxonomy.yaml) (`220` verified COICOP/headline concepts), validated at load time by [ontology_models.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/ontology_models.py).
 - **Alias & Ambiguity Guardrails:** Separates `37` unambiguous aliases from `11` ambiguous phrases (`"cpi value"`, `"food"`, `"food cpi"`, `"food prices"`, `"food inflation"`, `"tea"`, `"coffee"`, `"rice"`, `"wheat"`, `"sugar"`, `"milk"`) and enforces `10` formal semantic rules (distinct units for index vs. inflation, acyclic hierarchy, non-causal edges).
 
+---
+
+## 11. Neo4j Knowledge Graph & Semantic Resolution (Gate 3)
+
+- **Cypher Constraints & Queries:** [schema_and_queries.cypher](file:///D:/Internship-New-Venture/CPI-Intelligence/database/cypher/schema_and_queries.cypher)
+- **Graph Loader, Query Repository & Integrity Validator:** [graph.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/graph.py), [build_graph.py](file:///D:/Internship-New-Venture/CPI-Intelligence/scripts/build_graph.py), [knowledge_graph.md](file:///D:/Internship-New-Venture/CPI-Intelligence/docs/knowledge_graph.md)
+- **Boundary Enforcement:** `StatisticalObservation` nodes in Neo4j store only `observation_id`, `postgres_id`, `source_filename`, and release status — zero numerical `index_value` or `inflation_rate` values are duplicated into Neo4j.
+- **Gate 3 Status:** `neo4j 6.4.1` installed; `docker-compose.yml` uses `mirror.gcr.io/library/neo4j:5-community` (avoiding Docker Hub CloudFront CDN `EOF` drops). `python scripts/build_graph.py` built and verified `220` classifications, `37` aliases, `11` ambiguous terms, and `7,042` observation pointers (`0` cycles, `0` leaked numeric fields, `0` broken PostgreSQL links, `valid: True`). All `13/13` tests in `pytest -v` (including live Neo4j idempotency & traversal) passed.
+
 > **Pending Sections for Subsequent Gates:**
-> - **Section 11:** Neo4j Knowledge Graph & Semantic Resolution Service *(Gates 3–4)*
+> - **Section 12:** Layer C Retrieval Functions, Evidence Validator & LangGraph Workflow *(Gates 5–6)*
 > - **Section 11:** Neo4j Knowledge Graph & Semantic Resolution Service *(Gates 3–4)*
 > - **Section 12:** Layer C Retrieval Functions, Evidence Validator & LangGraph Workflow *(Gates 5–6)*
 > - **Section 13:** Ground Truth, Evaluation Metrics & Failure Analysis *(Gate 7)*
