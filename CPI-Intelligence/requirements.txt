@@ -12,6 +12,9 @@ alembic>=1.13.0
 psycopg2-binary>=2.9.9
 neo4j>=5.20.0
 
+# Agent Workflow (Layer C)
+langgraph>=0.2.0
+
 # Backend & Testing
 fastapi>=0.115.0
 uvicorn>=0.30.0

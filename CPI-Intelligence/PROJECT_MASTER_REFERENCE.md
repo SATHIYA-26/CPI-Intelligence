@@ -2,7 +2,7 @@
 
 > **Positioning:** An evidence-aware, semantic-guided statistical retrieval engine that understands statistical meaning, retrieves exact MoSPI CPI observations, verifies that the evidence supports the answer, and knows when to clarify or abstain.
 
-**Last Updated:** Gate 5 Complete (Layer C Retrieval Engine, Typed Query Planner & Evidence Validator)  
+**Last Updated:** Gate 6 Complete (Five-Role LangGraph Workflow, Bounded Retries & Qwen3/Deterministic Routing)  
 **Primary Engineering Focus:** Layer C — Information Retrieval (supported by Layer A Data Foundation and Layer B Semantic Layer)
 
 ---
@@ -133,8 +133,8 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
 | **Gate 3** | Phase 5: Neo4j Knowledge Graph | Idempotent graph loader, Cypher query repository, stable PostgreSQL ID links, cycle/integrity validation tests | **Done** *(verified on live Neo4j 5 + PostgreSQL 16)* |
 | **Gate 4** | Phase 6: Semantic Intelligence | Deterministic semantic resolution service, alias & hierarchy traversal, ambiguity detection, structured semantic context, Neo4j fallback | **Done** *(verified on live Neo4j 5 + fallback tests)* |
 | **Gate 5** | Phase 7: Layer C Retrieval Engine | Typed query plans, allow-listed parameterized SQL retrieval functions, evidence bundles, uniqueness/null/provenance/release-status validators | **Done** *(verified on live PostgreSQL 16 + SQLite test engine)* |
-| **Gate 6** | Phase 8: 5-Role LangGraph Workflow | Shared typed state, 5 coordinated nodes, conditional routing, bounded retries, observability traces, Ollama/deterministic fallback | **Next** |
-| **Gate 7** | Phase 9: Evaluation & Guardrails | Manual query-plan & observation ground truth, Cases A–P guardrail tests, metrics calculator, `evaluation_report.json` & `.md` | Pending |
+| **Gate 6** | Phase 8: 5-Role LangGraph Workflow | Shared typed state, 5 coordinated nodes, conditional routing, bounded retries, observability traces, Ollama/deterministic fallback | **Done** *(verified on live PostgreSQL 16 + Neo4j 5; Ollama fallback tested)* |
+| **Gate 7** | Phase 9: Evaluation & Guardrails | Manual query-plan & observation ground truth, Cases A–P guardrail tests, metrics calculator, `evaluation_report.json` & `.md` | **Next** |
 | **Gate 8** | Phase 10 & 11: FastAPI + React UI | Versioned REST endpoints (`/api/v1/*`), responsive React + TypeScript + Tailwind + Recharts UI (Overview, Ask CPI, Explore, Trends, Compare, About Data), Vitest + API tests | Pending |
 | **Gate 9** | Phase 12: Integration & Readiness | Full end-to-end verification, final `PROJECT_MASTER_REFERENCE.md` update, demo & deployment verification | Pending |
 
@@ -187,8 +187,10 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
 - **Parameterized SQL Retrieval:** [retrieval.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/retrieval.py) exposes `9` allow-listed parameterized SQLAlchemy queries (`get_cpi_observation`, `get_cpi_by_geography`, `get_cpi_by_category`, `get_cpi_by_sector`, `get_historical_cpi`, `compare_cpi_periods`, `get_cpi_trend`, `get_available_periods`, `get_available_categories`), never allowing raw LLM SQL.
 - **Deterministic Query Planner & Evidence Validator:** [query_planner.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/query_planner.py) and [validation.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/validation.py) enforce measure/unit alignment, null-not-zero rules, filter fidelity, identical duplicate deduplication vs. conflicting duplicate rejection, multi-sector clarification, partial comparison flagging, and `TOOL_ERROR` vs. `NO_DATA` separation. Documented in [retrieval.md](file:///D:/Internship-New-Venture/CPI-Intelligence/docs/retrieval.md).
 
+- **Five-Role LangGraph Workflow (Gate 6):** Implemented in [llm_client.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/llm_client.py), [agents.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/agents.py), and [workflow.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/workflow.py), and documented in [workflow.md](file:///D:/Internship-New-Venture/CPI-Intelligence/docs/workflow.md). `CPIWorkflowRunner` orchestrates Question Understanding (`deterministic`, `qwen3_assisted`, `qwen3_schema` with timeout fallback), Semantic Reasoning (Neo4j + fallback), Query Planning, Retrieval & Evidence Validation (bounded `max_retries=1` only on `TOOL_ERROR`), and strictly evidence-grounded Answer Generation with per-node latency/status traces.
+
 > **Pending Sections for Subsequent Gates:**
-> - **Section 13:** Five-Role LangGraph Workflow, Ground Truth & Evaluation *(Gates 6–7)*
+> - **Section 13:** Ground Truth, Evaluation Metrics & Failure Analysis *(Gate 7)*
 > - **Section 11:** Neo4j Knowledge Graph & Semantic Resolution Service *(Gates 3–4)*
 > - **Section 12:** Layer C Retrieval Functions, Evidence Validator & LangGraph Workflow *(Gates 5–6)*
 > - **Section 13:** Ground Truth, Evaluation Metrics & Failure Analysis *(Gate 7)*
