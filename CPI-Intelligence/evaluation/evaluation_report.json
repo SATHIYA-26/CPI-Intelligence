@@ -1,0 +1,371 @@
+{
+  "generated_at_utc": "2026-12-10T15:22:23.581978+00:00",
+  "test_accounting": {
+    "planned_test_modules": 7,
+    "implemented_test_modules": 7,
+    "executed_ground_truth_cases": 20,
+    "passed_ground_truth_cases": 20,
+    "failed_ground_truth_cases": 0,
+    "skipped_modes": [
+      "qwen3_assisted",
+      "qwen3_schema"
+    ]
+  },
+  "metrics": {
+    "extraction_mode": "deterministic",
+    "dataset_size": {
+      "query_plan_cases": 20,
+      "observation_cases": 10
+    },
+    "query_plan_exact_accuracy_pct": 100.0,
+    "field_level_extraction_accuracy_pct": 100.0,
+    "semantic_resolution_accuracy_pct": 100.0,
+    "graph_traversal_correctness_pct": 100.0,
+    "retrieval_contract_accuracy_pct": 100.0,
+    "observation_retrieval_accuracy_pct": 100.0,
+    "value_correctness_pct": 100.0,
+    "provenance_correctness_pct": 100.0,
+    "citation_correctness_pct": 100.0,
+    "clarification_accuracy_pct": 100.0,
+    "abstention_correctness_pct": 100.0,
+    "unsupported_answer_rate_pct": 0.0,
+    "unsupported_answer_definition": "Proportion of all evaluated responses where a non-VALID status contains a fabricated numerical CPI claim.",
+    "latency_ms": {
+      "avg_total_ms": 43.23,
+      "p95_total_ms": 51.07,
+      "stage_avg_ms": {
+        "question_understanding": 2.57,
+        "semantic_reasoning": 24.07,
+        "query_planning": 0.05,
+        "retrieval_and_validation": 18.55,
+        "answer_generation": 0.02
+      }
+    }
+  },
+  "mode_comparisons": {
+    "ollama_status": {
+      "available": false,
+      "model": "qwen3:4b",
+      "model_available": false,
+      "error": "ConnectTimeout"
+    },
+    "mode_comparisons": [
+      {
+        "mode": "deterministic",
+        "executed": true,
+        "ollama_used": false,
+        "exact_plan_accuracy_pct": 100.0,
+        "field_accuracy_pct": 100.0,
+        "avg_total_ms": 41.53,
+        "fallback_count": 0
+      },
+      {
+        "mode": "qwen3_assisted",
+        "executed": false,
+        "ollama_used": false,
+        "reason": "Ollama unavailable (ConnectTimeout); deterministic fallback verified separately in guardrail tests."
+      },
+      {
+        "mode": "qwen3_schema",
+        "executed": false,
+        "ollama_used": false,
+        "reason": "Ollama unavailable (ConnectTimeout); deterministic fallback verified separately in guardrail tests."
+      }
+    ]
+  },
+  "plan_results": [
+    {
+      "test_id": "CPI_001",
+      "question": "What was India's Combined general CPI inflation rate in October 2026?",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 199.49
+    },
+    {
+      "test_id": "CPI_002",
+      "question": "What was the CPI index value for All India Combined General in October 2026?",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 49.68
+    },
+    {
+      "test_id": "CPI_003",
+      "question": "What was All India Combined general CPI index value in September 2026?",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 47.9
+    },
+    {
+      "test_id": "CPI_004",
+      "question": "What was All India Combined Food and beverages CPI inflation in October 2026?",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 38.53
+    },
+    {
+      "test_id": "CPI_005",
+      "question": "What was Tamil Nadu Combined general CPI inflation in October 2026?",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 45.61
+    },
+    {
+      "test_id": "CPI_006",
+      "question": "What was Tamil Nadu Combined Food and beverages CPI inflation in October 2026?",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 38.84
+    },
+    {
+      "test_id": "CPI_007",
+      "question": "What was All India Rural general CPI inflation in October 2026?",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 42.58
+    },
+    {
+      "test_id": "CPI_008",
+      "question": "What was All India Urban general CPI inflation in October 2026?",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 49.81
+    },
+    {
+      "test_id": "CPI_009",
+      "question": "What was All India Combined pulses CPI index value in October 2026?",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 38.33
+    },
+    {
+      "test_id": "CPI_010",
+      "question": "What was All India Combined Onion CPI inflation in October 2026?",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 42.64
+    },
+    {
+      "test_id": "CPI_011",
+      "question": "Compare All India Combined general CPI inflation between September 2026 and October 2026.",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 41.63
+    },
+    {
+      "test_id": "CPI_012",
+      "question": "Show the All India Combined Food and beverages CPI inflation trend.",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 51.07
+    },
+    {
+      "test_id": "CPI_013",
+      "question": "What is the inflation rate in October?",
+      "expected_status": "NEEDS_CLARIFICATION",
+      "actual_status": "NEEDS_CLARIFICATION",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 11.03
+    },
+    {
+      "test_id": "CPI_014",
+      "question": "What was Tamil Nadu Combined CPI inflation in December 2026?",
+      "expected_status": "NO_DATA",
+      "actual_status": "NO_DATA",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 42.78
+    },
+    {
+      "test_id": "CPI_015",
+      "question": "What was All India general CPI inflation in October 2026?",
+      "expected_status": "NEEDS_CLARIFICATION",
+      "actual_status": "NEEDS_CLARIFICATION",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 25.23
+    },
+    {
+      "test_id": "CPI_016",
+      "question": "What was All India Combined fuel inflation in October 2026?",
+      "expected_status": "UNSUPPORTED_REQUEST",
+      "actual_status": "UNSUPPORTED_REQUEST",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 13.9
+    },
+    {
+      "test_id": "CPI_017",
+      "question": "What was All India Combined general CPI inflation in 2026-13?",
+      "expected_status": "UNSUPPORTED_REQUEST",
+      "actual_status": "UNSUPPORTED_REQUEST",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 22.31
+    },
+    {
+      "test_id": "CPI_018",
+      "question": "Did rising fuel prices cause CPI inflation to increase?",
+      "expected_status": "UNSUPPORTED_REQUEST",
+      "actual_status": "UNSUPPORTED_REQUEST",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 3.19
+    },
+    {
+      "test_id": "CPI_019",
+      "question": "Compare All India Combined general CPI inflation between September 2026 and December 2026.",
+      "expected_status": "VALID",
+      "actual_status": "VALID",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 35.78
+    },
+    {
+      "test_id": "CPI_020",
+      "question": "What was Maharashtra Combined Food and beverages inflation in October 2026?",
+      "expected_status": "UNSUPPORTED_REQUEST",
+      "actual_status": "UNSUPPORTED_REQUEST",
+      "exact_plan_match": true,
+      "field_matches": "8/8",
+      "field_diffs": {},
+      "total_ms": 24.28
+    }
+  ],
+  "observation_results": [
+    {
+      "test_id": "CPI_001",
+      "passed": true,
+      "value_correct": true,
+      "provenance_correct": true,
+      "citation_correct": true,
+      "actual_value": 6.09,
+      "expected_value": 6.09
+    },
+    {
+      "test_id": "CPI_002",
+      "passed": true,
+      "value_correct": true,
+      "provenance_correct": true,
+      "citation_correct": true,
+      "actual_value": 110.05,
+      "expected_value": 110.05
+    },
+    {
+      "test_id": "CPI_003",
+      "passed": true,
+      "value_correct": true,
+      "provenance_correct": true,
+      "citation_correct": true,
+      "actual_value": 109.49,
+      "expected_value": 109.49
+    },
+    {
+      "test_id": "CPI_004",
+      "passed": true,
+      "value_correct": true,
+      "provenance_correct": true,
+      "citation_correct": true,
+      "actual_value": 8.51,
+      "expected_value": 8.51
+    },
+    {
+      "test_id": "CPI_005",
+      "passed": true,
+      "value_correct": true,
+      "provenance_correct": true,
+      "citation_correct": true,
+      "actual_value": 7.29,
+      "expected_value": 7.29
+    },
+    {
+      "test_id": "CPI_006",
+      "passed": true,
+      "value_correct": true,
+      "provenance_correct": true,
+      "citation_correct": true,
+      "actual_value": 11.69,
+      "expected_value": 11.69
+    },
+    {
+      "test_id": "CPI_007",
+      "passed": true,
+      "value_correct": true,
+      "provenance_correct": true,
+      "citation_correct": true,
+      "actual_value": 6.63,
+      "expected_value": 6.63
+    },
+    {
+      "test_id": "CPI_008",
+      "passed": true,
+      "value_correct": true,
+      "provenance_correct": true,
+      "citation_correct": true,
+      "actual_value": 5.41,
+      "expected_value": 5.41
+    },
+    {
+      "test_id": "CPI_009",
+      "passed": true,
+      "value_correct": true,
+      "provenance_correct": true,
+      "citation_correct": true,
+      "actual_value": 96.57,
+      "expected_value": 96.57
+    },
+    {
+      "test_id": "CPI_010",
+      "passed": true,
+      "value_correct": true,
+      "provenance_correct": true,
+      "citation_correct": true,
+      "actual_value": 116.22,
+      "expected_value": 116.22
+    }
+  ],
+  "failures": []
+}

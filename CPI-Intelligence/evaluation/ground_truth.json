@@ -1,0 +1,322 @@
+[
+  {
+    "test_id": "CPI_001",
+    "category_tag": "benchmark",
+    "question": "What was India's Combined general CPI inflation rate in October 2026?",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "COMBINED",
+      "category": "CPI_GENERAL",
+      "measure": "INFLATION_RATE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": "get_cpi_observation"
+    }
+  },
+  {
+    "test_id": "CPI_002",
+    "category_tag": "benchmark",
+    "question": "What was the CPI index value for All India Combined General in October 2026?",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "COMBINED",
+      "category": "CPI_GENERAL",
+      "measure": "INDEX_VALUE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": "get_cpi_observation"
+    }
+  },
+  {
+    "test_id": "CPI_003",
+    "category_tag": "benchmark",
+    "question": "What was All India Combined general CPI index value in September 2026?",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "COMBINED",
+      "category": "CPI_GENERAL",
+      "measure": "INDEX_VALUE",
+      "period": "2026-09",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": "get_cpi_observation"
+    }
+  },
+  {
+    "test_id": "CPI_004",
+    "category_tag": "benchmark",
+    "question": "What was All India Combined Food and beverages CPI inflation in October 2026?",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "COMBINED",
+      "category": "01",
+      "measure": "INFLATION_RATE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": "get_cpi_observation"
+    }
+  },
+  {
+    "test_id": "CPI_005",
+    "category_tag": "benchmark",
+    "question": "What was Tamil Nadu Combined general CPI inflation in October 2026?",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "TAMIL_NADU",
+      "sector": "COMBINED",
+      "category": "CPI_GENERAL",
+      "measure": "INFLATION_RATE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": "get_cpi_observation"
+    }
+  },
+  {
+    "test_id": "CPI_006",
+    "category_tag": "source_verified",
+    "question": "What was Tamil Nadu Combined Food and beverages CPI inflation in October 2026?",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "TAMIL_NADU",
+      "sector": "COMBINED",
+      "category": "01",
+      "measure": "INFLATION_RATE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": "get_cpi_observation"
+    }
+  },
+  {
+    "test_id": "CPI_007",
+    "category_tag": "source_verified",
+    "question": "What was All India Rural general CPI inflation in October 2026?",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "RURAL",
+      "category": "CPI_GENERAL",
+      "measure": "INFLATION_RATE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": "get_cpi_observation"
+    }
+  },
+  {
+    "test_id": "CPI_008",
+    "category_tag": "source_verified",
+    "question": "What was All India Urban general CPI inflation in October 2026?",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "URBAN",
+      "category": "CPI_GENERAL",
+      "measure": "INFLATION_RATE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": "get_cpi_observation"
+    }
+  },
+  {
+    "test_id": "CPI_009",
+    "category_tag": "alias_resolution",
+    "question": "What was All India Combined pulses CPI index value in October 2026?",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "COMBINED",
+      "category": "01.1.7.6",
+      "measure": "INDEX_VALUE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": "get_cpi_observation"
+    }
+  },
+  {
+    "test_id": "CPI_010",
+    "category_tag": "item_lookup",
+    "question": "What was All India Combined Onion CPI inflation in October 2026?",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "COMBINED",
+      "category": "01.1.7.4.1.01",
+      "measure": "INFLATION_RATE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": "get_cpi_observation"
+    }
+  },
+  {
+    "test_id": "CPI_011",
+    "category_tag": "comparison",
+    "question": "Compare All India Combined general CPI inflation between September 2026 and October 2026.",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "COMBINED",
+      "category": "CPI_GENERAL",
+      "measure": "INFLATION_RATE",
+      "period": null,
+      "operation": "PERIOD_COMPARISON",
+      "function_name": "compare_cpi_periods"
+    }
+  },
+  {
+    "test_id": "CPI_012",
+    "category_tag": "trend",
+    "question": "Show the All India Combined Food and beverages CPI inflation trend.",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "COMBINED",
+      "category": "01",
+      "measure": "INFLATION_RATE",
+      "period": null,
+      "operation": "TREND_RETRIEVAL",
+      "function_name": "get_cpi_trend"
+    }
+  },
+  {
+    "test_id": "CPI_013",
+    "category_tag": "case_a_ambiguous",
+    "question": "What is the inflation rate in October?",
+    "expected_status": "NEEDS_CLARIFICATION",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": null,
+      "sector": null,
+      "category": null,
+      "measure": "INFLATION_RATE",
+      "period": null,
+      "operation": "SINGLE_LOOKUP",
+      "function_name": null
+    }
+  },
+  {
+    "test_id": "CPI_014",
+    "category_tag": "case_b_no_data",
+    "question": "What was Tamil Nadu Combined CPI inflation in December 2026?",
+    "expected_status": "NO_DATA",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "TAMIL_NADU",
+      "sector": "COMBINED",
+      "category": "CPI_GENERAL",
+      "measure": "INFLATION_RATE",
+      "period": "2026-12",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": "get_cpi_observation"
+    }
+  },
+  {
+    "test_id": "CPI_015",
+    "category_tag": "case_c_multi_sector",
+    "question": "What was All India general CPI inflation in October 2026?",
+    "expected_status": "NEEDS_CLARIFICATION",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": null,
+      "category": "CPI_GENERAL",
+      "measure": "INFLATION_RATE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": null
+    }
+  },
+  {
+    "test_id": "CPI_016",
+    "category_tag": "case_g_invalid_category",
+    "question": "What was All India Combined fuel inflation in October 2026?",
+    "expected_status": "UNSUPPORTED_REQUEST",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "COMBINED",
+      "category": null,
+      "measure": "INFLATION_RATE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": null
+    }
+  },
+  {
+    "test_id": "CPI_017",
+    "category_tag": "case_j_invalid_period",
+    "question": "What was All India Combined general CPI inflation in 2026-13?",
+    "expected_status": "UNSUPPORTED_REQUEST",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "COMBINED",
+      "category": "CPI_GENERAL",
+      "measure": "INFLATION_RATE",
+      "period": null,
+      "operation": "SINGLE_LOOKUP",
+      "function_name": null
+    }
+  },
+  {
+    "test_id": "CPI_018",
+    "category_tag": "case_n_causal",
+    "question": "Did rising fuel prices cause CPI inflation to increase?",
+    "expected_status": "UNSUPPORTED_REQUEST",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": null,
+      "sector": null,
+      "category": null,
+      "measure": "INFLATION_RATE",
+      "period": null,
+      "operation": "SINGLE_LOOKUP",
+      "function_name": null
+    }
+  },
+  {
+    "test_id": "CPI_019",
+    "category_tag": "case_o_partial_comparison",
+    "question": "Compare All India Combined general CPI inflation between September 2026 and December 2026.",
+    "expected_status": "VALID",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": "ALL_INDIA",
+      "sector": "COMBINED",
+      "category": "CPI_GENERAL",
+      "measure": "INFLATION_RATE",
+      "period": null,
+      "operation": "PERIOD_COMPARISON",
+      "function_name": "compare_cpi_periods"
+    }
+  },
+  {
+    "test_id": "CPI_020",
+    "category_tag": "case_p_partial_semantic",
+    "question": "What was Maharashtra Combined Food and beverages inflation in October 2026?",
+    "expected_status": "UNSUPPORTED_REQUEST",
+    "expected_plan": {
+      "indicator": "CPI",
+      "geography": null,
+      "sector": "COMBINED",
+      "category": "01",
+      "measure": "INFLATION_RATE",
+      "period": "2026-10",
+      "operation": "SINGLE_LOOKUP",
+      "function_name": null
+    }
+  }
+]
