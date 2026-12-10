@@ -1,0 +1,220 @@
+base_year,series,year,month,state,sector,division,group,class,sub_class,item,code,index,inflation,imputation
+2024,Current,2026,September,All India,Combined,Food and beverages,,,,,01,111.77,7.36,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,,,,01.1,112.17,7.74,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,,,,01.2,104.11,0.25,
+2024,Current,2026,September,All India,Combined,Food and beverages,Services for processing primary goods for food,,,,01.3,109.47,3.86,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,,,01.1.1,108.19,3.95,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen",,,01.1.2,110.24,8.71,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fish and other seafood,,,01.1.3,116.03,7.89,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",,,01.1.4,109.07,5.14,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,,,01.1.5,130.3,8.35,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,,,01.1.6,124.4,10.75,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",,,01.1.7,105.31,9.19,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",,,01.1.8,118.7,13.76,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,,,01.1.9,109.08,9.99,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Fruit and vegetable juices,,,01.2.1,104.58,1.62,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Coffee and coffee substitutes,,,01.2.2,119.33,0.96,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,"Tea, maté and other plant-derived products for infusion",,,01.2.3,105.19,-0.3,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Other beverages,,,01.2.9,100.39,-1.26,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Cocoa drinks,,,01.2.4,103.81,1.14,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Water,,,01.2.5,99.99,-0.09,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Soft drinks,,,01.2.6,100.43,0.17,
+2024,Current,2026,September,All India,Combined,Food and beverages,Services for processing primary goods for food,Services for processing primary goods for food,,,01.3.0,109.47,3.86,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,,01.1.1.1,110.1,6.44,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Flour of cereals,,01.1.1.2,108.25,1.92,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,,01.1.1.3,104.68,0.75,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,,01.1.1.4,105.9,1.74,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,"Macaroni, noodles, couscous and similar pasta products",,01.1.1.5,106.1,1.98,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Other milled cereal and grain products,,01.1.1.9,110.23,3.11,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",,01.1.2.2,110.24,8.71,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fish and other seafood,Fish and prawn,,01.1.3.1,116.03,7.89,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: liquid,,01.1.4.1,108.4,4.21,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: condensed/ powder,,01.1.4.3,104.13,1.72,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Cheese,,01.1.4.5,107.49,4.6,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products",,01.1.4.6,106.79,3.43,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,,01.1.4.7,114.11,9.82,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Eggs,,01.1.4.8,110.22,8.65,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Other dairy products,,01.1.4.9,105.74,3.38,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,,01.1.5.1,135.8,9.38,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Butter and other oils and fats derived from milk,,01.1.5.2,108.54,3.58,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Margarine and similar preparations,,01.1.5.3,127.39,4.41,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",,01.1.6.1,120.14,7.21,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Citrus fruits, fresh",,01.1.6.2,129.37,21.61,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",,01.1.6.3,119.8,18.11,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Berries, fresh",,01.1.6.4,129.03,9.0,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",,01.1.6.5,137.34,5.59,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",,01.1.6.7,138.72,10.54,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",,01.1.6.8,119.03,11.32,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",,01.1.7.1,134.47,0.54,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",,01.1.7.2,101.7,-2.7,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Green leguminous vegetables, fresh or chilled",,01.1.7.3,128.23,1.45,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",,01.1.7.4,118.13,45.24,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Tubers, plantains and cooking bananas, fresh or chilled",,01.1.7.5,70.59,-11.52,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,,01.1.7.6,93.8,4.68,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",,01.1.7.9,103.97,0.91,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,,01.1.8.1,134.7,27.95,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Jams, marmalades, fruit jellies, purées and pastes, and honey",,01.1.8.3,107.0,1.89,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Chocolate, cocoa and cocoa-based food products",,01.1.8.5,103.07,-0.15,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Ice, ice cream and sorbets",,01.1.8.6,102.04,-0.23,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Other sugar confectionery and desserts,,01.1.8.9,115.28,9.48,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,Ready-made food,,01.1.9.1,109.59,5.38,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,Baby food,,01.1.9.2,101.77,-2.31,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",,01.1.9.3,108.5,2.85,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",,01.1.9.4,109.64,13.4,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,Other food products n.e.c.,,01.1.9.9,108.18,3.21,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Fruit and vegetable juices,Fruit and vegetable juices,,01.2.1.0,104.58,1.62,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Coffee and coffee substitutes,Coffee: powder,,01.2.2.0,119.33,0.96,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,"Tea, maté and other plant-derived products for infusion",Tea: leaf,,01.2.3.0,105.19,-0.3,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Other beverages,Other beverages,,01.2.9.0,100.39,-1.26,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Cocoa drinks,Cocoa drinks,,01.2.4.0,103.81,1.14,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Water,Packaged water,,01.2.5.0,99.99,-0.09,
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Soft drinks,Soda drinks,,01.2.6.0,100.43,0.17,
+2024,Current,2026,September,All India,Combined,Food and beverages,Services for processing primary goods for food,Services for processing primary goods for food,Services for processing primary goods for food,,01.3.0.0,109.47,3.86,
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Rice,01.1.1.1.1.01,111.23,8.27,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Wheat,01.1.1.1.1.02,107.09,1.64,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Jowar and its products,01.1.1.1.1.03,111.44,14.46,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Ragi and its products,01.1.1.1.1.04,116.72,6.76,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Bajra and its products,01.1.1.1.1.05,107.46,1.66,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Maize and its products,01.1.1.1.1.06,106.04,0.37,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Small millets and its products,01.1.1.1.1.07,136.77,33.68,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Barley and its products,01.1.1.1.1.08,120.26,9.83,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Other cereals and products,01.1.1.1.1.09,106.12,7.79,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Other wheat products,01.1.1.1.1.10,110.05,2.49,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Rice PDS,01.1.1.1.1.11,106.52,0.45,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Wheat PDS,01.1.1.1.1.12,102.78,0.0,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Flour of cereals,Wheat atta,01.1.1.2.1.01,108.15,1.93,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Flour of cereals,Maida,01.1.1.2.1.02,109.95,1.8,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Flour of cereals,Wheat atta PDS,01.1.1.2.1.03,110.92,1.0,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,Biscuits,01.1.1.3.1.01,102.25,-1.25,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,"Chips , nachos, puffs, wafers, etc.",01.1.1.3.1.02,104.16,1.28,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,"Cake, pastry",01.1.1.3.1.03,108.52,3.88,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,Bread (bakery),01.1.1.3.1.04,110.24,3.74,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,Breakfast cereals,01.1.1.4.1.01,103.78,0.89,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,Muri,01.1.1.4.1.02,107.88,2.54,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,Other rice products,01.1.1.4.1.03,106.89,2.01,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,"Macaroni, noodles, couscous and similar pasta products",Noodles,01.1.1.5.1.01,106.06,1.92,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,"Macaroni, noodles, couscous and similar pasta products",Vermicelli (sewai),01.1.1.5.1.02,106.42,2.44,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Other milled cereal and grain products,"Suji, rawa",01.1.1.9.1.01,109.78,2.45,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Cereals and cereal products,Other milled cereal and grain products,Chidwa,01.1.1.9.1.02,110.71,3.82,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Chicken,01.1.2.2.1.01,107.68,8.4,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Goat meat/ mutton,01.1.2.2.1.02,112.73,8.34,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Beef/ buffalo meat,01.1.2.2.1.03,122.99,14.79,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Pork,01.1.2.2.1.04,106.73,0.92,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen","Others: birds, crab,oyster, etc.",01.1.2.2.1.05,122.05,10.31,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fish and other seafood,Fish and prawn,Fish and prawn,01.1.3.1.1.01,116.03,7.89,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: liquid,Milk: liquid,01.1.4.1.1.01,108.4,4.21,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: condensed/ powder,Milk: condensed/ powder,01.1.4.3.1.01,104.13,1.72,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Cheese,Paneer,01.1.4.5.1.01,107.55,4.66,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Cheese,Cheese,01.1.4.5.1.02,101.84,-0.38,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products","Curd, yogurt",01.1.4.6.1.01,107.72,4.01,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products",Butter milk,01.1.4.6.1.02,104.55,1.89,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products",Lassi,01.1.4.6.1.03,103.55,1.54,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,Tea: cups,01.1.4.7.1.01,113.3,10.06,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,Prepared sweets- milk based,01.1.4.7.1.02,115.22,9.33,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,Coffee: cups,01.1.4.7.1.03,116.83,10.14,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Eggs,Eggs,01.1.4.8.1.01,110.22,8.65,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Other dairy products,Other milk products,01.1.4.9.1.01,105.74,3.38,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Refined oil,01.1.5.1.1.01,138.84,15.0,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Mustard oil,01.1.5.1.1.02,134.69,7.31,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Groundnut oil,01.1.5.1.1.03,109.28,14.34,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Coconut oil,01.1.5.1.1.04,149.62,-29.51,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Edible oil,01.1.5.1.1.05,119.42,9.87,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Edible oil PDS,01.1.5.1.1.06,113.6,0.0,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Butter and other oils and fats derived from milk,Ghee,01.1.5.2.1.01,108.65,3.71,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Butter and other oils and fats derived from milk,Butter,01.1.5.2.1.02,106.68,1.6,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Oils and fats,Margarine and similar preparations,Vanaspati and margarine,01.1.5.3.1.01,127.39,4.41,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Banana,01.1.6.1.1.01,111.7,7.5,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Mango,01.1.6.1.1.02,111.89,9.97,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Green coconut,01.1.6.1.1.03,130.09,8.29,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Coconut,01.1.6.1.1.04,145.64,-3.99,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Papaya,01.1.6.1.1.05,118.69,12.11,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Guava,01.1.6.1.1.06,125.11,22.29,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Pineapple,01.1.6.1.1.07,111.3,9.27,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Fig: anjeer,01.1.6.1.1.08,110.85,-1.4,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Citrus fruits, fresh",Orange and sweet lime (mausami),01.1.6.2.1.01,141.39,12.1,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Citrus fruits, fresh",Lemon,01.1.6.2.1.02,116.68,36.41,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Apple,01.1.6.3.1.01,120.1,18.13,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Litchi,01.1.6.3.1.02,105.46,19.15,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Pears/ nashpati,01.1.6.3.1.03,116.11,16.69,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Apricot,01.1.6.3.1.04,115.08,6.99,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Berries, fresh",Berries,01.1.6.4.1.01,129.03,9.0,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Grapes,01.1.6.5.1.01,165.76,9.05,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Watermelon,01.1.6.5.1.02,117.27,1.4,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Kharbooza,01.1.6.5.1.03,118.8,-0.46,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Singara,01.1.6.5.1.04,155.86,19.56,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Other fresh fruits,01.1.6.5.1.05,113.45,3.64,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Dates,01.1.6.7.1.01,116.81,7.96,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Raisin (kishmish) and monacca,01.1.6.7.1.02,135.69,10.36,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Coconut: copra,01.1.6.7.1.03,184.62,14.55,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Other dry fruits,01.1.6.7.1.04,110.22,1.43,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",Groundnut,01.1.6.8.1.01,117.71,17.79,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",Cashew nut,01.1.6.8.1.02,119.83,4.0,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",Other nuts,01.1.6.8.1.03,120.25,9.05,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",Cauliflower,01.1.7.1.1.01,154.04,-2.88,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",Cabbage,01.1.7.1.1.02,115.12,5.58,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",Palak and other leafy vegetables,01.1.7.1.1.03,129.21,1.64,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Tomato,01.1.7.2.1.01,98.41,-8.62,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Lady's finger,01.1.7.2.1.02,89.42,-4.48,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Brinjal,01.1.7.2.1.03,114.71,2.21,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Green chillies,01.1.7.2.1.04,102.38,0.79,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled","Gourd, pumpkin",01.1.7.2.1.05,106.29,1.55,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Parwal/patal and Kundru,01.1.7.2.1.06,100.16,-0.87,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Green leguminous vegetables, fresh or chilled",Beans and Barbati,01.1.7.3.1.01,109.04,2.4,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Green leguminous vegetables, fresh or chilled",Peas,01.1.7.3.1.02,153.22,0.58,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Onion,01.1.7.4.1.01,142.91,108.13,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Garlic,01.1.7.4.1.02,81.01,54.62,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Carrot,01.1.7.4.1.03,123.68,2.64,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Radish,01.1.7.4.1.04,139.44,3.95,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Jackfruit,01.1.7.4.1.05,110.15,20.23,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Other vegetables,01.1.7.4.1.06,106.68,1.57,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Tubers, plantains and cooking bananas, fresh or chilled",Potato,01.1.7.5.1.01,70.59,-11.52,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,"Arhar, tur",01.1.7.6.1.01,81.31,8.19,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Moong,01.1.7.6.1.02,99.41,3.0,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Urd,01.1.7.6.1.03,100.65,9.03,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Masur,01.1.7.6.1.04,104.51,3.12,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Gram: split,01.1.7.6.1.05,101.04,1.41,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Gram: whole,01.1.7.6.1.06,100.88,1.51,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,"Peas, chickpeas",01.1.7.6.1.07,92.05,-7.61,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Other pulses,01.1.7.6.1.08,101.13,1.24,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Pulses PDS,01.1.7.6.1.09,107.26,5.16,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",Besan and Gram products,01.1.7.9.1.01,104.24,0.87,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",Pickles,01.1.7.9.1.02,104.8,1.04,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",Other pulse products,01.1.7.9.1.03,101.71,0.75,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,Sugar,01.1.8.1.1.01,136.24,29.79,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,Jaggery (gur),01.1.8.1.1.02,132.65,22.61,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,Sugar PDS,01.1.8.1.1.03,100.3,0.0,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Jams, marmalades, fruit jellies, purées and pastes, and honey",Jam/ jelly,01.1.8.3.1.01,108.64,1.74,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Jams, marmalades, fruit jellies, purées and pastes, and honey",Honey,01.1.8.3.1.02,105.44,2.04,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Chocolate, cocoa and cocoa-based food products","Chocolates, etc.",01.1.8.5.1.01,103.07,-0.15,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Ice, ice cream and sorbets",Ice-cream,01.1.8.6.1.01,102.04,-0.23,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Other sugar confectionery and desserts,Prepared sweets - non milk based,01.1.8.9.1.01,115.24,9.43,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Other sugar confectionery and desserts,"Candy, misri",01.1.8.9.1.02,117.26,11.54,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,Ready-made food,Other served processed food,01.1.9.1.1.01,112.74,7.82,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,Ready-made food,Other packaged processed food,01.1.9.1.1.02,104.34,1.27,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,Baby food,Baby food,01.1.9.2.1.01,101.77,-2.31,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",Salt,01.1.9.3.1.01,109.25,3.22,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",Sauce and Mayonnaise,01.1.9.3.1.02,103.51,0.31,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",Salt PDS,01.1.9.3.1.03,102.62,0.0,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Dry chillies,01.1.9.4.1.01,113.59,21.21,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Cumin (jeera),01.1.9.4.1.02,85.53,-1.26,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Coriander (dhania),01.1.9.4.1.03,124.4,19.03,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Ginger,01.1.9.4.1.04,109.81,62.85,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Turmeric,01.1.9.4.1.05,115.99,6.31,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Curry powder,01.1.9.4.1.06,106.75,3.47,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Black pepper,01.1.9.4.1.07,114.43,4.13,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Tamarind,01.1.9.4.1.08,125.05,7.18,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Oilseeds,01.1.9.4.1.09,112.73,6.75,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Poppy seeds,01.1.9.4.1.10,112.08,3.2,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Other spices,01.1.9.4.1.11,109.02,3.97,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,Other food products n.e.c.,"Papad, bhujia, namkeen, mixture and chanachur",01.1.9.9.1.01,108.53,3.43,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Food,Ready-made food and other food products,Other food products n.e.c.,Health supplements (probiotic tablet and drinks),01.1.9.9.1.02,103.88,0.46,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Fruit and vegetable juices,Fruit and vegetable juices,Fruit juice,01.2.1.0.1.01,104.58,1.62,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Coffee and coffee substitutes,Coffee: powder,Coffee: powder,01.2.2.0.1.01,119.33,0.96,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,"Tea, maté and other plant-derived products for infusion",Tea: leaf,Tea: leaf,01.2.3.0.1.01,105.19,-0.3,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Other beverages,Other beverages,Health drinks,01.2.9.0.1.02,102.27,-0.42,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Other beverages,Other beverages,Health supplements (protein powder),01.2.9.0.1.01,100.83,-1.78,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Other beverages,Other beverages,Other cold beverages,01.2.9.0.1.03,98.97,-1.72,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Cocoa drinks,Cocoa drinks,Beverages: cocoa and chocolate drink,01.2.4.0.1.01,103.81,1.14,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Water,Packaged water,Packaged water,01.2.5.0.1.01,99.99,-0.09,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Beverages,Soft drinks,Soda drinks,Soda drinks,01.2.6.0.1.01,100.43,0.17,N
+2024,Current,2026,September,All India,Combined,Food and beverages,Services for processing primary goods for food,Services for processing primary goods for food,Services for processing primary goods for food,Grinding/ husking charges,01.3.0.0.2.01,109.47,3.86,N

@@ -1,0 +1,433 @@
+base_year,series,year,month,state,sector,division,group,class,sub_class,item,code,index,inflation,imputation
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,,,,,01,114.41,11.69,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,,,,01.1,115.02,12.37,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,,,,01.2,104.33,0.61,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Services for processing primary goods for food,,,,01.3,110.88,6.01,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,,,01.1.1,111.9,9.46,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen",,,01.1.2,112.6,10.03,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fish and other seafood,,,01.1.3,116.29,6.19,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",,,01.1.4,112.89,9.74,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,,,01.1.5,131.35,14.38,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,,,01.1.6,125.5,10.8,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",,,01.1.7,109.38,22.67,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",,,01.1.8,110.13,4.29,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,,,01.1.9,117.57,14.62,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Fruit and vegetable juices,,,01.2.1,105.59,1.97,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Coffee and coffee substitutes,,,01.2.2,122.11,-1.14,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,"Tea, maté and other plant-derived products for infusion",,,01.2.3,101.18,0.08,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Other beverages,,,01.2.9,99.35,-1.41,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Cocoa drinks,,,01.2.4,100.0,0.42,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Water,,,01.2.5,99.56,0.06,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Soft drinks,,,01.2.6,100.88,1.0,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Services for processing primary goods for food,Services for processing primary goods for food,,,01.3.0,110.88,6.01,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,,01.1.1.1,114.48,13.8,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Flour of cereals,,01.1.1.2,109.64,4.0,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,,01.1.1.3,107.5,3.02,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,,01.1.1.4,108.78,3.31,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,"Macaroni, noodles, couscous and similar pasta products",,01.1.1.5,106.75,2.54,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Other milled cereal and grain products,,01.1.1.9,113.14,3.18,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",,01.1.2.2,112.6,10.03,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fish and other seafood,Fish and prawn,,01.1.3.1,116.29,6.19,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: liquid,,01.1.4.1,110.25,7.36,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: condensed/ powder,,01.1.4.3,103.91,1.78,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Cheese,,01.1.4.5,110.13,6.22,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products",,01.1.4.6,105.81,3.56,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,,01.1.4.7,121.76,17.15,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Eggs,,01.1.4.8,110.04,8.39,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Other dairy products,,01.1.4.9,103.58,1.24,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,,01.1.5.1,134.55,15.59,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Butter and other oils and fats derived from milk,,01.1.5.2,112.1,6.8,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Margarine and similar preparations,,01.1.5.3,123.19,3.81,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",,01.1.6.1,133.02,3.46,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Citrus fruits, fresh",,01.1.6.2,131.84,38.36,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",,01.1.6.3,113.12,17.67,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Berries, fresh",,01.1.6.4,128.86,17.58,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",,01.1.6.5,122.16,14.59,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",,01.1.6.7,116.92,8.53,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",,01.1.6.8,123.82,13.6,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",,01.1.7.1,114.29,18.59,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",,01.1.7.2,111.41,15.31,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Green leguminous vegetables, fresh or chilled",,01.1.7.3,115.52,20.52,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",,01.1.7.4,118.26,44.82,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Tubers, plantains and cooking bananas, fresh or chilled",,01.1.7.5,95.64,6.47,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,,01.1.7.6,96.58,11.02,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",,01.1.7.9,104.2,0.22,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,,01.1.8.1,119.18,14.46,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Jams, marmalades, fruit jellies, purées and pastes, and honey",,01.1.8.3,106.12,1.2,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Chocolate, cocoa and cocoa-based food products",,01.1.8.5,103.69,-0.71,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Ice, ice cream and sorbets",,01.1.8.6,104.19,-2.03,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Other sugar confectionery and desserts,,01.1.8.9,117.21,9.0,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Ready-made food,,01.1.9.1,114.24,9.77,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Baby food,,01.1.9.2,101.08,-0.87,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",,01.1.9.3,105.67,0.92,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",,01.1.9.4,119.7,19.04,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Other food products n.e.c.,,01.1.9.9,117.26,6.88,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Fruit and vegetable juices,Fruit and vegetable juices,,01.2.1.0,105.59,1.97,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Coffee and coffee substitutes,Coffee: powder,,01.2.2.0,122.11,-1.14,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,"Tea, maté and other plant-derived products for infusion",Tea: leaf,,01.2.3.0,101.18,0.08,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Other beverages,Other beverages,,01.2.9.0,99.35,-1.41,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Cocoa drinks,Cocoa drinks,,01.2.4.0,100.0,0.42,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Water,Packaged water,,01.2.5.0,99.56,0.06,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Soft drinks,Soda drinks,,01.2.6.0,100.88,1.0,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Services for processing primary goods for food,Services for processing primary goods for food,Services for processing primary goods for food,,01.3.0.0,110.88,6.01,
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Rice,01.1.1.1.1.01,114.67,14.59,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Wheat,01.1.1.1.1.02,110.2,2.88,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Jowar and its products,01.1.1.1.1.03,107.64,7.47,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Ragi and its products,01.1.1.1.1.04,117.8,7.05,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Bajra and its products,01.1.1.1.1.05,107.04,7.91,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Maize and its products,01.1.1.1.1.06,105.53,0.02,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Small millets and its products,01.1.1.1.1.07,98.98,5.16,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Barley and its products,01.1.1.1.1.08,108.62,5.0,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Other cereals and products,01.1.1.1.1.09,103.36,1.35,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Other wheat products,01.1.1.1.1.10,113.46,2.03,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Flour of cereals,Wheat atta,01.1.1.2.1.01,109.1,4.43,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Flour of cereals,Maida,01.1.1.2.1.02,111.79,2.37,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,Biscuits,01.1.1.3.1.01,102.1,-1.31,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,"Chips , nachos, puffs, wafers, etc.",01.1.1.3.1.02,112.58,6.98,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,"Cake, pastry",01.1.1.3.1.03,111.85,6.26,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,Bread (bakery),01.1.1.3.1.04,111.89,7.15,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,Breakfast cereals,01.1.1.4.1.01,105.65,1.37,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,Muri,01.1.1.4.1.02,109.18,3.06,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,Other rice products,01.1.1.4.1.03,110.32,4.43,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,"Macaroni, noodles, couscous and similar pasta products",Noodles,01.1.1.5.1.01,106.85,2.56,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,"Macaroni, noodles, couscous and similar pasta products",Vermicelli (sewai),01.1.1.5.1.02,106.4,2.46,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Other milled cereal and grain products,"Suji, rawa",01.1.1.9.1.01,113.21,2.99,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Other milled cereal and grain products,Chidwa,01.1.1.9.1.02,112.05,6.43,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Chicken,01.1.2.2.1.01,110.5,12.79,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Goat meat/ mutton,01.1.2.2.1.02,113.39,7.45,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Beef/ buffalo meat,01.1.2.2.1.03,116.72,12.54,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Pork,01.1.2.2.1.04,113.68,3.38,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen","Others: birds, crab,oyster, etc.",01.1.2.2.1.05,129.19,12.64,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fish and other seafood,Fish and prawn,Fish and prawn,01.1.3.1.1.01,116.29,6.19,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: liquid,Milk: liquid,01.1.4.1.1.01,110.25,7.36,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: condensed/ powder,Milk: condensed/ powder,01.1.4.3.1.01,103.91,1.78,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Cheese,Paneer,01.1.4.5.1.01,110.42,6.38,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Cheese,Cheese,01.1.4.5.1.02,99.66,0.3,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products","Curd, yogurt",01.1.4.6.1.01,106.85,4.26,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products",Butter milk,01.1.4.6.1.02,100.27,-1.08,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products",Lassi,01.1.4.6.1.03,100.52,0.77,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,Tea: cups,01.1.4.7.1.01,122.65,18.7,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,Prepared sweets- milk based,01.1.4.7.1.02,114.78,8.2,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,Coffee: cups,01.1.4.7.1.03,122.98,16.21,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Eggs,Eggs,01.1.4.8.1.01,110.04,8.39,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Other dairy products,Other milk products,01.1.4.9.1.01,103.58,1.24,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Refined oil,01.1.5.1.1.01,151.08,19.66,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Mustard oil,01.1.5.1.1.02,126.9,11.03,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Groundnut oil,01.1.5.1.1.03,110.8,15.51,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Coconut oil,01.1.5.1.1.04,161.76,-5.58,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Edible oil,01.1.5.1.1.05,108.54,6.88,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Edible oil PDS,01.1.5.1.1.06,100.0,0.0,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Butter and other oils and fats derived from milk,Ghee,01.1.5.2.1.01,112.04,6.77,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Butter and other oils and fats derived from milk,Butter,01.1.5.2.1.02,113.74,7.65,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Margarine and similar preparations,Vanaspati and margarine,01.1.5.3.1.01,123.19,3.81,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Banana,01.1.6.1.1.01,116.02,10.19,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Mango,01.1.6.1.1.02,99.48,1.15,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Green coconut,01.1.6.1.1.03,131.03,12.62,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Coconut,01.1.6.1.1.04,155.5,-8.4,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Papaya,01.1.6.1.1.05,131.59,28.41,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Guava,01.1.6.1.1.06,144.14,38.46,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Pineapple,01.1.6.1.1.07,110.56,10.86,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Fig: anjeer,01.1.6.1.1.08,110.23,-1.88,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Citrus fruits, fresh",Orange and sweet lime (mausami),01.1.6.2.1.01,121.6,14.39,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Citrus fruits, fresh",Lemon,01.1.6.2.1.02,142.9,71.39,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Apple,01.1.6.3.1.01,113.12,17.68,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Litchi,01.1.6.3.1.02,120.17,10.65,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Pears/ nashpati,01.1.6.3.1.03,108.49,3.98,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Apricot,01.1.6.3.1.04,110.88,3.84,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Berries, fresh",Berries,01.1.6.4.1.01,128.86,17.58,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Grapes,01.1.6.5.1.01,133.53,19.63,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Watermelon,01.1.6.5.1.02,120.25,17.95,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Kharbooza,01.1.6.5.1.03,117.4,9.61,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Singara,01.1.6.5.1.04,49.92,-38.29,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Other fresh fruits,01.1.6.5.1.05,112.89,7.69,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Dates,01.1.6.7.1.01,112.82,6.84,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Raisin (kishmish) and monacca,01.1.6.7.1.02,142.19,17.73,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Coconut: copra,01.1.6.7.1.03,141.58,3.07,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Other dry fruits,01.1.6.7.1.04,114.43,9.67,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",Groundnut,01.1.6.8.1.01,121.73,19.31,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",Cashew nut,01.1.6.8.1.02,126.29,5.59,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",Other nuts,01.1.6.8.1.03,124.8,14.15,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",Cauliflower,01.1.7.1.1.01,113.13,12.87,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",Cabbage,01.1.7.1.1.02,98.64,23.26,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",Palak and other leafy vegetables,01.1.7.1.1.03,125.77,19.17,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Tomato,01.1.7.2.1.01,113.19,26.81,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Lady's finger,01.1.7.2.1.02,108.6,15.05,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Brinjal,01.1.7.2.1.03,112.2,5.97,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Green chillies,01.1.7.2.1.04,101.19,-0.02,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled","Gourd, pumpkin",01.1.7.2.1.05,115.88,7.06,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Parwal/patal and Kundru,01.1.7.2.1.06,118.46,10.28,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Green leguminous vegetables, fresh or chilled",Beans and Barbati,01.1.7.3.1.01,110.68,24.69,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Green leguminous vegetables, fresh or chilled",Peas,01.1.7.3.1.02,146.94,3.57,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Onion,01.1.7.4.1.01,147.93,104.31,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Garlic,01.1.7.4.1.02,83.39,62.53,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Carrot,01.1.7.4.1.03,90.1,-7.93,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Radish,01.1.7.4.1.04,110.86,15.07,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Jackfruit,01.1.7.4.1.05,119.38,3.77,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Other vegetables,01.1.7.4.1.06,113.71,12.9,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Tubers, plantains and cooking bananas, fresh or chilled",Potato,01.1.7.5.1.01,95.64,6.47,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,"Arhar, tur",01.1.7.6.1.01,85.95,18.86,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Moong,01.1.7.6.1.02,99.39,4.59,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Urd,01.1.7.6.1.03,99.77,17.41,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Masur,01.1.7.6.1.04,102.0,1.84,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Gram: split,01.1.7.6.1.05,110.13,10.11,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Gram: whole,01.1.7.6.1.06,97.28,2.77,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,"Peas, chickpeas",01.1.7.6.1.07,83.99,-24.14,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Other pulses,01.1.7.6.1.08,98.45,3.66,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Pulses PDS,01.1.7.6.1.09,100.0,0.0,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",Besan and Gram products,01.1.7.9.1.01,106.88,2.62,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",Pickles,01.1.7.9.1.02,102.61,-2.65,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",Other pulse products,01.1.7.9.1.03,102.85,4.59,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,Sugar,01.1.8.1.1.01,138.12,28.62,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,Jaggery (gur),01.1.8.1.1.02,124.71,16.51,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,Sugar PDS,01.1.8.1.1.03,100.0,0.0,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Jams, marmalades, fruit jellies, purées and pastes, and honey",Jam/ jelly,01.1.8.3.1.01,115.74,2.31,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Jams, marmalades, fruit jellies, purées and pastes, and honey",Honey,01.1.8.3.1.02,103.7,0.89,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Chocolate, cocoa and cocoa-based food products","Chocolates, etc.",01.1.8.5.1.01,103.69,-0.71,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Ice, ice cream and sorbets",Ice-cream,01.1.8.6.1.01,104.19,-2.03,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Other sugar confectionery and desserts,Prepared sweets - non milk based,01.1.8.9.1.01,117.3,9.06,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Other sugar confectionery and desserts,"Candy, misri",01.1.8.9.1.02,113.82,6.97,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Ready-made food,Other served processed food,01.1.9.1.1.01,119.02,13.74,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Ready-made food,Other packaged processed food,01.1.9.1.1.02,106.2,3.01,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Baby food,Baby food,01.1.9.2.1.01,101.08,-0.87,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",Salt,01.1.9.3.1.01,105.79,0.95,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",Sauce and Mayonnaise,01.1.9.3.1.02,103.0,0.7,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",Salt PDS,01.1.9.3.1.03,107.89,0.0,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Dry chillies,01.1.9.4.1.01,133.63,47.34,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Cumin (jeera),01.1.9.4.1.02,86.75,2.04,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Coriander (dhania),01.1.9.4.1.03,159.35,46.9,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Ginger,01.1.9.4.1.04,112.7,59.59,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Turmeric,01.1.9.4.1.05,120.54,12.13,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Curry powder,01.1.9.4.1.06,109.42,6.46,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Black pepper,01.1.9.4.1.07,113.71,2.18,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Tamarind,01.1.9.4.1.08,130.0,6.71,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Oilseeds,01.1.9.4.1.09,116.21,12.27,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Poppy seeds,01.1.9.4.1.10,118.35,8.0,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Other spices,01.1.9.4.1.11,111.62,6.27,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Other food products n.e.c.,"Papad, bhujia, namkeen, mixture and chanachur",01.1.9.9.1.01,118.41,7.49,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Other food products n.e.c.,Health supplements (probiotic tablet and drinks),01.1.9.9.1.02,103.27,-1.0,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Fruit and vegetable juices,Fruit and vegetable juices,Fruit juice,01.2.1.0.1.01,105.59,1.97,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Coffee and coffee substitutes,Coffee: powder,Coffee: powder,01.2.2.0.1.01,122.11,-1.14,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,"Tea, maté and other plant-derived products for infusion",Tea: leaf,Tea: leaf,01.2.3.0.1.01,101.18,0.08,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Other beverages,Other beverages,Health drinks,01.2.9.0.1.02,96.6,-3.93,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Other beverages,Other beverages,Health supplements (protein powder),01.2.9.0.1.01,100.56,-1.53,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Other beverages,Other beverages,Other cold beverages,01.2.9.0.1.03,100.03,-0.26,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Cocoa drinks,Cocoa drinks,Beverages: cocoa and chocolate drink,01.2.4.0.1.01,100.0,0.42,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Water,Packaged water,Packaged water,01.2.5.0.1.01,99.56,0.06,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Beverages,Soft drinks,Soda drinks,Soda drinks,01.2.6.0.1.01,100.88,1.0,N
+2024,Current,2026,October,Tamil Nadu,Combined,Food and beverages,Services for processing primary goods for food,Services for processing primary goods for food,Services for processing primary goods for food,Grinding/ husking charges,01.3.0.0.2.01,110.88,6.01,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,,,,,01,112.51,10.04,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,,,,01.1,113.01,10.62,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,,,,01.2,104.16,0.55,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Services for processing primary goods for food,,,,01.3,110.77,6.07,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,,,01.1.1,108.75,6.11,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen",,,01.1.2,109.77,8.39,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fish and other seafood,,,01.1.3,116.9,5.03,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",,,01.1.4,111.59,8.62,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,,,01.1.5,131.16,14.34,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,,,01.1.6,124.51,9.46,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",,,01.1.7,105.46,19.35,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",,,01.1.8,110.84,5.3,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,,,01.1.9,116.67,14.21,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Fruit and vegetable juices,,,01.2.1,105.71,2.01,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Coffee and coffee substitutes,,,01.2.2,122.22,0.31,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,"Tea, maté and other plant-derived products for infusion",,,01.2.3,100.47,-0.21,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Other beverages,,,01.2.9,99.46,-2.22,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Cocoa drinks,,,01.2.4,99.75,-0.46,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Water,,,01.2.5,99.56,-0.44,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Soft drinks,,,01.2.6,100.57,0.63,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Services for processing primary goods for food,Services for processing primary goods for food,,,01.3.0,110.77,6.07,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,,01.1.1.1,109.59,8.69,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Flour of cereals,,01.1.1.2,109.21,3.58,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,,01.1.1.3,107.07,2.21,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,,01.1.1.4,107.32,1.88,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,"Macaroni, noodles, couscous and similar pasta products",,01.1.1.5,106.62,2.26,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Other milled cereal and grain products,,01.1.1.9,112.05,2.33,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",,01.1.2.2,109.77,8.39,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fish and other seafood,Fish and prawn,,01.1.3.1,116.9,5.03,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: liquid,,01.1.4.1,108.76,6.07,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: condensed/ powder,,01.1.4.3,103.63,1.28,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Cheese,,01.1.4.5,108.75,4.24,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products",,01.1.4.6,105.21,2.98,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,,01.1.4.7,120.73,16.32,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Eggs,,01.1.4.8,108.77,7.28,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Other dairy products,,01.1.4.9,103.34,0.91,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,,01.1.5.1,134.53,15.74,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Butter and other oils and fats derived from milk,,01.1.5.2,110.9,5.55,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Margarine and similar preparations,,01.1.5.3,122.57,2.79,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",,01.1.6.1,131.9,4.31,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Citrus fruits, fresh",,01.1.6.2,126.47,28.11,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",,01.1.6.3,120.18,18.34,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Berries, fresh",,01.1.6.4,124.61,12.76,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",,01.1.6.5,114.32,6.27,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",,01.1.6.7,115.98,7.55,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",,01.1.6.8,122.07,11.47,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",,01.1.7.1,108.16,19.07,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",,01.1.7.2,100.82,4.31,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Green leguminous vegetables, fresh or chilled",,01.1.7.3,110.4,17.73,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",,01.1.7.4,117.41,45.37,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Tubers, plantains and cooking bananas, fresh or chilled",,01.1.7.5,94.67,8.68,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,,01.1.7.6,94.5,7.64,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",,01.1.7.9,103.04,-1.2,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,,01.1.8.1,122.3,17.5,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Jams, marmalades, fruit jellies, purées and pastes, and honey",,01.1.8.3,105.67,0.51,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Chocolate, cocoa and cocoa-based food products",,01.1.8.5,103.81,-0.17,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Ice, ice cream and sorbets",,01.1.8.6,104.28,-1.46,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Other sugar confectionery and desserts,,01.1.8.9,116.2,8.31,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Ready-made food,,01.1.9.1,113.38,8.95,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Baby food,,01.1.9.2,101.22,-2.61,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",,01.1.9.3,105.74,1.2,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",,01.1.9.4,118.77,18.98,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Other food products n.e.c.,,01.1.9.9,116.1,5.95,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Fruit and vegetable juices,Fruit and vegetable juices,,01.2.1.0,105.71,2.01,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Coffee and coffee substitutes,Coffee: powder,,01.2.2.0,122.22,0.31,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,"Tea, maté and other plant-derived products for infusion",Tea: leaf,,01.2.3.0,100.47,-0.21,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Other beverages,Other beverages,,01.2.9.0,99.46,-2.22,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Cocoa drinks,Cocoa drinks,,01.2.4.0,99.75,-0.46,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Water,Packaged water,,01.2.5.0,99.56,-0.44,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Soft drinks,Soda drinks,,01.2.6.0,100.57,0.63,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Services for processing primary goods for food,Services for processing primary goods for food,Services for processing primary goods for food,,01.3.0.0,110.77,6.07,
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Rice,01.1.1.1.1.01,109.44,9.14,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Wheat,01.1.1.1.1.02,109.32,1.82,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Jowar and its products,01.1.1.1.1.03,105.66,4.46,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Ragi and its products,01.1.1.1.1.04,117.61,6.44,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Bajra and its products,01.1.1.1.1.05,106.41,6.1,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Maize and its products,01.1.1.1.1.06,105.0,-1.21,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Small millets and its products,01.1.1.1.1.07,97.7,2.72,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Barley and its products,01.1.1.1.1.08,105.63,1.67,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Other cereals and products,01.1.1.1.1.09,102.39,0.05,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Cereals,Other wheat products,01.1.1.1.1.10,112.64,1.02,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Flour of cereals,Wheat atta,01.1.1.2.1.01,108.61,3.98,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Flour of cereals,Maida,01.1.1.2.1.02,111.6,2.05,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,Biscuits,01.1.1.3.1.01,102.06,-2.34,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,"Chips , nachos, puffs, wafers, etc.",01.1.1.3.1.02,111.44,6.06,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,"Cake, pastry",01.1.1.3.1.03,111.43,5.94,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Bread and bakery products,Bread (bakery),01.1.1.3.1.04,111.73,7.33,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,Breakfast cereals,01.1.1.4.1.01,105.6,1.21,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,Muri,01.1.1.4.1.02,107.08,0.71,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Breakfast cereals,Other rice products,01.1.1.4.1.03,108.33,2.64,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,"Macaroni, noodles, couscous and similar pasta products",Noodles,01.1.1.5.1.01,106.7,2.25,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,"Macaroni, noodles, couscous and similar pasta products",Vermicelli (sewai),01.1.1.5.1.02,106.35,2.29,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Other milled cereal and grain products,"Suji, rawa",01.1.1.9.1.01,112.2,2.24,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Cereals and cereal products,Other milled cereal and grain products,Chidwa,01.1.1.9.1.02,109.7,3.77,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Chicken,01.1.2.2.1.01,104.75,7.7,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Goat meat/ mutton,01.1.2.2.1.02,112.69,8.31,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Beef/ buffalo meat,01.1.2.2.1.03,116.64,12.87,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen",Pork,01.1.2.2.1.04,113.43,3.37,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Meat, fresh, chilled or frozen","Meat, fresh, chilled or frozen","Others: birds, crab,oyster, etc.",01.1.2.2.1.05,129.19,12.63,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fish and other seafood,Fish and prawn,Fish and prawn,01.1.3.1.1.01,116.9,5.03,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: liquid,Milk: liquid,01.1.4.1.1.01,108.76,6.07,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk: condensed/ powder,Milk: condensed/ powder,01.1.4.3.1.01,103.63,1.28,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Cheese,Paneer,01.1.4.5.1.01,109.03,4.38,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Cheese,Cheese,01.1.4.5.1.02,98.97,-1.09,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products","Curd, yogurt",01.1.4.6.1.01,106.18,3.61,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products",Butter milk,01.1.4.6.1.02,100.21,-1.21,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs","Curd, Yoghurt and similar products",Lassi,01.1.4.6.1.03,100.14,0.43,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,Tea: cups,01.1.4.7.1.01,121.62,17.78,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,Prepared sweets- milk based,01.1.4.7.1.02,113.93,7.92,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Milk-based dessert and beverages,Coffee: cups,01.1.4.7.1.03,121.77,15.31,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Eggs,Eggs,01.1.4.8.1.01,108.77,7.28,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Milk, other dairy products and eggs",Other dairy products,Other milk products,01.1.4.9.1.01,103.34,0.91,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Refined oil,01.1.5.1.1.01,151.88,20.25,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Mustard oil,01.1.5.1.1.02,124.86,10.64,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Groundnut oil,01.1.5.1.1.03,109.1,14.0,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Coconut oil,01.1.5.1.1.04,159.84,-3.62,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Edible oil,01.1.5.1.1.05,107.67,6.12,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Vegetable oils,Edible oil PDS,01.1.5.1.1.06,100.0,0.0,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Butter and other oils and fats derived from milk,Ghee,01.1.5.2.1.01,110.84,5.54,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Butter and other oils and fats derived from milk,Butter,01.1.5.2.1.02,112.65,5.86,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Oils and fats,Margarine and similar preparations,Vanaspati and margarine,01.1.5.3.1.01,122.57,2.79,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Banana,01.1.6.1.1.01,114.5,7.8,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Mango,01.1.6.1.1.02,125.79,46.82,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Green coconut,01.1.6.1.1.03,132.04,14.08,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Coconut,01.1.6.1.1.04,151.06,-9.05,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Papaya,01.1.6.1.1.05,125.03,21.55,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Guava,01.1.6.1.1.06,131.29,31.94,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Pineapple,01.1.6.1.1.07,107.93,10.13,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Dates, figs and tropical fruits, fresh",Fig: anjeer,01.1.6.1.1.08,109.15,-2.32,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Citrus fruits, fresh",Orange and sweet lime (mausami),01.1.6.2.1.01,126.55,8.19,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Citrus fruits, fresh",Lemon,01.1.6.2.1.02,126.38,59.99,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Apple,01.1.6.3.1.01,120.19,18.37,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Litchi,01.1.6.3.1.02,115.01,0.16,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Pears/ nashpati,01.1.6.3.1.03,111.1,8.82,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Stone fruits and pome fruits, fresh",Apricot,01.1.6.3.1.04,112.96,6.4,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Berries, fresh",Berries,01.1.6.4.1.01,124.61,12.76,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Grapes,01.1.6.5.1.01,129.37,12.3,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Watermelon,01.1.6.5.1.02,107.53,9.23,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Kharbooza,01.1.6.5.1.03,110.93,6.27,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Singara,01.1.6.5.1.04,69.5,-27.18,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Other fruits, fresh",Other fresh fruits,01.1.6.5.1.05,104.61,-1.55,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Dates,01.1.6.7.1.01,111.95,5.7,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Raisin (kishmish) and monacca,01.1.6.7.1.02,140.8,17.51,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Coconut: copra,01.1.6.7.1.03,136.91,0.34,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Fruits, dried and dehydrated",Other dry fruits,01.1.6.7.1.04,114.48,11.67,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",Groundnut,01.1.6.8.1.01,119.87,16.59,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",Cashew nut,01.1.6.8.1.02,125.54,4.76,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Fruits and nuts,"Nuts, in shell or shelled",Other nuts,01.1.6.8.1.03,122.03,11.27,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",Cauliflower,01.1.7.1.1.01,105.21,17.17,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",Cabbage,01.1.7.1.1.02,99.46,29.69,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Leafy or stem vegetables, fresh or chilled",Palak and other leafy vegetables,01.1.7.1.1.03,115.83,14.43,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Tomato,01.1.7.2.1.01,90.13,-1.33,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Lady's finger,01.1.7.2.1.02,109.71,15.53,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Brinjal,01.1.7.2.1.03,112.79,12.48,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Green chillies,01.1.7.2.1.04,96.45,-5.44,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled","Gourd, pumpkin",01.1.7.2.1.05,113.68,6.47,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Fruit-bearing vegetables, fresh or chilled",Parwal/patal and Kundru,01.1.7.2.1.06,115.71,5.29,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Green leguminous vegetables, fresh or chilled",Beans and Barbati,01.1.7.3.1.01,106.2,21.55,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Green leguminous vegetables, fresh or chilled",Peas,01.1.7.3.1.02,137.62,1.75,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Onion,01.1.7.4.1.01,147.52,105.04,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Garlic,01.1.7.4.1.02,81.6,55.52,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Carrot,01.1.7.4.1.03,100.19,1.46,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Radish,01.1.7.4.1.04,101.39,11.81,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Jackfruit,01.1.7.4.1.05,117.11,17.5,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Other vegetables, fresh or chilled",Other vegetables,01.1.7.4.1.06,108.89,10.88,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Tubers, plantains and cooking bananas, fresh or chilled",Potato,01.1.7.5.1.01,94.67,8.68,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,"Arhar, tur",01.1.7.6.1.01,82.04,12.53,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Moong,01.1.7.6.1.02,98.31,3.48,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Urd,01.1.7.6.1.03,98.72,15.48,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Masur,01.1.7.6.1.04,100.85,0.11,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Gram: split,01.1.7.6.1.05,104.54,3.28,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Gram: whole,01.1.7.6.1.06,94.44,-1.97,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,"Peas, chickpeas",01.1.7.6.1.07,83.42,-24.91,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Other pulses,01.1.7.6.1.08,99.88,-0.84,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses",Pulses,Pulses PDS,01.1.7.6.1.09,100.0,0.0,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",Besan and Gram products,01.1.7.9.1.01,103.75,-0.8,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",Pickles,01.1.7.9.1.02,102.9,-2.43,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Vegetables, tubers, plantains, cooking bananas and pulses","Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",Other pulse products,01.1.7.9.1.03,101.65,2.36,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,Sugar,01.1.8.1.1.01,144.92,35.13,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,Jaggery (gur),01.1.8.1.1.02,127.44,18.98,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Cane sugar and beet sugar,Sugar PDS,01.1.8.1.1.03,100.0,0.0,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Jams, marmalades, fruit jellies, purées and pastes, and honey",Jam/ jelly,01.1.8.3.1.01,115.43,1.74,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Jams, marmalades, fruit jellies, purées and pastes, and honey",Honey,01.1.8.3.1.02,103.21,0.17,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Chocolate, cocoa and cocoa-based food products","Chocolates, etc.",01.1.8.5.1.01,103.81,-0.17,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts","Ice, ice cream and sorbets",Ice-cream,01.1.8.6.1.01,104.28,-1.46,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Other sugar confectionery and desserts,Prepared sweets - non milk based,01.1.8.9.1.01,116.32,8.38,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,"Sugar, confectionery and desserts",Other sugar confectionery and desserts,"Candy, misri",01.1.8.9.1.02,112.1,5.74,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Ready-made food,Other served processed food,01.1.9.1.1.01,117.81,12.54,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Ready-made food,Other packaged processed food,01.1.9.1.1.02,105.93,2.84,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Baby food,Baby food,01.1.9.2.1.01,101.22,-2.61,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",Salt,01.1.9.3.1.01,105.87,1.26,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",Sauce and Mayonnaise,01.1.9.3.1.02,102.81,0.37,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Salt, condiments and sauces",Salt PDS,01.1.9.3.1.03,107.89,0.0,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Dry chillies,01.1.9.4.1.01,129.41,44.51,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Cumin (jeera),01.1.9.4.1.02,85.41,-0.11,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Coriander (dhania),01.1.9.4.1.03,154.64,43.96,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Ginger,01.1.9.4.1.04,124.91,88.97,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Turmeric,01.1.9.4.1.05,118.54,10.06,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Curry powder,01.1.9.4.1.06,108.3,5.21,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Black pepper,01.1.9.4.1.07,113.23,1.89,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Tamarind,01.1.9.4.1.08,129.56,8.08,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Oilseeds,01.1.9.4.1.09,114.64,9.64,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Poppy seeds,01.1.9.4.1.10,117.54,7.72,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,"Spices, culinary herbs and seeds",Other spices,01.1.9.4.1.11,110.65,5.67,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Other food products n.e.c.,"Papad, bhujia, namkeen, mixture and chanachur",01.1.9.9.1.01,117.17,6.62,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Food,Ready-made food and other food products,Other food products n.e.c.,Health supplements (probiotic tablet and drinks),01.1.9.9.1.02,103.14,-2.47,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Fruit and vegetable juices,Fruit and vegetable juices,Fruit juice,01.2.1.0.1.01,105.71,2.01,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Coffee and coffee substitutes,Coffee: powder,Coffee: powder,01.2.2.0.1.01,122.22,0.31,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,"Tea, maté and other plant-derived products for infusion",Tea: leaf,Tea: leaf,01.2.3.0.1.01,100.47,-0.21,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Other beverages,Other beverages,Health drinks,01.2.9.0.1.02,96.65,-5.25,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Other beverages,Other beverages,Health supplements (protein powder),01.2.9.0.1.01,100.79,-3.12,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Other beverages,Other beverages,Other cold beverages,01.2.9.0.1.03,100.1,-0.46,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Cocoa drinks,Cocoa drinks,Beverages: cocoa and chocolate drink,01.2.4.0.1.01,99.75,-0.46,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Water,Packaged water,Packaged water,01.2.5.0.1.01,99.56,-0.44,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Beverages,Soft drinks,Soda drinks,Soda drinks,01.2.6.0.1.01,100.57,0.63,N
+2024,Current,2026,September,Tamil Nadu,Combined,Food and beverages,Services for processing primary goods for food,Services for processing primary goods for food,Services for processing primary goods for food,Grinding/ husking charges,01.3.0.0.2.01,110.77,6.07,N
