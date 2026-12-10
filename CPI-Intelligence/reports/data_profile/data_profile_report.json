@@ -1,0 +1,1289 @@
+{
+  "generated_at_utc": "2026-12-10T07:27:07.194048+00:00",
+  "total_files": 10,
+  "total_raw_rows": 7265,
+  "exact_cross_file_duplicate_rows": 223,
+  "conflicting_business_keys": 0,
+  "unique_consolidated_rows": 7042,
+  "files": [
+    {
+      "filename": "all_india_all_sectors_food_2026_jan_oct.csv",
+      "description": "All India Rural, Urban, and Combined Food and beverages COICOP series for January\u2013October 2026.",
+      "row_count": 6570,
+      "column_count": 15,
+      "columns": [
+        "base_year",
+        "series",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "division",
+        "group",
+        "class",
+        "sub_class",
+        "item",
+        "code",
+        "index",
+        "inflation",
+        "imputation"
+      ],
+      "schema_matches_expected": true,
+      "dtypes": {
+        "base_year": "int64",
+        "series": "str",
+        "year": "int64",
+        "month": "str",
+        "state": "str",
+        "sector": "str",
+        "division": "str",
+        "group": "str",
+        "class": "str",
+        "sub_class": "str",
+        "item": "str",
+        "code": "string",
+        "index": "float64",
+        "inflation": "float64",
+        "imputation": "str"
+      },
+      "missing_values": {
+        "by_column": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0,
+          "group": 30,
+          "class": 120,
+          "sub_class": 630,
+          "item": 2130,
+          "code": 0,
+          "index": 0,
+          "inflation": 0,
+          "imputation": 2130
+        },
+        "missing_required_dimensions": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0
+        },
+        "missing_numerical_measures": {
+          "index": 0,
+          "inflation": 0
+        },
+        "missing_hierarchy_metadata": {
+          "group": 30,
+          "class": 120,
+          "sub_class": 630,
+          "item": 2130,
+          "code": 0
+        },
+        "missing_imputation_flag": 2130
+      },
+      "intra_file_duplicate_rows": 0,
+      "geography_coverage": [
+        "All India"
+      ],
+      "sector_coverage": [
+        "Combined",
+        "Rural",
+        "Urban"
+      ],
+      "division_coverage": [
+        "Food and beverages"
+      ],
+      "category_counts": {
+        "groups": 3,
+        "classes": 17,
+        "sub_classes": 50,
+        "items": 148,
+        "codes": 219
+      },
+      "time_period_coverage": {
+        "years": [
+          2026
+        ],
+        "months": [
+          "October",
+          "September",
+          "August",
+          "July",
+          "June",
+          "May",
+          "April",
+          "March",
+          "February",
+          "January"
+        ]
+      },
+      "base_years": [
+        2024
+      ],
+      "series": [
+        "Current"
+      ],
+      "units": {
+        "index": "Index (Base Year 2024 = 100)",
+        "inflation": "Percent (YoY)"
+      },
+      "numerical_ranges": {
+        "index_min": 55.07,
+        "index_max": 196.55,
+        "inflation_min": -53.66,
+        "inflation_max": 117.68
+      },
+      "release_status_column_present": false
+    },
+    {
+      "filename": "all_india_combined_food_2026_sep.csv",
+      "description": "All India Combined Food and beverages detailed COICOP breakdown for September 2026.",
+      "row_count": 219,
+      "column_count": 15,
+      "columns": [
+        "base_year",
+        "series",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "division",
+        "group",
+        "class",
+        "sub_class",
+        "item",
+        "code",
+        "index",
+        "inflation",
+        "imputation"
+      ],
+      "schema_matches_expected": true,
+      "dtypes": {
+        "base_year": "int64",
+        "series": "str",
+        "year": "int64",
+        "month": "str",
+        "state": "str",
+        "sector": "str",
+        "division": "str",
+        "group": "str",
+        "class": "str",
+        "sub_class": "str",
+        "item": "str",
+        "code": "string",
+        "index": "float64",
+        "inflation": "float64",
+        "imputation": "str"
+      },
+      "missing_values": {
+        "by_column": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0,
+          "group": 1,
+          "class": 4,
+          "sub_class": 21,
+          "item": 71,
+          "code": 0,
+          "index": 0,
+          "inflation": 0,
+          "imputation": 71
+        },
+        "missing_required_dimensions": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0
+        },
+        "missing_numerical_measures": {
+          "index": 0,
+          "inflation": 0
+        },
+        "missing_hierarchy_metadata": {
+          "group": 1,
+          "class": 4,
+          "sub_class": 21,
+          "item": 71,
+          "code": 0
+        },
+        "missing_imputation_flag": 71
+      },
+      "intra_file_duplicate_rows": 0,
+      "geography_coverage": [
+        "All India"
+      ],
+      "sector_coverage": [
+        "Combined"
+      ],
+      "division_coverage": [
+        "Food and beverages"
+      ],
+      "category_counts": {
+        "groups": 3,
+        "classes": 17,
+        "sub_classes": 50,
+        "items": 148,
+        "codes": 219
+      },
+      "time_period_coverage": {
+        "years": [
+          2026
+        ],
+        "months": [
+          "September"
+        ]
+      },
+      "base_years": [
+        2024
+      ],
+      "series": [
+        "Current"
+      ],
+      "units": {
+        "index": "Index (Base Year 2024 = 100)",
+        "inflation": "Percent (YoY)"
+      },
+      "numerical_ranges": {
+        "index_min": 70.59,
+        "index_max": 184.62,
+        "inflation_min": -29.51,
+        "inflation_max": 108.13
+      },
+      "release_status_column_present": false
+    },
+    {
+      "filename": "all_india_combined_general_2026_jan_oct.csv",
+      "description": "All India Combined headline CPI (General) monthly series for January\u2013October 2026.",
+      "row_count": 10,
+      "column_count": 15,
+      "columns": [
+        "base_year",
+        "series",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "division",
+        "group",
+        "class",
+        "sub_class",
+        "item",
+        "code",
+        "index",
+        "inflation",
+        "imputation"
+      ],
+      "schema_matches_expected": true,
+      "dtypes": {
+        "base_year": "int64",
+        "series": "str",
+        "year": "int64",
+        "month": "str",
+        "state": "str",
+        "sector": "str",
+        "division": "str",
+        "group": "float64",
+        "class": "float64",
+        "sub_class": "float64",
+        "item": "float64",
+        "code": "string",
+        "index": "float64",
+        "inflation": "float64",
+        "imputation": "float64"
+      },
+      "missing_values": {
+        "by_column": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0,
+          "group": 10,
+          "class": 10,
+          "sub_class": 10,
+          "item": 10,
+          "code": 10,
+          "index": 0,
+          "inflation": 0,
+          "imputation": 10
+        },
+        "missing_required_dimensions": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0
+        },
+        "missing_numerical_measures": {
+          "index": 0,
+          "inflation": 0
+        },
+        "missing_hierarchy_metadata": {
+          "group": 10,
+          "class": 10,
+          "sub_class": 10,
+          "item": 10,
+          "code": 10
+        },
+        "missing_imputation_flag": 10
+      },
+      "intra_file_duplicate_rows": 0,
+      "geography_coverage": [
+        "All India"
+      ],
+      "sector_coverage": [
+        "Combined"
+      ],
+      "division_coverage": [
+        "CPI (General)"
+      ],
+      "category_counts": {
+        "groups": 0,
+        "classes": 0,
+        "sub_classes": 0,
+        "items": 0,
+        "codes": 0
+      },
+      "time_period_coverage": {
+        "years": [
+          2026
+        ],
+        "months": [
+          "October",
+          "September",
+          "August",
+          "July",
+          "June",
+          "May",
+          "April",
+          "March",
+          "February",
+          "January"
+        ]
+      },
+      "base_years": [
+        2024
+      ],
+      "series": [
+        "Current"
+      ],
+      "units": {
+        "index": "Index (Base Year 2024 = 100)",
+        "inflation": "Percent (YoY)"
+      },
+      "numerical_ranges": {
+        "index_min": 104.45,
+        "index_max": 110.05,
+        "inflation_min": 2.74,
+        "inflation_max": 6.09
+      },
+      "release_status_column_present": false
+    },
+    {
+      "filename": "all_india_combined_general_2026_oct.csv",
+      "description": "All India Combined headline CPI (General) snapshot for October 2026.",
+      "row_count": 1,
+      "column_count": 15,
+      "columns": [
+        "base_year",
+        "series",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "division",
+        "group",
+        "class",
+        "sub_class",
+        "item",
+        "code",
+        "index",
+        "inflation",
+        "imputation"
+      ],
+      "schema_matches_expected": true,
+      "dtypes": {
+        "base_year": "int64",
+        "series": "str",
+        "year": "int64",
+        "month": "str",
+        "state": "str",
+        "sector": "str",
+        "division": "str",
+        "group": "float64",
+        "class": "float64",
+        "sub_class": "float64",
+        "item": "float64",
+        "code": "string",
+        "index": "float64",
+        "inflation": "float64",
+        "imputation": "float64"
+      },
+      "missing_values": {
+        "by_column": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0,
+          "group": 1,
+          "class": 1,
+          "sub_class": 1,
+          "item": 1,
+          "code": 1,
+          "index": 0,
+          "inflation": 0,
+          "imputation": 1
+        },
+        "missing_required_dimensions": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0
+        },
+        "missing_numerical_measures": {
+          "index": 0,
+          "inflation": 0
+        },
+        "missing_hierarchy_metadata": {
+          "group": 1,
+          "class": 1,
+          "sub_class": 1,
+          "item": 1,
+          "code": 1
+        },
+        "missing_imputation_flag": 1
+      },
+      "intra_file_duplicate_rows": 0,
+      "geography_coverage": [
+        "All India"
+      ],
+      "sector_coverage": [
+        "Combined"
+      ],
+      "division_coverage": [
+        "CPI (General)"
+      ],
+      "category_counts": {
+        "groups": 0,
+        "classes": 0,
+        "sub_classes": 0,
+        "items": 0,
+        "codes": 0
+      },
+      "time_period_coverage": {
+        "years": [
+          2026
+        ],
+        "months": [
+          "October"
+        ]
+      },
+      "base_years": [
+        2024
+      ],
+      "series": [
+        "Current"
+      ],
+      "units": {
+        "index": "Index (Base Year 2024 = 100)",
+        "inflation": "Percent (YoY)"
+      },
+      "numerical_ranges": {
+        "index_min": 110.05,
+        "index_max": 110.05,
+        "inflation_min": 6.09,
+        "inflation_max": 6.09
+      },
+      "release_status_column_present": false
+    },
+    {
+      "filename": "all_india_combined_general_2026_sep_oct.csv",
+      "description": "All India Combined headline CPI (General) for September\u2013October 2026.",
+      "row_count": 2,
+      "column_count": 15,
+      "columns": [
+        "base_year",
+        "series",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "division",
+        "group",
+        "class",
+        "sub_class",
+        "item",
+        "code",
+        "index",
+        "inflation",
+        "imputation"
+      ],
+      "schema_matches_expected": true,
+      "dtypes": {
+        "base_year": "int64",
+        "series": "str",
+        "year": "int64",
+        "month": "str",
+        "state": "str",
+        "sector": "str",
+        "division": "str",
+        "group": "float64",
+        "class": "float64",
+        "sub_class": "float64",
+        "item": "float64",
+        "code": "string",
+        "index": "float64",
+        "inflation": "float64",
+        "imputation": "float64"
+      },
+      "missing_values": {
+        "by_column": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0,
+          "group": 2,
+          "class": 2,
+          "sub_class": 2,
+          "item": 2,
+          "code": 2,
+          "index": 0,
+          "inflation": 0,
+          "imputation": 2
+        },
+        "missing_required_dimensions": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0
+        },
+        "missing_numerical_measures": {
+          "index": 0,
+          "inflation": 0
+        },
+        "missing_hierarchy_metadata": {
+          "group": 2,
+          "class": 2,
+          "sub_class": 2,
+          "item": 2,
+          "code": 2
+        },
+        "missing_imputation_flag": 2
+      },
+      "intra_file_duplicate_rows": 0,
+      "geography_coverage": [
+        "All India"
+      ],
+      "sector_coverage": [
+        "Combined"
+      ],
+      "division_coverage": [
+        "CPI (General)"
+      ],
+      "category_counts": {
+        "groups": 0,
+        "classes": 0,
+        "sub_classes": 0,
+        "items": 0,
+        "codes": 0
+      },
+      "time_period_coverage": {
+        "years": [
+          2026
+        ],
+        "months": [
+          "October",
+          "September"
+        ]
+      },
+      "base_years": [
+        2024
+      ],
+      "series": [
+        "Current"
+      ],
+      "units": {
+        "index": "Index (Base Year 2024 = 100)",
+        "inflation": "Percent (YoY)"
+      },
+      "numerical_ranges": {
+        "index_min": 109.49,
+        "index_max": 110.05,
+        "inflation_min": 5.54,
+        "inflation_max": 6.09
+      },
+      "release_status_column_present": false
+    },
+    {
+      "filename": "all_india_rural_general_2026_jan_oct.csv",
+      "description": "All India Rural headline CPI (General) monthly series for January\u2013October 2026.",
+      "row_count": 10,
+      "column_count": 15,
+      "columns": [
+        "base_year",
+        "series",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "division",
+        "group",
+        "class",
+        "sub_class",
+        "item",
+        "code",
+        "index",
+        "inflation",
+        "imputation"
+      ],
+      "schema_matches_expected": true,
+      "dtypes": {
+        "base_year": "int64",
+        "series": "str",
+        "year": "int64",
+        "month": "str",
+        "state": "str",
+        "sector": "str",
+        "division": "str",
+        "group": "float64",
+        "class": "float64",
+        "sub_class": "float64",
+        "item": "float64",
+        "code": "string",
+        "index": "float64",
+        "inflation": "float64",
+        "imputation": "float64"
+      },
+      "missing_values": {
+        "by_column": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0,
+          "group": 10,
+          "class": 10,
+          "sub_class": 10,
+          "item": 10,
+          "code": 10,
+          "index": 0,
+          "inflation": 0,
+          "imputation": 10
+        },
+        "missing_required_dimensions": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0
+        },
+        "missing_numerical_measures": {
+          "index": 0,
+          "inflation": 0
+        },
+        "missing_hierarchy_metadata": {
+          "group": 10,
+          "class": 10,
+          "sub_class": 10,
+          "item": 10,
+          "code": 10
+        },
+        "missing_imputation_flag": 10
+      },
+      "intra_file_duplicate_rows": 0,
+      "geography_coverage": [
+        "All India"
+      ],
+      "sector_coverage": [
+        "Rural"
+      ],
+      "division_coverage": [
+        "CPI (General)"
+      ],
+      "category_counts": {
+        "groups": 0,
+        "classes": 0,
+        "sub_classes": 0,
+        "items": 0,
+        "codes": 0
+      },
+      "time_period_coverage": {
+        "years": [
+          2026
+        ],
+        "months": [
+          "October",
+          "September",
+          "August",
+          "July",
+          "June",
+          "May",
+          "April",
+          "March",
+          "February",
+          "January"
+        ]
+      },
+      "base_years": [
+        2024
+      ],
+      "series": [
+        "Current"
+      ],
+      "units": {
+        "index": "Index (Base Year 2024 = 100)",
+        "inflation": "Percent (YoY)"
+      },
+      "numerical_ranges": {
+        "index_min": 104.59,
+        "index_max": 110.73,
+        "inflation_min": 2.73,
+        "inflation_max": 6.63
+      },
+      "release_status_column_present": false
+    },
+    {
+      "filename": "all_india_urban_general_2026_jan_oct.csv",
+      "description": "All India Urban headline CPI (General) monthly series for January\u2013October 2026.",
+      "row_count": 10,
+      "column_count": 15,
+      "columns": [
+        "base_year",
+        "series",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "division",
+        "group",
+        "class",
+        "sub_class",
+        "item",
+        "code",
+        "index",
+        "inflation",
+        "imputation"
+      ],
+      "schema_matches_expected": true,
+      "dtypes": {
+        "base_year": "int64",
+        "series": "str",
+        "year": "int64",
+        "month": "str",
+        "state": "str",
+        "sector": "str",
+        "division": "str",
+        "group": "float64",
+        "class": "float64",
+        "sub_class": "float64",
+        "item": "float64",
+        "code": "string",
+        "index": "float64",
+        "inflation": "float64",
+        "imputation": "float64"
+      },
+      "missing_values": {
+        "by_column": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0,
+          "group": 10,
+          "class": 10,
+          "sub_class": 10,
+          "item": 10,
+          "code": 10,
+          "index": 0,
+          "inflation": 0,
+          "imputation": 10
+        },
+        "missing_required_dimensions": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0
+        },
+        "missing_numerical_measures": {
+          "index": 0,
+          "inflation": 0
+        },
+        "missing_hierarchy_metadata": {
+          "group": 10,
+          "class": 10,
+          "sub_class": 10,
+          "item": 10,
+          "code": 10
+        },
+        "missing_imputation_flag": 10
+      },
+      "intra_file_duplicate_rows": 0,
+      "geography_coverage": [
+        "All India"
+      ],
+      "sector_coverage": [
+        "Urban"
+      ],
+      "division_coverage": [
+        "CPI (General)"
+      ],
+      "category_counts": {
+        "groups": 0,
+        "classes": 0,
+        "sub_classes": 0,
+        "items": 0,
+        "codes": 0
+      },
+      "time_period_coverage": {
+        "years": [
+          2026
+        ],
+        "months": [
+          "October",
+          "September",
+          "August",
+          "July",
+          "June",
+          "May",
+          "April",
+          "March",
+          "February",
+          "January"
+        ]
+      },
+      "base_years": [
+        2024
+      ],
+      "series": [
+        "Current"
+      ],
+      "units": {
+        "index": "Index (Base Year 2024 = 100)",
+        "inflation": "Percent (YoY)"
+      },
+      "numerical_ranges": {
+        "index_min": 104.28,
+        "index_max": 109.22,
+        "inflation_min": 2.75,
+        "inflation_max": 5.41
+      },
+      "release_status_column_present": false
+    },
+    {
+      "filename": "tamil_nadu_combined_food_2026_sep_oct.csv",
+      "description": "Tamil Nadu Combined Food and beverages detailed COICOP breakdown for September\u2013October 2026.",
+      "row_count": 432,
+      "column_count": 15,
+      "columns": [
+        "base_year",
+        "series",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "division",
+        "group",
+        "class",
+        "sub_class",
+        "item",
+        "code",
+        "index",
+        "inflation",
+        "imputation"
+      ],
+      "schema_matches_expected": true,
+      "dtypes": {
+        "base_year": "int64",
+        "series": "str",
+        "year": "int64",
+        "month": "str",
+        "state": "str",
+        "sector": "str",
+        "division": "str",
+        "group": "str",
+        "class": "str",
+        "sub_class": "str",
+        "item": "str",
+        "code": "string",
+        "index": "float64",
+        "inflation": "float64",
+        "imputation": "str"
+      },
+      "missing_values": {
+        "by_column": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0,
+          "group": 2,
+          "class": 8,
+          "sub_class": 42,
+          "item": 142,
+          "code": 0,
+          "index": 0,
+          "inflation": 0,
+          "imputation": 142
+        },
+        "missing_required_dimensions": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0
+        },
+        "missing_numerical_measures": {
+          "index": 0,
+          "inflation": 0
+        },
+        "missing_hierarchy_metadata": {
+          "group": 2,
+          "class": 8,
+          "sub_class": 42,
+          "item": 142,
+          "code": 0
+        },
+        "missing_imputation_flag": 142
+      },
+      "intra_file_duplicate_rows": 0,
+      "geography_coverage": [
+        "Tamil Nadu"
+      ],
+      "sector_coverage": [
+        "Combined"
+      ],
+      "division_coverage": [
+        "Food and beverages"
+      ],
+      "category_counts": {
+        "groups": 3,
+        "classes": 17,
+        "sub_classes": 50,
+        "items": 145,
+        "codes": 216
+      },
+      "time_period_coverage": {
+        "years": [
+          2026
+        ],
+        "months": [
+          "October",
+          "September"
+        ]
+      },
+      "base_years": [
+        2024
+      ],
+      "series": [
+        "Current"
+      ],
+      "units": {
+        "index": "Index (Base Year 2024 = 100)",
+        "inflation": "Percent (YoY)"
+      },
+      "numerical_ranges": {
+        "index_min": 49.92,
+        "index_max": 161.76,
+        "inflation_min": -38.29,
+        "inflation_max": 105.04
+      },
+      "release_status_column_present": false
+    },
+    {
+      "filename": "tamil_nadu_combined_general_2026_jan_oct.csv",
+      "description": "Tamil Nadu Combined headline CPI (General) monthly series for January\u2013October 2026.",
+      "row_count": 10,
+      "column_count": 15,
+      "columns": [
+        "base_year",
+        "series",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "division",
+        "group",
+        "class",
+        "sub_class",
+        "item",
+        "code",
+        "index",
+        "inflation",
+        "imputation"
+      ],
+      "schema_matches_expected": true,
+      "dtypes": {
+        "base_year": "int64",
+        "series": "str",
+        "year": "int64",
+        "month": "str",
+        "state": "str",
+        "sector": "str",
+        "division": "str",
+        "group": "float64",
+        "class": "float64",
+        "sub_class": "float64",
+        "item": "float64",
+        "code": "string",
+        "index": "float64",
+        "inflation": "float64",
+        "imputation": "float64"
+      },
+      "missing_values": {
+        "by_column": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0,
+          "group": 10,
+          "class": 10,
+          "sub_class": 10,
+          "item": 10,
+          "code": 10,
+          "index": 0,
+          "inflation": 0,
+          "imputation": 10
+        },
+        "missing_required_dimensions": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0
+        },
+        "missing_numerical_measures": {
+          "index": 0,
+          "inflation": 0
+        },
+        "missing_hierarchy_metadata": {
+          "group": 10,
+          "class": 10,
+          "sub_class": 10,
+          "item": 10,
+          "code": 10
+        },
+        "missing_imputation_flag": 10
+      },
+      "intra_file_duplicate_rows": 0,
+      "geography_coverage": [
+        "Tamil Nadu"
+      ],
+      "sector_coverage": [
+        "Combined"
+      ],
+      "division_coverage": [
+        "CPI (General)"
+      ],
+      "category_counts": {
+        "groups": 0,
+        "classes": 0,
+        "sub_classes": 0,
+        "items": 0,
+        "codes": 0
+      },
+      "time_period_coverage": {
+        "years": [
+          2026
+        ],
+        "months": [
+          "October",
+          "September",
+          "August",
+          "July",
+          "June",
+          "May",
+          "April",
+          "March",
+          "February",
+          "January"
+        ]
+      },
+      "base_years": [
+        2024
+      ],
+      "series": [
+        "Current"
+      ],
+      "units": {
+        "index": "Index (Base Year 2024 = 100)",
+        "inflation": "Percent (YoY)"
+      },
+      "numerical_ranges": {
+        "index_min": 105.29,
+        "index_max": 111.01,
+        "inflation_min": 3.35,
+        "inflation_max": 7.29
+      },
+      "release_status_column_present": false
+    },
+    {
+      "filename": "tamil_nadu_combined_general_2026_oct.csv",
+      "description": "Tamil Nadu Combined headline CPI (General) snapshot for October 2026.",
+      "row_count": 1,
+      "column_count": 15,
+      "columns": [
+        "base_year",
+        "series",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "division",
+        "group",
+        "class",
+        "sub_class",
+        "item",
+        "code",
+        "index",
+        "inflation",
+        "imputation"
+      ],
+      "schema_matches_expected": true,
+      "dtypes": {
+        "base_year": "int64",
+        "series": "str",
+        "year": "int64",
+        "month": "str",
+        "state": "str",
+        "sector": "str",
+        "division": "str",
+        "group": "float64",
+        "class": "float64",
+        "sub_class": "float64",
+        "item": "float64",
+        "code": "string",
+        "index": "float64",
+        "inflation": "float64",
+        "imputation": "float64"
+      },
+      "missing_values": {
+        "by_column": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0,
+          "group": 1,
+          "class": 1,
+          "sub_class": 1,
+          "item": 1,
+          "code": 1,
+          "index": 0,
+          "inflation": 0,
+          "imputation": 1
+        },
+        "missing_required_dimensions": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0
+        },
+        "missing_numerical_measures": {
+          "index": 0,
+          "inflation": 0
+        },
+        "missing_hierarchy_metadata": {
+          "group": 1,
+          "class": 1,
+          "sub_class": 1,
+          "item": 1,
+          "code": 1
+        },
+        "missing_imputation_flag": 1
+      },
+      "intra_file_duplicate_rows": 0,
+      "geography_coverage": [
+        "Tamil Nadu"
+      ],
+      "sector_coverage": [
+        "Combined"
+      ],
+      "division_coverage": [
+        "CPI (General)"
+      ],
+      "category_counts": {
+        "groups": 0,
+        "classes": 0,
+        "sub_classes": 0,
+        "items": 0,
+        "codes": 0
+      },
+      "time_period_coverage": {
+        "years": [
+          2026
+        ],
+        "months": [
+          "October"
+        ]
+      },
+      "base_years": [
+        2024
+      ],
+      "series": [
+        "Current"
+      ],
+      "units": {
+        "index": "Index (Base Year 2024 = 100)",
+        "inflation": "Percent (YoY)"
+      },
+      "numerical_ranges": {
+        "index_min": 111.01,
+        "index_max": 111.01,
+        "inflation_min": 7.29,
+        "inflation_max": 7.29
+      },
+      "release_status_column_present": false
+    }
+  ]
+}

@@ -10,34 +10,44 @@
 
 ## Current Project Status
 
-- **Completed:** Initial data ingestion from source Excel files into 10 descriptive CSVs (`data/raw/cpi/`), initial validation/consolidation prototype (`data/processed/cpi_master.csv`), and **Gate 0** repository assessment and phased implementation plan.
-- **Next:** **Gate 1 (Layer A)** — configuration/environment setup, automated profiling reports (`reports/data_profile/`), PostgreSQL schema & migrations, and reproducible database loading.
+- **Completed:** **Gate 0** (repository assessment & phased plan) and **Gate 1 — Layer A** (automated profiling reports, data dictionary, PostgreSQL schema, Alembic migrations, deterministic `observation_id` & lineage loader, and automated tests).
+- **Next:** **Gate 2 — Layer B** (SKOS / RDF Data Cube / PROV-O / DCAT mappings, YAML + Pydantic CPI ontology, official aliases, and semantic rules).
 
-## Current Directory Layout
+## Directory Layout
 
 ```text
 CPI-Intelligence/
 ├── PROJECT_MASTER_REFERENCE.md   # Authoritative architecture, data, ontology, eval & setup reference
 ├── README.md                     # Project overview and quick start
+├── docker-compose.yml            # PostgreSQL 16 + Neo4j 5 services
+├── pytest.ini                    # Pytest root & test path configuration
 ├── requirements.txt              # Python dependencies
+├── .env.example                  # Environment variable template
+├── backend/                      # Core config, DB ORM, data pipeline (and future semantic/retrieval/API)
 ├── data/
 │   ├── raw/cpi/                  # 10 MoSPI CPI CSV files (7,265 raw rows)
-│   └── processed/cpi_master.csv  # Consolidated deduplicated dataset (7,042 rows)
-├── tools/                        # Data inspection, validation, and consolidation scripts
-├── database/                     # PostgreSQL schema, migrations, and loaders (Gate 1)
-├── agents/                       # LangGraph 5-role workflow modules (Gate 6)
-├── backend/                      # FastAPI application and retrieval engine (Gates 5–8)
-├── evaluation/                   # Ground truth, test suites, and eval reports (Gate 7)
+│   └── processed/                # cpi_master.csv (7,042 rows) & cpi_lineage_manifest.csv (7,265 rows)
+├── database/                     # Alembic configuration and schema migrations
+├── docs/                         # Data dictionary and database schema documentation
+├── reports/data_profile/         # Automated JSON & Markdown profiling/quality reports
+├── scripts/                      # CLI entry points (inspect_data.py, validate_data.py, run_pipeline.py)
+├── tests/                        # Automated test suites (test_layer_a.py)
+├── evaluation/                   # Ground truth & evaluation suite (Gate 7)
 └── frontend/                     # React + TypeScript + Tailwind + Recharts UI (Gate 8)
 ```
 
-## Quick Start (Current Baseline)
+## Quick Start & Tests (Windows PowerShell)
 
 ```powershell
-cd CPI-Intelligence
-python tools/inspect_data.py
-python tools/validate_data.py
-python tools/clean_and_consolidate.py
+cd D:\Internship-New-Venture\CPI-Intelligence
+
+# Run Gate 1 automated tests (isolated SQLite test engine)
+pytest tests/test_layer_a.py -v
+
+# Run CLI inspection, validation, and profiling
+python scripts/inspect_data.py
+python scripts/validate_data.py
+python scripts/run_pipeline.py --profile-only
 ```
 
-For full architectural decisions, data inventory, phase gates, and setup instructions, see [PROJECT_MASTER_REFERENCE.md](file:///D:/Internship-New-Venture/CPI-Intelligence/PROJECT_MASTER_REFERENCE.md).
+For full architectural decisions, database schema, phase gates, and setup instructions, see [PROJECT_MASTER_REFERENCE.md](file:///D:/Internship-New-Venture/CPI-Intelligence/PROJECT_MASTER_REFERENCE.md).

@@ -2,7 +2,7 @@
 
 > **Positioning:** An evidence-aware, semantic-guided statistical retrieval engine that understands statistical meaning, retrieves exact MoSPI CPI observations, verifies that the evidence supports the answer, and knows when to clarify or abstain.
 
-**Last Updated:** Gate 0 (Repository Inspection & Implementation Plan)  
+**Last Updated:** Gate 1 Complete (Layer A Data Profiling, Cleaning, Schema & Migrations)  
 **Primary Engineering Focus:** Layer C — Information Retrieval (supported by Layer A Data Foundation and Layer B Semantic Layer)
 
 ---
@@ -71,13 +71,14 @@ Key architectural differences reconciled between `Layer_C_Design_Note_Updated.pd
 
 ### 4.1 Current Files in `CPI-Intelligence/`
 - `data/raw/cpi/` — 10 standardized-name CSV files exported from MoSPI Excel files (`7,265` raw rows total)
-- `data/processed/cpi_master.csv` — Early consolidated prototype CSV (`7,042` unique rows after removing `223` exact snapshot overlaps; `0` conflicts)
-- `tools/inspect_data.py` — Initial CSV inspection script
-- `tools/validate_data.py` — Initial schema/bounds/conflict validation script
-- `tools/clean_and_consolidate.py` — Initial cleaning & consolidation script
-- `requirements.txt` — Currently contains `pandas>=2.0.0` and `numpy>=1.26.0`
-- Empty scaffold directories: `agents/`, `backend/`, `database/`, `evaluation/`, `frontend/`
-- Git status: Not initialized (`git` repository not yet created)
+- `data/processed/cpi_master.csv` & `cpi_lineage_manifest.csv` — Consolidated dataset (`7,042` unique rows) and complete source-row provenance (`7,265` rows)
+- `backend/` — `config.py`, `database.py`, `data_pipeline.py` (clean modular Layer A core)
+- `database/` — `alembic.ini` and `migrations/versions/001_initial_cpi_schema.py`
+- `scripts/` — Unified CLI scripts (`inspect_data.py`, `validate_data.py`, `run_pipeline.py`)
+- `docs/` & `reports/data_profile/` — Data dictionary, DB schema doc, and automated JSON/Markdown profiling reports
+- `tests/test_layer_a.py` — Automated Gate 1 verification suite
+- `evaluation/`, `frontend/` — Reserved for Gates 7 and 8
+- Git status: Not yet initialized locally (`git init` ready)
 
 ### 4.2 Local Runtime Baseline
 - **Available:** Python `3.13.14`, Node.js `v24.17.0`, npm `11.13.0`, Docker `29.6.1`, `fastapi 0.137.1`, `uvicorn 0.49.0`, `pydantic 2.13.4`, `SQLAlchemy 2.0.51`, `alembic 1.18.5`, `psycopg2-binary 2.9.12`, `pandas 3.0.3`, `numpy 2.5.1`, `PyYAML 6.0.3`, `pytest 9.1.1`.
@@ -126,9 +127,9 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
 
 | Gate | Phase | Key Deliverables | Status |
 |---|---|---|---|
-| **Gate 0** | Repository Inspection & Plan | Repository inventory, data baseline, architecture reconciliation, `PROJECT_MASTER_REFERENCE.md`, `README.md` | **In Progress (Current)** |
-| **Gate 1** | Phase 1 & 2: Layer A (Data + PostgreSQL) | `.env.example`, `docker-compose.yml`, automated profiling (`reports/data_profile/`), data dictionary, PostgreSQL schema + migrations + ORM + lineage + stable IDs, loader + tests | Pending |
-| **Gate 2** | Phase 3 & 4: Layer B (Standards + Ontology) | SKOS / RDF Data Cube / PROV-O / DCAT mappings, `ontology/cpi_ontology.yaml`, Pydantic validation, official aliases, semantic rules + tests | Pending |
+| **Gate 0** | Repository Inspection & Plan | Repository inventory, data baseline, architecture reconciliation, `PROJECT_MASTER_REFERENCE.md`, `README.md` | **Done** |
+| **Gate 1** | Phase 1 & 2: Layer A (Data + PostgreSQL) | `.env.example`, `docker-compose.yml`, automated profiling (`reports/data_profile/`), data dictionary, PostgreSQL schema + migrations + ORM + lineage + stable IDs, loader + tests | **Done** *(verified on live PostgreSQL 16 + SQLite test engine)* |
+| **Gate 2** | Phase 3 & 4: Layer B (Standards + Ontology) | SKOS / RDF Data Cube / PROV-O / DCAT mappings, `ontology/cpi_ontology.yaml`, Pydantic validation, official aliases, semantic rules + tests | **Next** |
 | **Gate 3** | Phase 5: Neo4j Knowledge Graph | Idempotent graph loader, Cypher query repository, stable PostgreSQL ID links, cycle/integrity validation tests | Pending |
 | **Gate 4** | Phase 6: Semantic Intelligence | Deterministic semantic resolution service, alias & hierarchy traversal, ambiguity detection, structured semantic context, Neo4j fallback | Pending |
 | **Gate 5** | Phase 7: Layer C Retrieval Engine | Typed query plans, allow-listed parameterized SQL retrieval functions, evidence bundles, uniqueness/null/provenance/release-status validators | Pending |
@@ -141,8 +142,25 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
 
 ## 8. Setup, API, UI, Evaluation & Future Sections (Skeleton for Subsequent Phases)
 
-> The following sections will be populated with verified implementation details, schemas, commands, and measured test metrics as each phase gate completes:
-> - **Section 9:** Database Schema, ER Diagram & Lineage Specification *(Gate 1)*
+---
+
+## 9. Database Schema, Lineage & Gate 1 Verification
+
+- **ORM & Migrations:** Implemented in [backend/database.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/database.py) and [database/migrations/versions/001_initial_cpi_schema.py](file:///D:/Internship-New-Venture/CPI-Intelligence/database/migrations/versions/001_initial_cpi_schema.py), configured via [backend/config.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/config.py) and [docker-compose.yml](file:///D:/Internship-New-Venture/CPI-Intelligence/docker-compose.yml).
+- **Tables & Verified Row Counts:**
+  - `geographies` (`2`): `ALL_INDIA`, `TAMIL_NADU`
+  - `sectors` (`3`): `COMBINED`, `RURAL`, `URBAN`
+  - `classifications` (`220`): `CPI_GENERAL` (`headline`) + `219` Food & Beverages COICOP nodes (`division` → `group` → `class` → `sub_class` → `item`), with verified `parent_classification_id` links (`0` orphaned child classifications)
+  - `time_periods` (`10`): `2026-01` through `2026-10`
+  - `datasets` (`10`): One record per raw CSV file
+  - `cpi_observations` (`7,042`): Enforces unique business key `(base_year, series, geography_id, sector_id, classification_id, period_id)` and deterministic `observation_id` (e.g., `OBS_2024_CURRENT_2026-10_ALL_INDIA_COMBINED_CPI_GENERAL`)
+  - `data_lineage` (`7,265`): Preserves every raw CSV row (`7,042` primary + `223` identical duplicate snapshot references)
+- **Automated Profiling & Docs:** Generated in [data_profile_report.json](file:///D:/Internship-New-Venture/CPI-Intelligence/reports/data_profile/data_profile_report.json), [data_profile_report.md](file:///D:/Internship-New-Venture/CPI-Intelligence/reports/data_profile/data_profile_report.md), [data_quality_report.md](file:///D:/Internship-New-Venture/CPI-Intelligence/reports/data_profile/data_quality_report.md), [data_dictionary.md](file:///D:/Internship-New-Venture/CPI-Intelligence/docs/data_dictionary.md), and [database.md](file:///D:/Internship-New-Venture/CPI-Intelligence/docs/database.md).
+- **Verification Note:**
+  - `pytest tests/test_layer_a.py -v` passed `4/4` tests on the isolated SQLite test engine.
+  - **Live PostgreSQL 16 Verified (`127.0.0.1:5433`):** `alembic -c database/alembic.ini upgrade head` applied `001_initial_cpi_schema`, `python scripts/run_pipeline.py` loaded `7,042` unique observations and `7,265` lineage records, and idempotent rerun inserted `0` duplicates. Note: Host port `5433` is mapped to container `5432` to avoid colliding with a local Windows PostgreSQL service listening on `::1:5432`.
+
+> **Pending Sections for Subsequent Gates:**
 > - **Section 10:** Semantic Standards Mapping & CPI Ontology Reference *(Gate 2)*
 > - **Section 11:** Neo4j Knowledge Graph & Semantic Resolution Service *(Gates 3–4)*
 > - **Section 12:** Layer C Retrieval Functions, Evidence Validator & LangGraph Workflow *(Gates 5–6)*
