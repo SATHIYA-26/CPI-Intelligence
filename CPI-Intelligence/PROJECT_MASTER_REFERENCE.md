@@ -2,7 +2,7 @@
 
 > **Positioning:** An evidence-aware, semantic-guided statistical retrieval engine that understands statistical meaning, retrieves exact MoSPI CPI observations, verifies that the evidence supports the answer, and knows when to clarify or abstain.
 
-**Last Updated:** Gate 4 Complete (Semantic Intelligence Service & Neo4j Fallback Verified)  
+**Last Updated:** Gate 5 Complete (Layer C Retrieval Engine, Typed Query Planner & Evidence Validator)  
 **Primary Engineering Focus:** Layer C — Information Retrieval (supported by Layer A Data Foundation and Layer B Semantic Layer)
 
 ---
@@ -132,8 +132,8 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
 | **Gate 2** | Phase 3 & 4: Layer B (Standards + Ontology) | SKOS / RDF Data Cube / PROV-O / DCAT mappings, `ontology/cpi_ontology.yaml`, Pydantic validation, official aliases, semantic rules + tests | **Done** |
 | **Gate 3** | Phase 5: Neo4j Knowledge Graph | Idempotent graph loader, Cypher query repository, stable PostgreSQL ID links, cycle/integrity validation tests | **Done** *(verified on live Neo4j 5 + PostgreSQL 16)* |
 | **Gate 4** | Phase 6: Semantic Intelligence | Deterministic semantic resolution service, alias & hierarchy traversal, ambiguity detection, structured semantic context, Neo4j fallback | **Done** *(verified on live Neo4j 5 + fallback tests)* |
-| **Gate 5** | Phase 7: Layer C Retrieval Engine | Typed query plans, allow-listed parameterized SQL retrieval functions, evidence bundles, uniqueness/null/provenance/release-status validators | **Next** |
-| **Gate 6** | Phase 8: 5-Role LangGraph Workflow | Shared typed state, 5 coordinated nodes, conditional routing, bounded retries, observability traces, Ollama/deterministic fallback | Pending |
+| **Gate 5** | Phase 7: Layer C Retrieval Engine | Typed query plans, allow-listed parameterized SQL retrieval functions, evidence bundles, uniqueness/null/provenance/release-status validators | **Done** *(verified on live PostgreSQL 16 + SQLite test engine)* |
+| **Gate 6** | Phase 8: 5-Role LangGraph Workflow | Shared typed state, 5 coordinated nodes, conditional routing, bounded retries, observability traces, Ollama/deterministic fallback | **Next** |
 | **Gate 7** | Phase 9: Evaluation & Guardrails | Manual query-plan & observation ground truth, Cases A–P guardrail tests, metrics calculator, `evaluation_report.json` & `.md` | Pending |
 | **Gate 8** | Phase 10 & 11: FastAPI + React UI | Versioned REST endpoints (`/api/v1/*`), responsive React + TypeScript + Tailwind + Recharts UI (Overview, Ask CPI, Explore, Trends, Compare, About Data), Vitest + API tests | Pending |
 | **Gate 9** | Phase 12: Integration & Readiness | Full end-to-end verification, final `PROJECT_MASTER_REFERENCE.md` update, demo & deployment verification | Pending |
@@ -179,8 +179,16 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
 
 - **Gate 4 Semantic Resolution Service:** Implemented in [semantic.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/semantic.py) and documented in [semantic_intelligence.md](file:///D:/Internship-New-Venture/CPI-Intelligence/docs/semantic_intelligence.md). `SemanticResolver.resolve()` converts raw terms into a typed `SemanticContext` with `semantic_status` (`RESOLVED`, `RESOLVED_WITH_AMBIGUITY`, `MISSING_FILTERS`, `AMBIGUOUS_CONCEPT`, `UNSUPPORTED_CONCEPT`, `GRAPH_UNAVAILABLE`), COICOP ancestor/child hierarchy, PostgreSQL observation pointers, ambiguity clarification prompts, and an explicit audited fallback (`ontology_postgres_fallback`) when Neo4j is unreachable.
 
+---
+
+## 12. Layer C Retrieval Functions & Evidence Validation (Gate 5)
+
+- **Evidence Models & Status Enum:** [evidence.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/evidence.py) defines `SystemStatus` (`VALID`, `NEEDS_CLARIFICATION`, `NO_DATA`, `INVALID_RESULT`, `TOOL_ERROR`, `UNSUPPORTED_REQUEST`), `QuestionRequirements`, `QueryPlan`, `EvidenceRecord`, `ComparisonDelta`, and `EvidenceBundle`.
+- **Parameterized SQL Retrieval:** [retrieval.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/retrieval.py) exposes `9` allow-listed parameterized SQLAlchemy queries (`get_cpi_observation`, `get_cpi_by_geography`, `get_cpi_by_category`, `get_cpi_by_sector`, `get_historical_cpi`, `compare_cpi_periods`, `get_cpi_trend`, `get_available_periods`, `get_available_categories`), never allowing raw LLM SQL.
+- **Deterministic Query Planner & Evidence Validator:** [query_planner.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/query_planner.py) and [validation.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/validation.py) enforce measure/unit alignment, null-not-zero rules, filter fidelity, identical duplicate deduplication vs. conflicting duplicate rejection, multi-sector clarification, partial comparison flagging, and `TOOL_ERROR` vs. `NO_DATA` separation. Documented in [retrieval.md](file:///D:/Internship-New-Venture/CPI-Intelligence/docs/retrieval.md).
+
 > **Pending Sections for Subsequent Gates:**
-> - **Section 12:** Layer C Retrieval Functions, Evidence Validator & LangGraph Workflow *(Gates 5–6)*
+> - **Section 13:** Five-Role LangGraph Workflow, Ground Truth & Evaluation *(Gates 6–7)*
 > - **Section 11:** Neo4j Knowledge Graph & Semantic Resolution Service *(Gates 3–4)*
 > - **Section 12:** Layer C Retrieval Functions, Evidence Validator & LangGraph Workflow *(Gates 5–6)*
 > - **Section 13:** Ground Truth, Evaluation Metrics & Failure Analysis *(Gate 7)*
