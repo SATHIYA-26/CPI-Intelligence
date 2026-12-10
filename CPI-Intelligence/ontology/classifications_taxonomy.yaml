@@ -1,0 +1,1324 @@
+version: 1.0.0
+total_classifications: 220
+classifications:
+- canonical_code: CPI_GENERAL
+  source_code: null
+  official_label: CPI (General)
+  hierarchy_level: headline
+  parent_code: null
+  division: CPI (General)
+- canonical_code: '01'
+  source_code: '01'
+  official_label: Food and beverages
+  hierarchy_level: division
+  parent_code: null
+  division: Food and beverages
+- canonical_code: '01.1'
+  source_code: '01.1'
+  official_label: Food
+  hierarchy_level: group
+  parent_code: '01'
+  division: Food and beverages
+- canonical_code: '01.2'
+  source_code: '01.2'
+  official_label: Beverages
+  hierarchy_level: group
+  parent_code: '01'
+  division: Food and beverages
+- canonical_code: '01.3'
+  source_code: '01.3'
+  official_label: Services for processing primary goods for food
+  hierarchy_level: group
+  parent_code: '01'
+  division: Food and beverages
+- canonical_code: 01.1.1
+  source_code: 01.1.1
+  official_label: Cereals and cereal products
+  hierarchy_level: class
+  parent_code: '01.1'
+  division: Food and beverages
+- canonical_code: 01.1.2
+  source_code: 01.1.2
+  official_label: Meat, fresh, chilled or frozen
+  hierarchy_level: class
+  parent_code: '01.1'
+  division: Food and beverages
+- canonical_code: 01.1.3
+  source_code: 01.1.3
+  official_label: Fish and other seafood
+  hierarchy_level: class
+  parent_code: '01.1'
+  division: Food and beverages
+- canonical_code: 01.1.4
+  source_code: 01.1.4
+  official_label: Milk, other dairy products and eggs
+  hierarchy_level: class
+  parent_code: '01.1'
+  division: Food and beverages
+- canonical_code: 01.1.5
+  source_code: 01.1.5
+  official_label: Oils and fats
+  hierarchy_level: class
+  parent_code: '01.1'
+  division: Food and beverages
+- canonical_code: 01.1.6
+  source_code: 01.1.6
+  official_label: Fruits and nuts
+  hierarchy_level: class
+  parent_code: '01.1'
+  division: Food and beverages
+- canonical_code: 01.1.7
+  source_code: 01.1.7
+  official_label: Vegetables, tubers, plantains, cooking bananas and pulses
+  hierarchy_level: class
+  parent_code: '01.1'
+  division: Food and beverages
+- canonical_code: 01.1.8
+  source_code: 01.1.8
+  official_label: Sugar, confectionery and desserts
+  hierarchy_level: class
+  parent_code: '01.1'
+  division: Food and beverages
+- canonical_code: 01.1.9
+  source_code: 01.1.9
+  official_label: Ready-made food and other food products
+  hierarchy_level: class
+  parent_code: '01.1'
+  division: Food and beverages
+- canonical_code: 01.2.1
+  source_code: 01.2.1
+  official_label: Fruit and vegetable juices
+  hierarchy_level: class
+  parent_code: '01.2'
+  division: Food and beverages
+- canonical_code: 01.2.2
+  source_code: 01.2.2
+  official_label: Coffee and coffee substitutes
+  hierarchy_level: class
+  parent_code: '01.2'
+  division: Food and beverages
+- canonical_code: 01.2.3
+  source_code: 01.2.3
+  official_label: Tea, maté and other plant-derived products for infusion
+  hierarchy_level: class
+  parent_code: '01.2'
+  division: Food and beverages
+- canonical_code: 01.2.4
+  source_code: 01.2.4
+  official_label: Cocoa drinks
+  hierarchy_level: class
+  parent_code: '01.2'
+  division: Food and beverages
+- canonical_code: 01.2.5
+  source_code: 01.2.5
+  official_label: Water
+  hierarchy_level: class
+  parent_code: '01.2'
+  division: Food and beverages
+- canonical_code: 01.2.6
+  source_code: 01.2.6
+  official_label: Soft drinks
+  hierarchy_level: class
+  parent_code: '01.2'
+  division: Food and beverages
+- canonical_code: 01.2.9
+  source_code: 01.2.9
+  official_label: Other beverages
+  hierarchy_level: class
+  parent_code: '01.2'
+  division: Food and beverages
+- canonical_code: 01.3.0
+  source_code: 01.3.0
+  official_label: Services for processing primary goods for food
+  hierarchy_level: class
+  parent_code: '01.3'
+  division: Food and beverages
+- canonical_code: 01.1.1.1
+  source_code: 01.1.1.1
+  official_label: Cereals
+  hierarchy_level: sub_class
+  parent_code: 01.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.2
+  source_code: 01.1.1.2
+  official_label: Flour of cereals
+  hierarchy_level: sub_class
+  parent_code: 01.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.3
+  source_code: 01.1.1.3
+  official_label: Bread and bakery products
+  hierarchy_level: sub_class
+  parent_code: 01.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.4
+  source_code: 01.1.1.4
+  official_label: Breakfast cereals
+  hierarchy_level: sub_class
+  parent_code: 01.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.5
+  source_code: 01.1.1.5
+  official_label: Macaroni, noodles, couscous and similar pasta products
+  hierarchy_level: sub_class
+  parent_code: 01.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.9
+  source_code: 01.1.1.9
+  official_label: Other milled cereal and grain products
+  hierarchy_level: sub_class
+  parent_code: 01.1.1
+  division: Food and beverages
+- canonical_code: 01.1.2.2
+  source_code: 01.1.2.2
+  official_label: Meat, fresh, chilled or frozen
+  hierarchy_level: sub_class
+  parent_code: 01.1.2
+  division: Food and beverages
+- canonical_code: 01.1.3.1
+  source_code: 01.1.3.1
+  official_label: Fish and prawn
+  hierarchy_level: sub_class
+  parent_code: 01.1.3
+  division: Food and beverages
+- canonical_code: 01.1.4.1
+  source_code: 01.1.4.1
+  official_label: 'Milk: liquid'
+  hierarchy_level: sub_class
+  parent_code: 01.1.4
+  division: Food and beverages
+- canonical_code: 01.1.4.3
+  source_code: 01.1.4.3
+  official_label: 'Milk: condensed/ powder'
+  hierarchy_level: sub_class
+  parent_code: 01.1.4
+  division: Food and beverages
+- canonical_code: 01.1.4.5
+  source_code: 01.1.4.5
+  official_label: Cheese
+  hierarchy_level: sub_class
+  parent_code: 01.1.4
+  division: Food and beverages
+- canonical_code: 01.1.4.6
+  source_code: 01.1.4.6
+  official_label: Curd, Yoghurt and similar products
+  hierarchy_level: sub_class
+  parent_code: 01.1.4
+  division: Food and beverages
+- canonical_code: 01.1.4.7
+  source_code: 01.1.4.7
+  official_label: Milk-based dessert and beverages
+  hierarchy_level: sub_class
+  parent_code: 01.1.4
+  division: Food and beverages
+- canonical_code: 01.1.4.8
+  source_code: 01.1.4.8
+  official_label: Eggs
+  hierarchy_level: sub_class
+  parent_code: 01.1.4
+  division: Food and beverages
+- canonical_code: 01.1.4.9
+  source_code: 01.1.4.9
+  official_label: Other dairy products
+  hierarchy_level: sub_class
+  parent_code: 01.1.4
+  division: Food and beverages
+- canonical_code: 01.1.5.1
+  source_code: 01.1.5.1
+  official_label: Vegetable oils
+  hierarchy_level: sub_class
+  parent_code: 01.1.5
+  division: Food and beverages
+- canonical_code: 01.1.5.2
+  source_code: 01.1.5.2
+  official_label: Butter and other oils and fats derived from milk
+  hierarchy_level: sub_class
+  parent_code: 01.1.5
+  division: Food and beverages
+- canonical_code: 01.1.5.3
+  source_code: 01.1.5.3
+  official_label: Margarine and similar preparations
+  hierarchy_level: sub_class
+  parent_code: 01.1.5
+  division: Food and beverages
+- canonical_code: 01.1.6.1
+  source_code: 01.1.6.1
+  official_label: Dates, figs and tropical fruits, fresh
+  hierarchy_level: sub_class
+  parent_code: 01.1.6
+  division: Food and beverages
+- canonical_code: 01.1.6.2
+  source_code: 01.1.6.2
+  official_label: Citrus fruits, fresh
+  hierarchy_level: sub_class
+  parent_code: 01.1.6
+  division: Food and beverages
+- canonical_code: 01.1.6.3
+  source_code: 01.1.6.3
+  official_label: Stone fruits and pome fruits, fresh
+  hierarchy_level: sub_class
+  parent_code: 01.1.6
+  division: Food and beverages
+- canonical_code: 01.1.6.4
+  source_code: 01.1.6.4
+  official_label: Berries, fresh
+  hierarchy_level: sub_class
+  parent_code: 01.1.6
+  division: Food and beverages
+- canonical_code: 01.1.6.5
+  source_code: 01.1.6.5
+  official_label: Other fruits, fresh
+  hierarchy_level: sub_class
+  parent_code: 01.1.6
+  division: Food and beverages
+- canonical_code: 01.1.6.7
+  source_code: 01.1.6.7
+  official_label: Fruits, dried and dehydrated
+  hierarchy_level: sub_class
+  parent_code: 01.1.6
+  division: Food and beverages
+- canonical_code: 01.1.6.8
+  source_code: 01.1.6.8
+  official_label: Nuts, in shell or shelled
+  hierarchy_level: sub_class
+  parent_code: 01.1.6
+  division: Food and beverages
+- canonical_code: 01.1.7.1
+  source_code: 01.1.7.1
+  official_label: Leafy or stem vegetables, fresh or chilled
+  hierarchy_level: sub_class
+  parent_code: 01.1.7
+  division: Food and beverages
+- canonical_code: 01.1.7.2
+  source_code: 01.1.7.2
+  official_label: Fruit-bearing vegetables, fresh or chilled
+  hierarchy_level: sub_class
+  parent_code: 01.1.7
+  division: Food and beverages
+- canonical_code: 01.1.7.3
+  source_code: 01.1.7.3
+  official_label: Green leguminous vegetables, fresh or chilled
+  hierarchy_level: sub_class
+  parent_code: 01.1.7
+  division: Food and beverages
+- canonical_code: 01.1.7.4
+  source_code: 01.1.7.4
+  official_label: Other vegetables, fresh or chilled
+  hierarchy_level: sub_class
+  parent_code: 01.1.7
+  division: Food and beverages
+- canonical_code: 01.1.7.5
+  source_code: 01.1.7.5
+  official_label: Tubers, plantains and cooking bananas, fresh or chilled
+  hierarchy_level: sub_class
+  parent_code: 01.1.7
+  division: Food and beverages
+- canonical_code: 01.1.7.6
+  source_code: 01.1.7.6
+  official_label: Pulses
+  hierarchy_level: sub_class
+  parent_code: 01.1.7
+  division: Food and beverages
+- canonical_code: 01.1.7.9
+  source_code: 01.1.7.9
+  official_label: Vegetables, tubers, plantains, cooking bananas and pulses ground,
+    and in other preparations
+  hierarchy_level: sub_class
+  parent_code: 01.1.7
+  division: Food and beverages
+- canonical_code: 01.1.8.1
+  source_code: 01.1.8.1
+  official_label: Cane sugar and beet sugar
+  hierarchy_level: sub_class
+  parent_code: 01.1.8
+  division: Food and beverages
+- canonical_code: 01.1.8.3
+  source_code: 01.1.8.3
+  official_label: Jams, marmalades, fruit jellies, purées and pastes, and honey
+  hierarchy_level: sub_class
+  parent_code: 01.1.8
+  division: Food and beverages
+- canonical_code: 01.1.8.5
+  source_code: 01.1.8.5
+  official_label: Chocolate, cocoa and cocoa-based food products
+  hierarchy_level: sub_class
+  parent_code: 01.1.8
+  division: Food and beverages
+- canonical_code: 01.1.8.6
+  source_code: 01.1.8.6
+  official_label: Ice, ice cream and sorbets
+  hierarchy_level: sub_class
+  parent_code: 01.1.8
+  division: Food and beverages
+- canonical_code: 01.1.8.9
+  source_code: 01.1.8.9
+  official_label: Other sugar confectionery and desserts
+  hierarchy_level: sub_class
+  parent_code: 01.1.8
+  division: Food and beverages
+- canonical_code: 01.1.9.1
+  source_code: 01.1.9.1
+  official_label: Ready-made food
+  hierarchy_level: sub_class
+  parent_code: 01.1.9
+  division: Food and beverages
+- canonical_code: 01.1.9.2
+  source_code: 01.1.9.2
+  official_label: Baby food
+  hierarchy_level: sub_class
+  parent_code: 01.1.9
+  division: Food and beverages
+- canonical_code: 01.1.9.3
+  source_code: 01.1.9.3
+  official_label: Salt, condiments and sauces
+  hierarchy_level: sub_class
+  parent_code: 01.1.9
+  division: Food and beverages
+- canonical_code: 01.1.9.4
+  source_code: 01.1.9.4
+  official_label: Spices, culinary herbs and seeds
+  hierarchy_level: sub_class
+  parent_code: 01.1.9
+  division: Food and beverages
+- canonical_code: 01.1.9.9
+  source_code: 01.1.9.9
+  official_label: Other food products n.e.c.
+  hierarchy_level: sub_class
+  parent_code: 01.1.9
+  division: Food and beverages
+- canonical_code: 01.2.1.0
+  source_code: 01.2.1.0
+  official_label: Fruit and vegetable juices
+  hierarchy_level: sub_class
+  parent_code: 01.2.1
+  division: Food and beverages
+- canonical_code: 01.2.2.0
+  source_code: 01.2.2.0
+  official_label: 'Coffee: powder'
+  hierarchy_level: sub_class
+  parent_code: 01.2.2
+  division: Food and beverages
+- canonical_code: 01.2.3.0
+  source_code: 01.2.3.0
+  official_label: 'Tea: leaf'
+  hierarchy_level: sub_class
+  parent_code: 01.2.3
+  division: Food and beverages
+- canonical_code: 01.2.4.0
+  source_code: 01.2.4.0
+  official_label: Cocoa drinks
+  hierarchy_level: sub_class
+  parent_code: 01.2.4
+  division: Food and beverages
+- canonical_code: 01.2.5.0
+  source_code: 01.2.5.0
+  official_label: Packaged water
+  hierarchy_level: sub_class
+  parent_code: 01.2.5
+  division: Food and beverages
+- canonical_code: 01.2.6.0
+  source_code: 01.2.6.0
+  official_label: Soda drinks
+  hierarchy_level: sub_class
+  parent_code: 01.2.6
+  division: Food and beverages
+- canonical_code: 01.2.9.0
+  source_code: 01.2.9.0
+  official_label: Other beverages
+  hierarchy_level: sub_class
+  parent_code: 01.2.9
+  division: Food and beverages
+- canonical_code: 01.3.0.0
+  source_code: 01.3.0.0
+  official_label: Services for processing primary goods for food
+  hierarchy_level: sub_class
+  parent_code: 01.3.0
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.01
+  source_code: 01.1.1.1.1.01
+  official_label: Rice
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.02
+  source_code: 01.1.1.1.1.02
+  official_label: Wheat
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.03
+  source_code: 01.1.1.1.1.03
+  official_label: Jowar and its products
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.04
+  source_code: 01.1.1.1.1.04
+  official_label: Ragi and its products
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.05
+  source_code: 01.1.1.1.1.05
+  official_label: Bajra and its products
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.06
+  source_code: 01.1.1.1.1.06
+  official_label: Maize and its products
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.07
+  source_code: 01.1.1.1.1.07
+  official_label: Small millets and its products
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.08
+  source_code: 01.1.1.1.1.08
+  official_label: Barley and its products
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.09
+  source_code: 01.1.1.1.1.09
+  official_label: Other cereals and products
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.10
+  source_code: 01.1.1.1.1.10
+  official_label: Other wheat products
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.11
+  source_code: 01.1.1.1.1.11
+  official_label: Rice PDS
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.1.1.12
+  source_code: 01.1.1.1.1.12
+  official_label: Wheat PDS
+  hierarchy_level: item
+  parent_code: 01.1.1.1
+  division: Food and beverages
+- canonical_code: 01.1.1.2.1.01
+  source_code: 01.1.1.2.1.01
+  official_label: Wheat atta
+  hierarchy_level: item
+  parent_code: 01.1.1.2
+  division: Food and beverages
+- canonical_code: 01.1.1.2.1.02
+  source_code: 01.1.1.2.1.02
+  official_label: Maida
+  hierarchy_level: item
+  parent_code: 01.1.1.2
+  division: Food and beverages
+- canonical_code: 01.1.1.2.1.03
+  source_code: 01.1.1.2.1.03
+  official_label: Wheat atta PDS
+  hierarchy_level: item
+  parent_code: 01.1.1.2
+  division: Food and beverages
+- canonical_code: 01.1.1.3.1.01
+  source_code: 01.1.1.3.1.01
+  official_label: Biscuits
+  hierarchy_level: item
+  parent_code: 01.1.1.3
+  division: Food and beverages
+- canonical_code: 01.1.1.3.1.02
+  source_code: 01.1.1.3.1.02
+  official_label: Chips , nachos, puffs, wafers, etc.
+  hierarchy_level: item
+  parent_code: 01.1.1.3
+  division: Food and beverages
+- canonical_code: 01.1.1.3.1.03
+  source_code: 01.1.1.3.1.03
+  official_label: Cake, pastry
+  hierarchy_level: item
+  parent_code: 01.1.1.3
+  division: Food and beverages
+- canonical_code: 01.1.1.3.1.04
+  source_code: 01.1.1.3.1.04
+  official_label: Bread (bakery)
+  hierarchy_level: item
+  parent_code: 01.1.1.3
+  division: Food and beverages
+- canonical_code: 01.1.1.4.1.01
+  source_code: 01.1.1.4.1.01
+  official_label: Breakfast cereals
+  hierarchy_level: item
+  parent_code: 01.1.1.4
+  division: Food and beverages
+- canonical_code: 01.1.1.4.1.02
+  source_code: 01.1.1.4.1.02
+  official_label: Muri
+  hierarchy_level: item
+  parent_code: 01.1.1.4
+  division: Food and beverages
+- canonical_code: 01.1.1.4.1.03
+  source_code: 01.1.1.4.1.03
+  official_label: Other rice products
+  hierarchy_level: item
+  parent_code: 01.1.1.4
+  division: Food and beverages
+- canonical_code: 01.1.1.5.1.01
+  source_code: 01.1.1.5.1.01
+  official_label: Noodles
+  hierarchy_level: item
+  parent_code: 01.1.1.5
+  division: Food and beverages
+- canonical_code: 01.1.1.5.1.02
+  source_code: 01.1.1.5.1.02
+  official_label: Vermicelli (sewai)
+  hierarchy_level: item
+  parent_code: 01.1.1.5
+  division: Food and beverages
+- canonical_code: 01.1.1.9.1.01
+  source_code: 01.1.1.9.1.01
+  official_label: Suji, rawa
+  hierarchy_level: item
+  parent_code: 01.1.1.9
+  division: Food and beverages
+- canonical_code: 01.1.1.9.1.02
+  source_code: 01.1.1.9.1.02
+  official_label: Chidwa
+  hierarchy_level: item
+  parent_code: 01.1.1.9
+  division: Food and beverages
+- canonical_code: 01.1.2.2.1.01
+  source_code: 01.1.2.2.1.01
+  official_label: Chicken
+  hierarchy_level: item
+  parent_code: 01.1.2.2
+  division: Food and beverages
+- canonical_code: 01.1.2.2.1.02
+  source_code: 01.1.2.2.1.02
+  official_label: Goat meat/ mutton
+  hierarchy_level: item
+  parent_code: 01.1.2.2
+  division: Food and beverages
+- canonical_code: 01.1.2.2.1.03
+  source_code: 01.1.2.2.1.03
+  official_label: Beef/ buffalo meat
+  hierarchy_level: item
+  parent_code: 01.1.2.2
+  division: Food and beverages
+- canonical_code: 01.1.2.2.1.04
+  source_code: 01.1.2.2.1.04
+  official_label: Pork
+  hierarchy_level: item
+  parent_code: 01.1.2.2
+  division: Food and beverages
+- canonical_code: 01.1.2.2.1.05
+  source_code: 01.1.2.2.1.05
+  official_label: 'Others: birds, crab,oyster, etc.'
+  hierarchy_level: item
+  parent_code: 01.1.2.2
+  division: Food and beverages
+- canonical_code: 01.1.3.1.1.01
+  source_code: 01.1.3.1.1.01
+  official_label: Fish and prawn
+  hierarchy_level: item
+  parent_code: 01.1.3.1
+  division: Food and beverages
+- canonical_code: 01.1.4.1.1.01
+  source_code: 01.1.4.1.1.01
+  official_label: 'Milk: liquid'
+  hierarchy_level: item
+  parent_code: 01.1.4.1
+  division: Food and beverages
+- canonical_code: 01.1.4.3.1.01
+  source_code: 01.1.4.3.1.01
+  official_label: 'Milk: condensed/ powder'
+  hierarchy_level: item
+  parent_code: 01.1.4.3
+  division: Food and beverages
+- canonical_code: 01.1.4.5.1.01
+  source_code: 01.1.4.5.1.01
+  official_label: Paneer
+  hierarchy_level: item
+  parent_code: 01.1.4.5
+  division: Food and beverages
+- canonical_code: 01.1.4.5.1.02
+  source_code: 01.1.4.5.1.02
+  official_label: Cheese
+  hierarchy_level: item
+  parent_code: 01.1.4.5
+  division: Food and beverages
+- canonical_code: 01.1.4.6.1.01
+  source_code: 01.1.4.6.1.01
+  official_label: Curd, yogurt
+  hierarchy_level: item
+  parent_code: 01.1.4.6
+  division: Food and beverages
+- canonical_code: 01.1.4.6.1.02
+  source_code: 01.1.4.6.1.02
+  official_label: Butter milk
+  hierarchy_level: item
+  parent_code: 01.1.4.6
+  division: Food and beverages
+- canonical_code: 01.1.4.6.1.03
+  source_code: 01.1.4.6.1.03
+  official_label: Lassi
+  hierarchy_level: item
+  parent_code: 01.1.4.6
+  division: Food and beverages
+- canonical_code: 01.1.4.7.1.01
+  source_code: 01.1.4.7.1.01
+  official_label: 'Tea: cups'
+  hierarchy_level: item
+  parent_code: 01.1.4.7
+  division: Food and beverages
+- canonical_code: 01.1.4.7.1.02
+  source_code: 01.1.4.7.1.02
+  official_label: Prepared sweets- milk based
+  hierarchy_level: item
+  parent_code: 01.1.4.7
+  division: Food and beverages
+- canonical_code: 01.1.4.7.1.03
+  source_code: 01.1.4.7.1.03
+  official_label: 'Coffee: cups'
+  hierarchy_level: item
+  parent_code: 01.1.4.7
+  division: Food and beverages
+- canonical_code: 01.1.4.8.1.01
+  source_code: 01.1.4.8.1.01
+  official_label: Eggs
+  hierarchy_level: item
+  parent_code: 01.1.4.8
+  division: Food and beverages
+- canonical_code: 01.1.4.9.1.01
+  source_code: 01.1.4.9.1.01
+  official_label: Other milk products
+  hierarchy_level: item
+  parent_code: 01.1.4.9
+  division: Food and beverages
+- canonical_code: 01.1.5.1.1.01
+  source_code: 01.1.5.1.1.01
+  official_label: Refined oil
+  hierarchy_level: item
+  parent_code: 01.1.5.1
+  division: Food and beverages
+- canonical_code: 01.1.5.1.1.02
+  source_code: 01.1.5.1.1.02
+  official_label: Mustard oil
+  hierarchy_level: item
+  parent_code: 01.1.5.1
+  division: Food and beverages
+- canonical_code: 01.1.5.1.1.03
+  source_code: 01.1.5.1.1.03
+  official_label: Groundnut oil
+  hierarchy_level: item
+  parent_code: 01.1.5.1
+  division: Food and beverages
+- canonical_code: 01.1.5.1.1.04
+  source_code: 01.1.5.1.1.04
+  official_label: Coconut oil
+  hierarchy_level: item
+  parent_code: 01.1.5.1
+  division: Food and beverages
+- canonical_code: 01.1.5.1.1.05
+  source_code: 01.1.5.1.1.05
+  official_label: Edible oil
+  hierarchy_level: item
+  parent_code: 01.1.5.1
+  division: Food and beverages
+- canonical_code: 01.1.5.1.1.06
+  source_code: 01.1.5.1.1.06
+  official_label: Edible oil PDS
+  hierarchy_level: item
+  parent_code: 01.1.5.1
+  division: Food and beverages
+- canonical_code: 01.1.5.2.1.01
+  source_code: 01.1.5.2.1.01
+  official_label: Ghee
+  hierarchy_level: item
+  parent_code: 01.1.5.2
+  division: Food and beverages
+- canonical_code: 01.1.5.2.1.02
+  source_code: 01.1.5.2.1.02
+  official_label: Butter
+  hierarchy_level: item
+  parent_code: 01.1.5.2
+  division: Food and beverages
+- canonical_code: 01.1.5.3.1.01
+  source_code: 01.1.5.3.1.01
+  official_label: Vanaspati and margarine
+  hierarchy_level: item
+  parent_code: 01.1.5.3
+  division: Food and beverages
+- canonical_code: 01.1.6.1.1.01
+  source_code: 01.1.6.1.1.01
+  official_label: Banana
+  hierarchy_level: item
+  parent_code: 01.1.6.1
+  division: Food and beverages
+- canonical_code: 01.1.6.1.1.02
+  source_code: 01.1.6.1.1.02
+  official_label: Mango
+  hierarchy_level: item
+  parent_code: 01.1.6.1
+  division: Food and beverages
+- canonical_code: 01.1.6.1.1.03
+  source_code: 01.1.6.1.1.03
+  official_label: Green coconut
+  hierarchy_level: item
+  parent_code: 01.1.6.1
+  division: Food and beverages
+- canonical_code: 01.1.6.1.1.04
+  source_code: 01.1.6.1.1.04
+  official_label: Coconut
+  hierarchy_level: item
+  parent_code: 01.1.6.1
+  division: Food and beverages
+- canonical_code: 01.1.6.1.1.05
+  source_code: 01.1.6.1.1.05
+  official_label: Papaya
+  hierarchy_level: item
+  parent_code: 01.1.6.1
+  division: Food and beverages
+- canonical_code: 01.1.6.1.1.06
+  source_code: 01.1.6.1.1.06
+  official_label: Guava
+  hierarchy_level: item
+  parent_code: 01.1.6.1
+  division: Food and beverages
+- canonical_code: 01.1.6.1.1.07
+  source_code: 01.1.6.1.1.07
+  official_label: Pineapple
+  hierarchy_level: item
+  parent_code: 01.1.6.1
+  division: Food and beverages
+- canonical_code: 01.1.6.1.1.08
+  source_code: 01.1.6.1.1.08
+  official_label: 'Fig: anjeer'
+  hierarchy_level: item
+  parent_code: 01.1.6.1
+  division: Food and beverages
+- canonical_code: 01.1.6.2.1.01
+  source_code: 01.1.6.2.1.01
+  official_label: Orange and sweet lime (mausami)
+  hierarchy_level: item
+  parent_code: 01.1.6.2
+  division: Food and beverages
+- canonical_code: 01.1.6.2.1.02
+  source_code: 01.1.6.2.1.02
+  official_label: Lemon
+  hierarchy_level: item
+  parent_code: 01.1.6.2
+  division: Food and beverages
+- canonical_code: 01.1.6.3.1.01
+  source_code: 01.1.6.3.1.01
+  official_label: Apple
+  hierarchy_level: item
+  parent_code: 01.1.6.3
+  division: Food and beverages
+- canonical_code: 01.1.6.3.1.02
+  source_code: 01.1.6.3.1.02
+  official_label: Litchi
+  hierarchy_level: item
+  parent_code: 01.1.6.3
+  division: Food and beverages
+- canonical_code: 01.1.6.3.1.03
+  source_code: 01.1.6.3.1.03
+  official_label: Pears/ nashpati
+  hierarchy_level: item
+  parent_code: 01.1.6.3
+  division: Food and beverages
+- canonical_code: 01.1.6.3.1.04
+  source_code: 01.1.6.3.1.04
+  official_label: Apricot
+  hierarchy_level: item
+  parent_code: 01.1.6.3
+  division: Food and beverages
+- canonical_code: 01.1.6.4.1.01
+  source_code: 01.1.6.4.1.01
+  official_label: Berries
+  hierarchy_level: item
+  parent_code: 01.1.6.4
+  division: Food and beverages
+- canonical_code: 01.1.6.5.1.01
+  source_code: 01.1.6.5.1.01
+  official_label: Grapes
+  hierarchy_level: item
+  parent_code: 01.1.6.5
+  division: Food and beverages
+- canonical_code: 01.1.6.5.1.02
+  source_code: 01.1.6.5.1.02
+  official_label: Watermelon
+  hierarchy_level: item
+  parent_code: 01.1.6.5
+  division: Food and beverages
+- canonical_code: 01.1.6.5.1.03
+  source_code: 01.1.6.5.1.03
+  official_label: Kharbooza
+  hierarchy_level: item
+  parent_code: 01.1.6.5
+  division: Food and beverages
+- canonical_code: 01.1.6.5.1.04
+  source_code: 01.1.6.5.1.04
+  official_label: Singara
+  hierarchy_level: item
+  parent_code: 01.1.6.5
+  division: Food and beverages
+- canonical_code: 01.1.6.5.1.05
+  source_code: 01.1.6.5.1.05
+  official_label: Other fresh fruits
+  hierarchy_level: item
+  parent_code: 01.1.6.5
+  division: Food and beverages
+- canonical_code: 01.1.6.7.1.01
+  source_code: 01.1.6.7.1.01
+  official_label: Dates
+  hierarchy_level: item
+  parent_code: 01.1.6.7
+  division: Food and beverages
+- canonical_code: 01.1.6.7.1.02
+  source_code: 01.1.6.7.1.02
+  official_label: Raisin (kishmish) and monacca
+  hierarchy_level: item
+  parent_code: 01.1.6.7
+  division: Food and beverages
+- canonical_code: 01.1.6.7.1.03
+  source_code: 01.1.6.7.1.03
+  official_label: 'Coconut: copra'
+  hierarchy_level: item
+  parent_code: 01.1.6.7
+  division: Food and beverages
+- canonical_code: 01.1.6.7.1.04
+  source_code: 01.1.6.7.1.04
+  official_label: Other dry fruits
+  hierarchy_level: item
+  parent_code: 01.1.6.7
+  division: Food and beverages
+- canonical_code: 01.1.6.8.1.01
+  source_code: 01.1.6.8.1.01
+  official_label: Groundnut
+  hierarchy_level: item
+  parent_code: 01.1.6.8
+  division: Food and beverages
+- canonical_code: 01.1.6.8.1.02
+  source_code: 01.1.6.8.1.02
+  official_label: Cashew nut
+  hierarchy_level: item
+  parent_code: 01.1.6.8
+  division: Food and beverages
+- canonical_code: 01.1.6.8.1.03
+  source_code: 01.1.6.8.1.03
+  official_label: Other nuts
+  hierarchy_level: item
+  parent_code: 01.1.6.8
+  division: Food and beverages
+- canonical_code: 01.1.7.1.1.01
+  source_code: 01.1.7.1.1.01
+  official_label: Cauliflower
+  hierarchy_level: item
+  parent_code: 01.1.7.1
+  division: Food and beverages
+- canonical_code: 01.1.7.1.1.02
+  source_code: 01.1.7.1.1.02
+  official_label: Cabbage
+  hierarchy_level: item
+  parent_code: 01.1.7.1
+  division: Food and beverages
+- canonical_code: 01.1.7.1.1.03
+  source_code: 01.1.7.1.1.03
+  official_label: Palak and other leafy vegetables
+  hierarchy_level: item
+  parent_code: 01.1.7.1
+  division: Food and beverages
+- canonical_code: 01.1.7.2.1.01
+  source_code: 01.1.7.2.1.01
+  official_label: Tomato
+  hierarchy_level: item
+  parent_code: 01.1.7.2
+  division: Food and beverages
+- canonical_code: 01.1.7.2.1.02
+  source_code: 01.1.7.2.1.02
+  official_label: Lady's finger
+  hierarchy_level: item
+  parent_code: 01.1.7.2
+  division: Food and beverages
+- canonical_code: 01.1.7.2.1.03
+  source_code: 01.1.7.2.1.03
+  official_label: Brinjal
+  hierarchy_level: item
+  parent_code: 01.1.7.2
+  division: Food and beverages
+- canonical_code: 01.1.7.2.1.04
+  source_code: 01.1.7.2.1.04
+  official_label: Green chillies
+  hierarchy_level: item
+  parent_code: 01.1.7.2
+  division: Food and beverages
+- canonical_code: 01.1.7.2.1.05
+  source_code: 01.1.7.2.1.05
+  official_label: Gourd, pumpkin
+  hierarchy_level: item
+  parent_code: 01.1.7.2
+  division: Food and beverages
+- canonical_code: 01.1.7.2.1.06
+  source_code: 01.1.7.2.1.06
+  official_label: Parwal/patal and Kundru
+  hierarchy_level: item
+  parent_code: 01.1.7.2
+  division: Food and beverages
+- canonical_code: 01.1.7.3.1.01
+  source_code: 01.1.7.3.1.01
+  official_label: Beans and Barbati
+  hierarchy_level: item
+  parent_code: 01.1.7.3
+  division: Food and beverages
+- canonical_code: 01.1.7.3.1.02
+  source_code: 01.1.7.3.1.02
+  official_label: Peas
+  hierarchy_level: item
+  parent_code: 01.1.7.3
+  division: Food and beverages
+- canonical_code: 01.1.7.4.1.01
+  source_code: 01.1.7.4.1.01
+  official_label: Onion
+  hierarchy_level: item
+  parent_code: 01.1.7.4
+  division: Food and beverages
+- canonical_code: 01.1.7.4.1.02
+  source_code: 01.1.7.4.1.02
+  official_label: Garlic
+  hierarchy_level: item
+  parent_code: 01.1.7.4
+  division: Food and beverages
+- canonical_code: 01.1.7.4.1.03
+  source_code: 01.1.7.4.1.03
+  official_label: Carrot
+  hierarchy_level: item
+  parent_code: 01.1.7.4
+  division: Food and beverages
+- canonical_code: 01.1.7.4.1.04
+  source_code: 01.1.7.4.1.04
+  official_label: Radish
+  hierarchy_level: item
+  parent_code: 01.1.7.4
+  division: Food and beverages
+- canonical_code: 01.1.7.4.1.05
+  source_code: 01.1.7.4.1.05
+  official_label: Jackfruit
+  hierarchy_level: item
+  parent_code: 01.1.7.4
+  division: Food and beverages
+- canonical_code: 01.1.7.4.1.06
+  source_code: 01.1.7.4.1.06
+  official_label: Other vegetables
+  hierarchy_level: item
+  parent_code: 01.1.7.4
+  division: Food and beverages
+- canonical_code: 01.1.7.5.1.01
+  source_code: 01.1.7.5.1.01
+  official_label: Potato
+  hierarchy_level: item
+  parent_code: 01.1.7.5
+  division: Food and beverages
+- canonical_code: 01.1.7.6.1.01
+  source_code: 01.1.7.6.1.01
+  official_label: Arhar, tur
+  hierarchy_level: item
+  parent_code: 01.1.7.6
+  division: Food and beverages
+- canonical_code: 01.1.7.6.1.02
+  source_code: 01.1.7.6.1.02
+  official_label: Moong
+  hierarchy_level: item
+  parent_code: 01.1.7.6
+  division: Food and beverages
+- canonical_code: 01.1.7.6.1.03
+  source_code: 01.1.7.6.1.03
+  official_label: Urd
+  hierarchy_level: item
+  parent_code: 01.1.7.6
+  division: Food and beverages
+- canonical_code: 01.1.7.6.1.04
+  source_code: 01.1.7.6.1.04
+  official_label: Masur
+  hierarchy_level: item
+  parent_code: 01.1.7.6
+  division: Food and beverages
+- canonical_code: 01.1.7.6.1.05
+  source_code: 01.1.7.6.1.05
+  official_label: 'Gram: split'
+  hierarchy_level: item
+  parent_code: 01.1.7.6
+  division: Food and beverages
+- canonical_code: 01.1.7.6.1.06
+  source_code: 01.1.7.6.1.06
+  official_label: 'Gram: whole'
+  hierarchy_level: item
+  parent_code: 01.1.7.6
+  division: Food and beverages
+- canonical_code: 01.1.7.6.1.07
+  source_code: 01.1.7.6.1.07
+  official_label: Peas, chickpeas
+  hierarchy_level: item
+  parent_code: 01.1.7.6
+  division: Food and beverages
+- canonical_code: 01.1.7.6.1.08
+  source_code: 01.1.7.6.1.08
+  official_label: Other pulses
+  hierarchy_level: item
+  parent_code: 01.1.7.6
+  division: Food and beverages
+- canonical_code: 01.1.7.6.1.09
+  source_code: 01.1.7.6.1.09
+  official_label: Pulses PDS
+  hierarchy_level: item
+  parent_code: 01.1.7.6
+  division: Food and beverages
+- canonical_code: 01.1.7.9.1.01
+  source_code: 01.1.7.9.1.01
+  official_label: Besan and Gram products
+  hierarchy_level: item
+  parent_code: 01.1.7.9
+  division: Food and beverages
+- canonical_code: 01.1.7.9.1.02
+  source_code: 01.1.7.9.1.02
+  official_label: Pickles
+  hierarchy_level: item
+  parent_code: 01.1.7.9
+  division: Food and beverages
+- canonical_code: 01.1.7.9.1.03
+  source_code: 01.1.7.9.1.03
+  official_label: Other pulse products
+  hierarchy_level: item
+  parent_code: 01.1.7.9
+  division: Food and beverages
+- canonical_code: 01.1.8.1.1.01
+  source_code: 01.1.8.1.1.01
+  official_label: Sugar
+  hierarchy_level: item
+  parent_code: 01.1.8.1
+  division: Food and beverages
+- canonical_code: 01.1.8.1.1.02
+  source_code: 01.1.8.1.1.02
+  official_label: Jaggery (gur)
+  hierarchy_level: item
+  parent_code: 01.1.8.1
+  division: Food and beverages
+- canonical_code: 01.1.8.1.1.03
+  source_code: 01.1.8.1.1.03
+  official_label: Sugar PDS
+  hierarchy_level: item
+  parent_code: 01.1.8.1
+  division: Food and beverages
+- canonical_code: 01.1.8.3.1.01
+  source_code: 01.1.8.3.1.01
+  official_label: Jam/ jelly
+  hierarchy_level: item
+  parent_code: 01.1.8.3
+  division: Food and beverages
+- canonical_code: 01.1.8.3.1.02
+  source_code: 01.1.8.3.1.02
+  official_label: Honey
+  hierarchy_level: item
+  parent_code: 01.1.8.3
+  division: Food and beverages
+- canonical_code: 01.1.8.5.1.01
+  source_code: 01.1.8.5.1.01
+  official_label: Chocolates, etc.
+  hierarchy_level: item
+  parent_code: 01.1.8.5
+  division: Food and beverages
+- canonical_code: 01.1.8.6.1.01
+  source_code: 01.1.8.6.1.01
+  official_label: Ice-cream
+  hierarchy_level: item
+  parent_code: 01.1.8.6
+  division: Food and beverages
+- canonical_code: 01.1.8.9.1.01
+  source_code: 01.1.8.9.1.01
+  official_label: Prepared sweets - non milk based
+  hierarchy_level: item
+  parent_code: 01.1.8.9
+  division: Food and beverages
+- canonical_code: 01.1.8.9.1.02
+  source_code: 01.1.8.9.1.02
+  official_label: Candy, misri
+  hierarchy_level: item
+  parent_code: 01.1.8.9
+  division: Food and beverages
+- canonical_code: 01.1.9.1.1.01
+  source_code: 01.1.9.1.1.01
+  official_label: Other served processed food
+  hierarchy_level: item
+  parent_code: 01.1.9.1
+  division: Food and beverages
+- canonical_code: 01.1.9.1.1.02
+  source_code: 01.1.9.1.1.02
+  official_label: Other packaged processed food
+  hierarchy_level: item
+  parent_code: 01.1.9.1
+  division: Food and beverages
+- canonical_code: 01.1.9.2.1.01
+  source_code: 01.1.9.2.1.01
+  official_label: Baby food
+  hierarchy_level: item
+  parent_code: 01.1.9.2
+  division: Food and beverages
+- canonical_code: 01.1.9.3.1.01
+  source_code: 01.1.9.3.1.01
+  official_label: Salt
+  hierarchy_level: item
+  parent_code: 01.1.9.3
+  division: Food and beverages
+- canonical_code: 01.1.9.3.1.02
+  source_code: 01.1.9.3.1.02
+  official_label: Sauce and Mayonnaise
+  hierarchy_level: item
+  parent_code: 01.1.9.3
+  division: Food and beverages
+- canonical_code: 01.1.9.3.1.03
+  source_code: 01.1.9.3.1.03
+  official_label: Salt PDS
+  hierarchy_level: item
+  parent_code: 01.1.9.3
+  division: Food and beverages
+- canonical_code: 01.1.9.4.1.01
+  source_code: 01.1.9.4.1.01
+  official_label: Dry chillies
+  hierarchy_level: item
+  parent_code: 01.1.9.4
+  division: Food and beverages
+- canonical_code: 01.1.9.4.1.02
+  source_code: 01.1.9.4.1.02
+  official_label: Cumin (jeera)
+  hierarchy_level: item
+  parent_code: 01.1.9.4
+  division: Food and beverages
+- canonical_code: 01.1.9.4.1.03
+  source_code: 01.1.9.4.1.03
+  official_label: Coriander (dhania)
+  hierarchy_level: item
+  parent_code: 01.1.9.4
+  division: Food and beverages
+- canonical_code: 01.1.9.4.1.04
+  source_code: 01.1.9.4.1.04
+  official_label: Ginger
+  hierarchy_level: item
+  parent_code: 01.1.9.4
+  division: Food and beverages
+- canonical_code: 01.1.9.4.1.05
+  source_code: 01.1.9.4.1.05
+  official_label: Turmeric
+  hierarchy_level: item
+  parent_code: 01.1.9.4
+  division: Food and beverages
+- canonical_code: 01.1.9.4.1.06
+  source_code: 01.1.9.4.1.06
+  official_label: Curry powder
+  hierarchy_level: item
+  parent_code: 01.1.9.4
+  division: Food and beverages
+- canonical_code: 01.1.9.4.1.07
+  source_code: 01.1.9.4.1.07
+  official_label: Black pepper
+  hierarchy_level: item
+  parent_code: 01.1.9.4
+  division: Food and beverages
+- canonical_code: 01.1.9.4.1.08
+  source_code: 01.1.9.4.1.08
+  official_label: Tamarind
+  hierarchy_level: item
+  parent_code: 01.1.9.4
+  division: Food and beverages
+- canonical_code: 01.1.9.4.1.09
+  source_code: 01.1.9.4.1.09
+  official_label: Oilseeds
+  hierarchy_level: item
+  parent_code: 01.1.9.4
+  division: Food and beverages
+- canonical_code: 01.1.9.4.1.10
+  source_code: 01.1.9.4.1.10
+  official_label: Poppy seeds
+  hierarchy_level: item
+  parent_code: 01.1.9.4
+  division: Food and beverages
+- canonical_code: 01.1.9.4.1.11
+  source_code: 01.1.9.4.1.11
+  official_label: Other spices
+  hierarchy_level: item
+  parent_code: 01.1.9.4
+  division: Food and beverages
+- canonical_code: 01.1.9.9.1.01
+  source_code: 01.1.9.9.1.01
+  official_label: Papad, bhujia, namkeen, mixture and chanachur
+  hierarchy_level: item
+  parent_code: 01.1.9.9
+  division: Food and beverages
+- canonical_code: 01.1.9.9.1.02
+  source_code: 01.1.9.9.1.02
+  official_label: Health supplements (probiotic tablet and drinks)
+  hierarchy_level: item
+  parent_code: 01.1.9.9
+  division: Food and beverages
+- canonical_code: 01.2.1.0.1.01
+  source_code: 01.2.1.0.1.01
+  official_label: Fruit juice
+  hierarchy_level: item
+  parent_code: 01.2.1.0
+  division: Food and beverages
+- canonical_code: 01.2.2.0.1.01
+  source_code: 01.2.2.0.1.01
+  official_label: 'Coffee: powder'
+  hierarchy_level: item
+  parent_code: 01.2.2.0
+  division: Food and beverages
+- canonical_code: 01.2.3.0.1.01
+  source_code: 01.2.3.0.1.01
+  official_label: 'Tea: leaf'
+  hierarchy_level: item
+  parent_code: 01.2.3.0
+  division: Food and beverages
+- canonical_code: 01.2.4.0.1.01
+  source_code: 01.2.4.0.1.01
+  official_label: 'Beverages: cocoa and chocolate drink'
+  hierarchy_level: item
+  parent_code: 01.2.4.0
+  division: Food and beverages
+- canonical_code: 01.2.5.0.1.01
+  source_code: 01.2.5.0.1.01
+  official_label: Packaged water
+  hierarchy_level: item
+  parent_code: 01.2.5.0
+  division: Food and beverages
+- canonical_code: 01.2.6.0.1.01
+  source_code: 01.2.6.0.1.01
+  official_label: Soda drinks
+  hierarchy_level: item
+  parent_code: 01.2.6.0
+  division: Food and beverages
+- canonical_code: 01.2.9.0.1.01
+  source_code: 01.2.9.0.1.01
+  official_label: Health supplements (protein powder)
+  hierarchy_level: item
+  parent_code: 01.2.9.0
+  division: Food and beverages
+- canonical_code: 01.2.9.0.1.02
+  source_code: 01.2.9.0.1.02
+  official_label: Health drinks
+  hierarchy_level: item
+  parent_code: 01.2.9.0
+  division: Food and beverages
+- canonical_code: 01.2.9.0.1.03
+  source_code: 01.2.9.0.1.03
+  official_label: Other cold beverages
+  hierarchy_level: item
+  parent_code: 01.2.9.0
+  division: Food and beverages
+- canonical_code: 01.3.0.0.2.01
+  source_code: 01.3.0.0.2.01
+  official_label: Grinding/ husking charges
+  hierarchy_level: item
+  parent_code: 01.3.0.0
+  division: Food and beverages

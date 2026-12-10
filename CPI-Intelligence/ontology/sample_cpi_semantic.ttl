@@ -1,0 +1,1774 @@
+@prefix cpi: <https://cpi-intelligence.local/ns/cpi#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix qb: <http://purl.org/linked-data/cube#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# =============================================================================
+# 1. SKOS ConceptScheme & Official MoSPI CPI Classifications
+# =============================================================================
+cpi:MoSPICPIConceptScheme a skos:ConceptScheme ;
+    dcterms:title "MoSPI CPI Classification Scheme (Base Year 2024 = 100)"@en .
+
+cpi:Concept_CPI_GENERAL a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "CPI_GENERAL" ;
+    skos:prefLabel "CPI (General)"@en ;
+    skos:altLabel "general"@en ;
+    skos:altLabel "general cpi"@en ;
+    skos:altLabel "headline cpi"@en ;
+    skos:altLabel "overall cpi"@en ;
+    skos:altLabel "general inflation"@en ;
+    skos:topConceptOf cpi:MoSPICPIConceptScheme .
+
+cpi:Concept_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01" ;
+    skos:prefLabel "Food and beverages"@en ;
+    skos:altLabel "food and beverages"@en ;
+    skos:altLabel "food & beverages"@en ;
+    skos:topConceptOf cpi:MoSPICPIConceptScheme ;
+    skos:narrower cpi:Concept_01_1 ;
+    skos:narrower cpi:Concept_01_2 ;
+    skos:narrower cpi:Concept_01_3 .
+
+cpi:Concept_01_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1" ;
+    skos:prefLabel "Food"@en ;
+    skos:broader cpi:Concept_01 ;
+    skos:narrower cpi:Concept_01_1_1 ;
+    skos:narrower cpi:Concept_01_1_2 ;
+    skos:narrower cpi:Concept_01_1_3 ;
+    skos:narrower cpi:Concept_01_1_4 ;
+    skos:narrower cpi:Concept_01_1_5 ;
+    skos:narrower cpi:Concept_01_1_6 ;
+    skos:narrower cpi:Concept_01_1_7 ;
+    skos:narrower cpi:Concept_01_1_8 ;
+    skos:narrower cpi:Concept_01_1_9 .
+
+cpi:Concept_01_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2" ;
+    skos:prefLabel "Beverages"@en ;
+    skos:altLabel "beverages"@en ;
+    skos:broader cpi:Concept_01 ;
+    skos:narrower cpi:Concept_01_2_1 ;
+    skos:narrower cpi:Concept_01_2_2 ;
+    skos:narrower cpi:Concept_01_2_3 ;
+    skos:narrower cpi:Concept_01_2_4 ;
+    skos:narrower cpi:Concept_01_2_5 ;
+    skos:narrower cpi:Concept_01_2_6 ;
+    skos:narrower cpi:Concept_01_2_9 .
+
+cpi:Concept_01_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.3" ;
+    skos:prefLabel "Services for processing primary goods for food"@en ;
+    skos:broader cpi:Concept_01 ;
+    skos:narrower cpi:Concept_01_3_0 .
+
+cpi:Concept_01_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1" ;
+    skos:prefLabel "Cereals and cereal products"@en ;
+    skos:altLabel "cereals and cereal products"@en ;
+    skos:broader cpi:Concept_01_1 ;
+    skos:narrower cpi:Concept_01_1_1_1 ;
+    skos:narrower cpi:Concept_01_1_1_2 ;
+    skos:narrower cpi:Concept_01_1_1_3 ;
+    skos:narrower cpi:Concept_01_1_1_4 ;
+    skos:narrower cpi:Concept_01_1_1_5 ;
+    skos:narrower cpi:Concept_01_1_1_9 .
+
+cpi:Concept_01_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.2" ;
+    skos:prefLabel "Meat, fresh, chilled or frozen"@en ;
+    skos:broader cpi:Concept_01_1 ;
+    skos:narrower cpi:Concept_01_1_2_2 .
+
+cpi:Concept_01_1_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.3" ;
+    skos:prefLabel "Fish and other seafood"@en ;
+    skos:broader cpi:Concept_01_1 ;
+    skos:narrower cpi:Concept_01_1_3_1 .
+
+cpi:Concept_01_1_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4" ;
+    skos:prefLabel "Milk, other dairy products and eggs"@en ;
+    skos:broader cpi:Concept_01_1 ;
+    skos:narrower cpi:Concept_01_1_4_1 ;
+    skos:narrower cpi:Concept_01_1_4_3 ;
+    skos:narrower cpi:Concept_01_1_4_5 ;
+    skos:narrower cpi:Concept_01_1_4_6 ;
+    skos:narrower cpi:Concept_01_1_4_7 ;
+    skos:narrower cpi:Concept_01_1_4_8 ;
+    skos:narrower cpi:Concept_01_1_4_9 .
+
+cpi:Concept_01_1_5 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5" ;
+    skos:prefLabel "Oils and fats"@en ;
+    skos:altLabel "oils and fats"@en ;
+    skos:broader cpi:Concept_01_1 ;
+    skos:narrower cpi:Concept_01_1_5_1 ;
+    skos:narrower cpi:Concept_01_1_5_2 ;
+    skos:narrower cpi:Concept_01_1_5_3 .
+
+cpi:Concept_01_1_6 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6" ;
+    skos:prefLabel "Fruits and nuts"@en ;
+    skos:altLabel "fruits and nuts"@en ;
+    skos:broader cpi:Concept_01_1 ;
+    skos:narrower cpi:Concept_01_1_6_1 ;
+    skos:narrower cpi:Concept_01_1_6_2 ;
+    skos:narrower cpi:Concept_01_1_6_3 ;
+    skos:narrower cpi:Concept_01_1_6_4 ;
+    skos:narrower cpi:Concept_01_1_6_5 ;
+    skos:narrower cpi:Concept_01_1_6_7 ;
+    skos:narrower cpi:Concept_01_1_6_8 .
+
+cpi:Concept_01_1_7 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7" ;
+    skos:prefLabel "Vegetables, tubers, plantains, cooking bananas and pulses"@en ;
+    skos:altLabel "vegetables and pulses"@en ;
+    skos:broader cpi:Concept_01_1 ;
+    skos:narrower cpi:Concept_01_1_7_1 ;
+    skos:narrower cpi:Concept_01_1_7_2 ;
+    skos:narrower cpi:Concept_01_1_7_3 ;
+    skos:narrower cpi:Concept_01_1_7_4 ;
+    skos:narrower cpi:Concept_01_1_7_5 ;
+    skos:narrower cpi:Concept_01_1_7_6 ;
+    skos:narrower cpi:Concept_01_1_7_9 .
+
+cpi:Concept_01_1_8 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8" ;
+    skos:prefLabel "Sugar, confectionery and desserts"@en ;
+    skos:broader cpi:Concept_01_1 ;
+    skos:narrower cpi:Concept_01_1_8_1 ;
+    skos:narrower cpi:Concept_01_1_8_3 ;
+    skos:narrower cpi:Concept_01_1_8_5 ;
+    skos:narrower cpi:Concept_01_1_8_6 ;
+    skos:narrower cpi:Concept_01_1_8_9 .
+
+cpi:Concept_01_1_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9" ;
+    skos:prefLabel "Ready-made food and other food products"@en ;
+    skos:broader cpi:Concept_01_1 ;
+    skos:narrower cpi:Concept_01_1_9_1 ;
+    skos:narrower cpi:Concept_01_1_9_2 ;
+    skos:narrower cpi:Concept_01_1_9_3 ;
+    skos:narrower cpi:Concept_01_1_9_4 ;
+    skos:narrower cpi:Concept_01_1_9_9 .
+
+cpi:Concept_01_2_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.1" ;
+    skos:prefLabel "Fruit and vegetable juices"@en ;
+    skos:broader cpi:Concept_01_2 ;
+    skos:narrower cpi:Concept_01_2_1_0 .
+
+cpi:Concept_01_2_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.2" ;
+    skos:prefLabel "Coffee and coffee substitutes"@en ;
+    skos:broader cpi:Concept_01_2 ;
+    skos:narrower cpi:Concept_01_2_2_0 .
+
+cpi:Concept_01_2_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.3" ;
+    skos:prefLabel "Tea, maté and other plant-derived products for infusion"@en ;
+    skos:broader cpi:Concept_01_2 ;
+    skos:narrower cpi:Concept_01_2_3_0 .
+
+cpi:Concept_01_2_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.4" ;
+    skos:prefLabel "Cocoa drinks"@en ;
+    skos:broader cpi:Concept_01_2 ;
+    skos:narrower cpi:Concept_01_2_4_0 .
+
+cpi:Concept_01_2_5 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.5" ;
+    skos:prefLabel "Water"@en ;
+    skos:broader cpi:Concept_01_2 ;
+    skos:narrower cpi:Concept_01_2_5_0 .
+
+cpi:Concept_01_2_6 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.6" ;
+    skos:prefLabel "Soft drinks"@en ;
+    skos:broader cpi:Concept_01_2 ;
+    skos:narrower cpi:Concept_01_2_6_0 .
+
+cpi:Concept_01_2_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.9" ;
+    skos:prefLabel "Other beverages"@en ;
+    skos:broader cpi:Concept_01_2 ;
+    skos:narrower cpi:Concept_01_2_9_0 .
+
+cpi:Concept_01_3_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.3.0" ;
+    skos:prefLabel "Services for processing primary goods for food"@en ;
+    skos:broader cpi:Concept_01_3 ;
+    skos:narrower cpi:Concept_01_3_0_0 .
+
+cpi:Concept_01_1_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1" ;
+    skos:prefLabel "Cereals"@en ;
+    skos:altLabel "cereals"@en ;
+    skos:broader cpi:Concept_01_1_1 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_01 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_02 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_03 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_04 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_05 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_06 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_07 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_08 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_09 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_10 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_11 ;
+    skos:narrower cpi:Concept_01_1_1_1_1_12 .
+
+cpi:Concept_01_1_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.2" ;
+    skos:prefLabel "Flour of cereals"@en ;
+    skos:broader cpi:Concept_01_1_1 ;
+    skos:narrower cpi:Concept_01_1_1_2_1_01 ;
+    skos:narrower cpi:Concept_01_1_1_2_1_02 ;
+    skos:narrower cpi:Concept_01_1_1_2_1_03 .
+
+cpi:Concept_01_1_1_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.3" ;
+    skos:prefLabel "Bread and bakery products"@en ;
+    skos:broader cpi:Concept_01_1_1 ;
+    skos:narrower cpi:Concept_01_1_1_3_1_01 ;
+    skos:narrower cpi:Concept_01_1_1_3_1_02 ;
+    skos:narrower cpi:Concept_01_1_1_3_1_03 ;
+    skos:narrower cpi:Concept_01_1_1_3_1_04 .
+
+cpi:Concept_01_1_1_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.4" ;
+    skos:prefLabel "Breakfast cereals"@en ;
+    skos:broader cpi:Concept_01_1_1 ;
+    skos:narrower cpi:Concept_01_1_1_4_1_01 ;
+    skos:narrower cpi:Concept_01_1_1_4_1_02 ;
+    skos:narrower cpi:Concept_01_1_1_4_1_03 .
+
+cpi:Concept_01_1_1_5 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.5" ;
+    skos:prefLabel "Macaroni, noodles, couscous and similar pasta products"@en ;
+    skos:broader cpi:Concept_01_1_1 ;
+    skos:narrower cpi:Concept_01_1_1_5_1_01 ;
+    skos:narrower cpi:Concept_01_1_1_5_1_02 .
+
+cpi:Concept_01_1_1_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.9" ;
+    skos:prefLabel "Other milled cereal and grain products"@en ;
+    skos:broader cpi:Concept_01_1_1 ;
+    skos:narrower cpi:Concept_01_1_1_9_1_01 ;
+    skos:narrower cpi:Concept_01_1_1_9_1_02 .
+
+cpi:Concept_01_1_2_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.2.2" ;
+    skos:prefLabel "Meat, fresh, chilled or frozen"@en ;
+    skos:broader cpi:Concept_01_1_2 ;
+    skos:narrower cpi:Concept_01_1_2_2_1_01 ;
+    skos:narrower cpi:Concept_01_1_2_2_1_02 ;
+    skos:narrower cpi:Concept_01_1_2_2_1_03 ;
+    skos:narrower cpi:Concept_01_1_2_2_1_04 ;
+    skos:narrower cpi:Concept_01_1_2_2_1_05 .
+
+cpi:Concept_01_1_3_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.3.1" ;
+    skos:prefLabel "Fish and prawn"@en ;
+    skos:broader cpi:Concept_01_1_3 ;
+    skos:narrower cpi:Concept_01_1_3_1_1_01 .
+
+cpi:Concept_01_1_4_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.1" ;
+    skos:prefLabel "Milk: liquid"@en ;
+    skos:broader cpi:Concept_01_1_4 ;
+    skos:narrower cpi:Concept_01_1_4_1_1_01 .
+
+cpi:Concept_01_1_4_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.3" ;
+    skos:prefLabel "Milk: condensed/ powder"@en ;
+    skos:broader cpi:Concept_01_1_4 ;
+    skos:narrower cpi:Concept_01_1_4_3_1_01 .
+
+cpi:Concept_01_1_4_5 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.5" ;
+    skos:prefLabel "Cheese"@en ;
+    skos:broader cpi:Concept_01_1_4 ;
+    skos:narrower cpi:Concept_01_1_4_5_1_01 ;
+    skos:narrower cpi:Concept_01_1_4_5_1_02 .
+
+cpi:Concept_01_1_4_6 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.6" ;
+    skos:prefLabel "Curd, Yoghurt and similar products"@en ;
+    skos:broader cpi:Concept_01_1_4 ;
+    skos:narrower cpi:Concept_01_1_4_6_1_01 ;
+    skos:narrower cpi:Concept_01_1_4_6_1_02 ;
+    skos:narrower cpi:Concept_01_1_4_6_1_03 .
+
+cpi:Concept_01_1_4_7 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.7" ;
+    skos:prefLabel "Milk-based dessert and beverages"@en ;
+    skos:broader cpi:Concept_01_1_4 ;
+    skos:narrower cpi:Concept_01_1_4_7_1_01 ;
+    skos:narrower cpi:Concept_01_1_4_7_1_02 ;
+    skos:narrower cpi:Concept_01_1_4_7_1_03 .
+
+cpi:Concept_01_1_4_8 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.8" ;
+    skos:prefLabel "Eggs"@en ;
+    skos:altLabel "eggs"@en ;
+    skos:broader cpi:Concept_01_1_4 ;
+    skos:narrower cpi:Concept_01_1_4_8_1_01 .
+
+cpi:Concept_01_1_4_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.9" ;
+    skos:prefLabel "Other dairy products"@en ;
+    skos:broader cpi:Concept_01_1_4 ;
+    skos:narrower cpi:Concept_01_1_4_9_1_01 .
+
+cpi:Concept_01_1_5_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.1" ;
+    skos:prefLabel "Vegetable oils"@en ;
+    skos:broader cpi:Concept_01_1_5 ;
+    skos:narrower cpi:Concept_01_1_5_1_1_01 ;
+    skos:narrower cpi:Concept_01_1_5_1_1_02 ;
+    skos:narrower cpi:Concept_01_1_5_1_1_03 ;
+    skos:narrower cpi:Concept_01_1_5_1_1_04 ;
+    skos:narrower cpi:Concept_01_1_5_1_1_05 ;
+    skos:narrower cpi:Concept_01_1_5_1_1_06 .
+
+cpi:Concept_01_1_5_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.2" ;
+    skos:prefLabel "Butter and other oils and fats derived from milk"@en ;
+    skos:broader cpi:Concept_01_1_5 ;
+    skos:narrower cpi:Concept_01_1_5_2_1_01 ;
+    skos:narrower cpi:Concept_01_1_5_2_1_02 .
+
+cpi:Concept_01_1_5_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.3" ;
+    skos:prefLabel "Margarine and similar preparations"@en ;
+    skos:broader cpi:Concept_01_1_5 ;
+    skos:narrower cpi:Concept_01_1_5_3_1_01 .
+
+cpi:Concept_01_1_6_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.1" ;
+    skos:prefLabel "Dates, figs and tropical fruits, fresh"@en ;
+    skos:broader cpi:Concept_01_1_6 ;
+    skos:narrower cpi:Concept_01_1_6_1_1_01 ;
+    skos:narrower cpi:Concept_01_1_6_1_1_02 ;
+    skos:narrower cpi:Concept_01_1_6_1_1_03 ;
+    skos:narrower cpi:Concept_01_1_6_1_1_04 ;
+    skos:narrower cpi:Concept_01_1_6_1_1_05 ;
+    skos:narrower cpi:Concept_01_1_6_1_1_06 ;
+    skos:narrower cpi:Concept_01_1_6_1_1_07 ;
+    skos:narrower cpi:Concept_01_1_6_1_1_08 .
+
+cpi:Concept_01_1_6_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.2" ;
+    skos:prefLabel "Citrus fruits, fresh"@en ;
+    skos:broader cpi:Concept_01_1_6 ;
+    skos:narrower cpi:Concept_01_1_6_2_1_01 ;
+    skos:narrower cpi:Concept_01_1_6_2_1_02 .
+
+cpi:Concept_01_1_6_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.3" ;
+    skos:prefLabel "Stone fruits and pome fruits, fresh"@en ;
+    skos:broader cpi:Concept_01_1_6 ;
+    skos:narrower cpi:Concept_01_1_6_3_1_01 ;
+    skos:narrower cpi:Concept_01_1_6_3_1_02 ;
+    skos:narrower cpi:Concept_01_1_6_3_1_03 ;
+    skos:narrower cpi:Concept_01_1_6_3_1_04 .
+
+cpi:Concept_01_1_6_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.4" ;
+    skos:prefLabel "Berries, fresh"@en ;
+    skos:broader cpi:Concept_01_1_6 ;
+    skos:narrower cpi:Concept_01_1_6_4_1_01 .
+
+cpi:Concept_01_1_6_5 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.5" ;
+    skos:prefLabel "Other fruits, fresh"@en ;
+    skos:broader cpi:Concept_01_1_6 ;
+    skos:narrower cpi:Concept_01_1_6_5_1_01 ;
+    skos:narrower cpi:Concept_01_1_6_5_1_02 ;
+    skos:narrower cpi:Concept_01_1_6_5_1_03 ;
+    skos:narrower cpi:Concept_01_1_6_5_1_04 ;
+    skos:narrower cpi:Concept_01_1_6_5_1_05 .
+
+cpi:Concept_01_1_6_7 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.7" ;
+    skos:prefLabel "Fruits, dried and dehydrated"@en ;
+    skos:broader cpi:Concept_01_1_6 ;
+    skos:narrower cpi:Concept_01_1_6_7_1_01 ;
+    skos:narrower cpi:Concept_01_1_6_7_1_02 ;
+    skos:narrower cpi:Concept_01_1_6_7_1_03 ;
+    skos:narrower cpi:Concept_01_1_6_7_1_04 .
+
+cpi:Concept_01_1_6_8 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.8" ;
+    skos:prefLabel "Nuts, in shell or shelled"@en ;
+    skos:broader cpi:Concept_01_1_6 ;
+    skos:narrower cpi:Concept_01_1_6_8_1_01 ;
+    skos:narrower cpi:Concept_01_1_6_8_1_02 ;
+    skos:narrower cpi:Concept_01_1_6_8_1_03 .
+
+cpi:Concept_01_1_7_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.1" ;
+    skos:prefLabel "Leafy or stem vegetables, fresh or chilled"@en ;
+    skos:broader cpi:Concept_01_1_7 ;
+    skos:narrower cpi:Concept_01_1_7_1_1_01 ;
+    skos:narrower cpi:Concept_01_1_7_1_1_02 ;
+    skos:narrower cpi:Concept_01_1_7_1_1_03 .
+
+cpi:Concept_01_1_7_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.2" ;
+    skos:prefLabel "Fruit-bearing vegetables, fresh or chilled"@en ;
+    skos:broader cpi:Concept_01_1_7 ;
+    skos:narrower cpi:Concept_01_1_7_2_1_01 ;
+    skos:narrower cpi:Concept_01_1_7_2_1_02 ;
+    skos:narrower cpi:Concept_01_1_7_2_1_03 ;
+    skos:narrower cpi:Concept_01_1_7_2_1_04 ;
+    skos:narrower cpi:Concept_01_1_7_2_1_05 ;
+    skos:narrower cpi:Concept_01_1_7_2_1_06 .
+
+cpi:Concept_01_1_7_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.3" ;
+    skos:prefLabel "Green leguminous vegetables, fresh or chilled"@en ;
+    skos:broader cpi:Concept_01_1_7 ;
+    skos:narrower cpi:Concept_01_1_7_3_1_01 ;
+    skos:narrower cpi:Concept_01_1_7_3_1_02 .
+
+cpi:Concept_01_1_7_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.4" ;
+    skos:prefLabel "Other vegetables, fresh or chilled"@en ;
+    skos:broader cpi:Concept_01_1_7 ;
+    skos:narrower cpi:Concept_01_1_7_4_1_01 ;
+    skos:narrower cpi:Concept_01_1_7_4_1_02 ;
+    skos:narrower cpi:Concept_01_1_7_4_1_03 ;
+    skos:narrower cpi:Concept_01_1_7_4_1_04 ;
+    skos:narrower cpi:Concept_01_1_7_4_1_05 ;
+    skos:narrower cpi:Concept_01_1_7_4_1_06 .
+
+cpi:Concept_01_1_7_5 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.5" ;
+    skos:prefLabel "Tubers, plantains and cooking bananas, fresh or chilled"@en ;
+    skos:broader cpi:Concept_01_1_7 ;
+    skos:narrower cpi:Concept_01_1_7_5_1_01 .
+
+cpi:Concept_01_1_7_6 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.6" ;
+    skos:prefLabel "Pulses"@en ;
+    skos:altLabel "pulses"@en ;
+    skos:broader cpi:Concept_01_1_7 ;
+    skos:narrower cpi:Concept_01_1_7_6_1_01 ;
+    skos:narrower cpi:Concept_01_1_7_6_1_02 ;
+    skos:narrower cpi:Concept_01_1_7_6_1_03 ;
+    skos:narrower cpi:Concept_01_1_7_6_1_04 ;
+    skos:narrower cpi:Concept_01_1_7_6_1_05 ;
+    skos:narrower cpi:Concept_01_1_7_6_1_06 ;
+    skos:narrower cpi:Concept_01_1_7_6_1_07 ;
+    skos:narrower cpi:Concept_01_1_7_6_1_08 ;
+    skos:narrower cpi:Concept_01_1_7_6_1_09 .
+
+cpi:Concept_01_1_7_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.9" ;
+    skos:prefLabel "Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations"@en ;
+    skos:broader cpi:Concept_01_1_7 ;
+    skos:narrower cpi:Concept_01_1_7_9_1_01 ;
+    skos:narrower cpi:Concept_01_1_7_9_1_02 ;
+    skos:narrower cpi:Concept_01_1_7_9_1_03 .
+
+cpi:Concept_01_1_8_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.1" ;
+    skos:prefLabel "Cane sugar and beet sugar"@en ;
+    skos:broader cpi:Concept_01_1_8 ;
+    skos:narrower cpi:Concept_01_1_8_1_1_01 ;
+    skos:narrower cpi:Concept_01_1_8_1_1_02 ;
+    skos:narrower cpi:Concept_01_1_8_1_1_03 .
+
+cpi:Concept_01_1_8_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.3" ;
+    skos:prefLabel "Jams, marmalades, fruit jellies, purées and pastes, and honey"@en ;
+    skos:broader cpi:Concept_01_1_8 ;
+    skos:narrower cpi:Concept_01_1_8_3_1_01 ;
+    skos:narrower cpi:Concept_01_1_8_3_1_02 .
+
+cpi:Concept_01_1_8_5 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.5" ;
+    skos:prefLabel "Chocolate, cocoa and cocoa-based food products"@en ;
+    skos:broader cpi:Concept_01_1_8 ;
+    skos:narrower cpi:Concept_01_1_8_5_1_01 .
+
+cpi:Concept_01_1_8_6 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.6" ;
+    skos:prefLabel "Ice, ice cream and sorbets"@en ;
+    skos:broader cpi:Concept_01_1_8 ;
+    skos:narrower cpi:Concept_01_1_8_6_1_01 .
+
+cpi:Concept_01_1_8_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.9" ;
+    skos:prefLabel "Other sugar confectionery and desserts"@en ;
+    skos:broader cpi:Concept_01_1_8 ;
+    skos:narrower cpi:Concept_01_1_8_9_1_01 ;
+    skos:narrower cpi:Concept_01_1_8_9_1_02 .
+
+cpi:Concept_01_1_9_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.1" ;
+    skos:prefLabel "Ready-made food"@en ;
+    skos:broader cpi:Concept_01_1_9 ;
+    skos:narrower cpi:Concept_01_1_9_1_1_01 ;
+    skos:narrower cpi:Concept_01_1_9_1_1_02 .
+
+cpi:Concept_01_1_9_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.2" ;
+    skos:prefLabel "Baby food"@en ;
+    skos:broader cpi:Concept_01_1_9 ;
+    skos:narrower cpi:Concept_01_1_9_2_1_01 .
+
+cpi:Concept_01_1_9_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.3" ;
+    skos:prefLabel "Salt, condiments and sauces"@en ;
+    skos:broader cpi:Concept_01_1_9 ;
+    skos:narrower cpi:Concept_01_1_9_3_1_01 ;
+    skos:narrower cpi:Concept_01_1_9_3_1_02 ;
+    skos:narrower cpi:Concept_01_1_9_3_1_03 .
+
+cpi:Concept_01_1_9_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4" ;
+    skos:prefLabel "Spices, culinary herbs and seeds"@en ;
+    skos:altLabel "spices"@en ;
+    skos:broader cpi:Concept_01_1_9 ;
+    skos:narrower cpi:Concept_01_1_9_4_1_01 ;
+    skos:narrower cpi:Concept_01_1_9_4_1_02 ;
+    skos:narrower cpi:Concept_01_1_9_4_1_03 ;
+    skos:narrower cpi:Concept_01_1_9_4_1_04 ;
+    skos:narrower cpi:Concept_01_1_9_4_1_05 ;
+    skos:narrower cpi:Concept_01_1_9_4_1_06 ;
+    skos:narrower cpi:Concept_01_1_9_4_1_07 ;
+    skos:narrower cpi:Concept_01_1_9_4_1_08 ;
+    skos:narrower cpi:Concept_01_1_9_4_1_09 ;
+    skos:narrower cpi:Concept_01_1_9_4_1_10 ;
+    skos:narrower cpi:Concept_01_1_9_4_1_11 .
+
+cpi:Concept_01_1_9_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.9" ;
+    skos:prefLabel "Other food products n.e.c."@en ;
+    skos:broader cpi:Concept_01_1_9 ;
+    skos:narrower cpi:Concept_01_1_9_9_1_01 ;
+    skos:narrower cpi:Concept_01_1_9_9_1_02 .
+
+cpi:Concept_01_2_1_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.1.0" ;
+    skos:prefLabel "Fruit and vegetable juices"@en ;
+    skos:broader cpi:Concept_01_2_1 ;
+    skos:narrower cpi:Concept_01_2_1_0_1_01 .
+
+cpi:Concept_01_2_2_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.2.0" ;
+    skos:prefLabel "Coffee: powder"@en ;
+    skos:broader cpi:Concept_01_2_2 ;
+    skos:narrower cpi:Concept_01_2_2_0_1_01 .
+
+cpi:Concept_01_2_3_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.3.0" ;
+    skos:prefLabel "Tea: leaf"@en ;
+    skos:broader cpi:Concept_01_2_3 ;
+    skos:narrower cpi:Concept_01_2_3_0_1_01 .
+
+cpi:Concept_01_2_4_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.4.0" ;
+    skos:prefLabel "Cocoa drinks"@en ;
+    skos:broader cpi:Concept_01_2_4 ;
+    skos:narrower cpi:Concept_01_2_4_0_1_01 .
+
+cpi:Concept_01_2_5_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.5.0" ;
+    skos:prefLabel "Packaged water"@en ;
+    skos:broader cpi:Concept_01_2_5 ;
+    skos:narrower cpi:Concept_01_2_5_0_1_01 .
+
+cpi:Concept_01_2_6_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.6.0" ;
+    skos:prefLabel "Soda drinks"@en ;
+    skos:broader cpi:Concept_01_2_6 ;
+    skos:narrower cpi:Concept_01_2_6_0_1_01 .
+
+cpi:Concept_01_2_9_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.9.0" ;
+    skos:prefLabel "Other beverages"@en ;
+    skos:broader cpi:Concept_01_2_9 ;
+    skos:narrower cpi:Concept_01_2_9_0_1_01 ;
+    skos:narrower cpi:Concept_01_2_9_0_1_02 ;
+    skos:narrower cpi:Concept_01_2_9_0_1_03 .
+
+cpi:Concept_01_3_0_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.3.0.0" ;
+    skos:prefLabel "Services for processing primary goods for food"@en ;
+    skos:broader cpi:Concept_01_3_0 ;
+    skos:narrower cpi:Concept_01_3_0_0_2_01 .
+
+cpi:Concept_01_1_1_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.01" ;
+    skos:prefLabel "Rice"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_1_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.02" ;
+    skos:prefLabel "Wheat"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_1_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.03" ;
+    skos:prefLabel "Jowar and its products"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_1_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.04" ;
+    skos:prefLabel "Ragi and its products"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_1_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.05" ;
+    skos:prefLabel "Bajra and its products"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_1_1_06 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.06" ;
+    skos:prefLabel "Maize and its products"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_1_1_07 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.07" ;
+    skos:prefLabel "Small millets and its products"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_1_1_08 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.08" ;
+    skos:prefLabel "Barley and its products"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_1_1_09 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.09" ;
+    skos:prefLabel "Other cereals and products"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_1_1_10 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.10" ;
+    skos:prefLabel "Other wheat products"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_1_1_11 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.11" ;
+    skos:prefLabel "Rice PDS"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_1_1_12 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.1.1.12" ;
+    skos:prefLabel "Wheat PDS"@en ;
+    skos:broader cpi:Concept_01_1_1_1 .
+
+cpi:Concept_01_1_1_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.2.1.01" ;
+    skos:prefLabel "Wheat atta"@en ;
+    skos:broader cpi:Concept_01_1_1_2 .
+
+cpi:Concept_01_1_1_2_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.2.1.02" ;
+    skos:prefLabel "Maida"@en ;
+    skos:broader cpi:Concept_01_1_1_2 .
+
+cpi:Concept_01_1_1_2_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.2.1.03" ;
+    skos:prefLabel "Wheat atta PDS"@en ;
+    skos:broader cpi:Concept_01_1_1_2 .
+
+cpi:Concept_01_1_1_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.3.1.01" ;
+    skos:prefLabel "Biscuits"@en ;
+    skos:broader cpi:Concept_01_1_1_3 .
+
+cpi:Concept_01_1_1_3_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.3.1.02" ;
+    skos:prefLabel "Chips , nachos, puffs, wafers, etc."@en ;
+    skos:broader cpi:Concept_01_1_1_3 .
+
+cpi:Concept_01_1_1_3_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.3.1.03" ;
+    skos:prefLabel "Cake, pastry"@en ;
+    skos:broader cpi:Concept_01_1_1_3 .
+
+cpi:Concept_01_1_1_3_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.3.1.04" ;
+    skos:prefLabel "Bread (bakery)"@en ;
+    skos:broader cpi:Concept_01_1_1_3 .
+
+cpi:Concept_01_1_1_4_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.4.1.01" ;
+    skos:prefLabel "Breakfast cereals"@en ;
+    skos:broader cpi:Concept_01_1_1_4 .
+
+cpi:Concept_01_1_1_4_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.4.1.02" ;
+    skos:prefLabel "Muri"@en ;
+    skos:broader cpi:Concept_01_1_1_4 .
+
+cpi:Concept_01_1_1_4_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.4.1.03" ;
+    skos:prefLabel "Other rice products"@en ;
+    skos:broader cpi:Concept_01_1_1_4 .
+
+cpi:Concept_01_1_1_5_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.5.1.01" ;
+    skos:prefLabel "Noodles"@en ;
+    skos:broader cpi:Concept_01_1_1_5 .
+
+cpi:Concept_01_1_1_5_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.5.1.02" ;
+    skos:prefLabel "Vermicelli (sewai)"@en ;
+    skos:broader cpi:Concept_01_1_1_5 .
+
+cpi:Concept_01_1_1_9_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.9.1.01" ;
+    skos:prefLabel "Suji, rawa"@en ;
+    skos:broader cpi:Concept_01_1_1_9 .
+
+cpi:Concept_01_1_1_9_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.1.9.1.02" ;
+    skos:prefLabel "Chidwa"@en ;
+    skos:broader cpi:Concept_01_1_1_9 .
+
+cpi:Concept_01_1_2_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.2.2.1.01" ;
+    skos:prefLabel "Chicken"@en ;
+    skos:broader cpi:Concept_01_1_2_2 .
+
+cpi:Concept_01_1_2_2_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.2.2.1.02" ;
+    skos:prefLabel "Goat meat/ mutton"@en ;
+    skos:broader cpi:Concept_01_1_2_2 .
+
+cpi:Concept_01_1_2_2_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.2.2.1.03" ;
+    skos:prefLabel "Beef/ buffalo meat"@en ;
+    skos:broader cpi:Concept_01_1_2_2 .
+
+cpi:Concept_01_1_2_2_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.2.2.1.04" ;
+    skos:prefLabel "Pork"@en ;
+    skos:broader cpi:Concept_01_1_2_2 .
+
+cpi:Concept_01_1_2_2_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.2.2.1.05" ;
+    skos:prefLabel "Others: birds, crab,oyster, etc."@en ;
+    skos:broader cpi:Concept_01_1_2_2 .
+
+cpi:Concept_01_1_3_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.3.1.1.01" ;
+    skos:prefLabel "Fish and prawn"@en ;
+    skos:broader cpi:Concept_01_1_3_1 .
+
+cpi:Concept_01_1_4_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.1.1.01" ;
+    skos:prefLabel "Milk: liquid"@en ;
+    skos:broader cpi:Concept_01_1_4_1 .
+
+cpi:Concept_01_1_4_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.3.1.01" ;
+    skos:prefLabel "Milk: condensed/ powder"@en ;
+    skos:broader cpi:Concept_01_1_4_3 .
+
+cpi:Concept_01_1_4_5_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.5.1.01" ;
+    skos:prefLabel "Paneer"@en ;
+    skos:broader cpi:Concept_01_1_4_5 .
+
+cpi:Concept_01_1_4_5_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.5.1.02" ;
+    skos:prefLabel "Cheese"@en ;
+    skos:broader cpi:Concept_01_1_4_5 .
+
+cpi:Concept_01_1_4_6_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.6.1.01" ;
+    skos:prefLabel "Curd, yogurt"@en ;
+    skos:broader cpi:Concept_01_1_4_6 .
+
+cpi:Concept_01_1_4_6_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.6.1.02" ;
+    skos:prefLabel "Butter milk"@en ;
+    skos:broader cpi:Concept_01_1_4_6 .
+
+cpi:Concept_01_1_4_6_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.6.1.03" ;
+    skos:prefLabel "Lassi"@en ;
+    skos:broader cpi:Concept_01_1_4_6 .
+
+cpi:Concept_01_1_4_7_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.7.1.01" ;
+    skos:prefLabel "Tea: cups"@en ;
+    skos:broader cpi:Concept_01_1_4_7 .
+
+cpi:Concept_01_1_4_7_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.7.1.02" ;
+    skos:prefLabel "Prepared sweets- milk based"@en ;
+    skos:broader cpi:Concept_01_1_4_7 .
+
+cpi:Concept_01_1_4_7_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.7.1.03" ;
+    skos:prefLabel "Coffee: cups"@en ;
+    skos:broader cpi:Concept_01_1_4_7 .
+
+cpi:Concept_01_1_4_8_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.8.1.01" ;
+    skos:prefLabel "Eggs"@en ;
+    skos:broader cpi:Concept_01_1_4_8 .
+
+cpi:Concept_01_1_4_9_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.4.9.1.01" ;
+    skos:prefLabel "Other milk products"@en ;
+    skos:broader cpi:Concept_01_1_4_9 .
+
+cpi:Concept_01_1_5_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.1.1.01" ;
+    skos:prefLabel "Refined oil"@en ;
+    skos:broader cpi:Concept_01_1_5_1 .
+
+cpi:Concept_01_1_5_1_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.1.1.02" ;
+    skos:prefLabel "Mustard oil"@en ;
+    skos:altLabel "mustard oil"@en ;
+    skos:broader cpi:Concept_01_1_5_1 .
+
+cpi:Concept_01_1_5_1_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.1.1.03" ;
+    skos:prefLabel "Groundnut oil"@en ;
+    skos:broader cpi:Concept_01_1_5_1 .
+
+cpi:Concept_01_1_5_1_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.1.1.04" ;
+    skos:prefLabel "Coconut oil"@en ;
+    skos:altLabel "coconut oil"@en ;
+    skos:broader cpi:Concept_01_1_5_1 .
+
+cpi:Concept_01_1_5_1_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.1.1.05" ;
+    skos:prefLabel "Edible oil"@en ;
+    skos:broader cpi:Concept_01_1_5_1 .
+
+cpi:Concept_01_1_5_1_1_06 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.1.1.06" ;
+    skos:prefLabel "Edible oil PDS"@en ;
+    skos:broader cpi:Concept_01_1_5_1 .
+
+cpi:Concept_01_1_5_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.2.1.01" ;
+    skos:prefLabel "Ghee"@en ;
+    skos:broader cpi:Concept_01_1_5_2 .
+
+cpi:Concept_01_1_5_2_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.2.1.02" ;
+    skos:prefLabel "Butter"@en ;
+    skos:broader cpi:Concept_01_1_5_2 .
+
+cpi:Concept_01_1_5_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.5.3.1.01" ;
+    skos:prefLabel "Vanaspati and margarine"@en ;
+    skos:broader cpi:Concept_01_1_5_3 .
+
+cpi:Concept_01_1_6_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.1.1.01" ;
+    skos:prefLabel "Banana"@en ;
+    skos:broader cpi:Concept_01_1_6_1 .
+
+cpi:Concept_01_1_6_1_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.1.1.02" ;
+    skos:prefLabel "Mango"@en ;
+    skos:broader cpi:Concept_01_1_6_1 .
+
+cpi:Concept_01_1_6_1_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.1.1.03" ;
+    skos:prefLabel "Green coconut"@en ;
+    skos:broader cpi:Concept_01_1_6_1 .
+
+cpi:Concept_01_1_6_1_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.1.1.04" ;
+    skos:prefLabel "Coconut"@en ;
+    skos:broader cpi:Concept_01_1_6_1 .
+
+cpi:Concept_01_1_6_1_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.1.1.05" ;
+    skos:prefLabel "Papaya"@en ;
+    skos:broader cpi:Concept_01_1_6_1 .
+
+cpi:Concept_01_1_6_1_1_06 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.1.1.06" ;
+    skos:prefLabel "Guava"@en ;
+    skos:broader cpi:Concept_01_1_6_1 .
+
+cpi:Concept_01_1_6_1_1_07 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.1.1.07" ;
+    skos:prefLabel "Pineapple"@en ;
+    skos:broader cpi:Concept_01_1_6_1 .
+
+cpi:Concept_01_1_6_1_1_08 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.1.1.08" ;
+    skos:prefLabel "Fig: anjeer"@en ;
+    skos:broader cpi:Concept_01_1_6_1 .
+
+cpi:Concept_01_1_6_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.2.1.01" ;
+    skos:prefLabel "Orange and sweet lime (mausami)"@en ;
+    skos:broader cpi:Concept_01_1_6_2 .
+
+cpi:Concept_01_1_6_2_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.2.1.02" ;
+    skos:prefLabel "Lemon"@en ;
+    skos:broader cpi:Concept_01_1_6_2 .
+
+cpi:Concept_01_1_6_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.3.1.01" ;
+    skos:prefLabel "Apple"@en ;
+    skos:broader cpi:Concept_01_1_6_3 .
+
+cpi:Concept_01_1_6_3_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.3.1.02" ;
+    skos:prefLabel "Litchi"@en ;
+    skos:broader cpi:Concept_01_1_6_3 .
+
+cpi:Concept_01_1_6_3_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.3.1.03" ;
+    skos:prefLabel "Pears/ nashpati"@en ;
+    skos:broader cpi:Concept_01_1_6_3 .
+
+cpi:Concept_01_1_6_3_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.3.1.04" ;
+    skos:prefLabel "Apricot"@en ;
+    skos:broader cpi:Concept_01_1_6_3 .
+
+cpi:Concept_01_1_6_4_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.4.1.01" ;
+    skos:prefLabel "Berries"@en ;
+    skos:broader cpi:Concept_01_1_6_4 .
+
+cpi:Concept_01_1_6_5_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.5.1.01" ;
+    skos:prefLabel "Grapes"@en ;
+    skos:broader cpi:Concept_01_1_6_5 .
+
+cpi:Concept_01_1_6_5_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.5.1.02" ;
+    skos:prefLabel "Watermelon"@en ;
+    skos:broader cpi:Concept_01_1_6_5 .
+
+cpi:Concept_01_1_6_5_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.5.1.03" ;
+    skos:prefLabel "Kharbooza"@en ;
+    skos:broader cpi:Concept_01_1_6_5 .
+
+cpi:Concept_01_1_6_5_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.5.1.04" ;
+    skos:prefLabel "Singara"@en ;
+    skos:broader cpi:Concept_01_1_6_5 .
+
+cpi:Concept_01_1_6_5_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.5.1.05" ;
+    skos:prefLabel "Other fresh fruits"@en ;
+    skos:broader cpi:Concept_01_1_6_5 .
+
+cpi:Concept_01_1_6_7_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.7.1.01" ;
+    skos:prefLabel "Dates"@en ;
+    skos:broader cpi:Concept_01_1_6_7 .
+
+cpi:Concept_01_1_6_7_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.7.1.02" ;
+    skos:prefLabel "Raisin (kishmish) and monacca"@en ;
+    skos:broader cpi:Concept_01_1_6_7 .
+
+cpi:Concept_01_1_6_7_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.7.1.03" ;
+    skos:prefLabel "Coconut: copra"@en ;
+    skos:broader cpi:Concept_01_1_6_7 .
+
+cpi:Concept_01_1_6_7_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.7.1.04" ;
+    skos:prefLabel "Other dry fruits"@en ;
+    skos:broader cpi:Concept_01_1_6_7 .
+
+cpi:Concept_01_1_6_8_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.8.1.01" ;
+    skos:prefLabel "Groundnut"@en ;
+    skos:broader cpi:Concept_01_1_6_8 .
+
+cpi:Concept_01_1_6_8_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.8.1.02" ;
+    skos:prefLabel "Cashew nut"@en ;
+    skos:broader cpi:Concept_01_1_6_8 .
+
+cpi:Concept_01_1_6_8_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.6.8.1.03" ;
+    skos:prefLabel "Other nuts"@en ;
+    skos:broader cpi:Concept_01_1_6_8 .
+
+cpi:Concept_01_1_7_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.1.1.01" ;
+    skos:prefLabel "Cauliflower"@en ;
+    skos:broader cpi:Concept_01_1_7_1 .
+
+cpi:Concept_01_1_7_1_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.1.1.02" ;
+    skos:prefLabel "Cabbage"@en ;
+    skos:broader cpi:Concept_01_1_7_1 .
+
+cpi:Concept_01_1_7_1_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.1.1.03" ;
+    skos:prefLabel "Palak and other leafy vegetables"@en ;
+    skos:broader cpi:Concept_01_1_7_1 .
+
+cpi:Concept_01_1_7_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.2.1.01" ;
+    skos:prefLabel "Tomato"@en ;
+    skos:altLabel "tomato"@en ;
+    skos:broader cpi:Concept_01_1_7_2 .
+
+cpi:Concept_01_1_7_2_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.2.1.02" ;
+    skos:prefLabel "Lady's finger"@en ;
+    skos:broader cpi:Concept_01_1_7_2 .
+
+cpi:Concept_01_1_7_2_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.2.1.03" ;
+    skos:prefLabel "Brinjal"@en ;
+    skos:broader cpi:Concept_01_1_7_2 .
+
+cpi:Concept_01_1_7_2_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.2.1.04" ;
+    skos:prefLabel "Green chillies"@en ;
+    skos:broader cpi:Concept_01_1_7_2 .
+
+cpi:Concept_01_1_7_2_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.2.1.05" ;
+    skos:prefLabel "Gourd, pumpkin"@en ;
+    skos:broader cpi:Concept_01_1_7_2 .
+
+cpi:Concept_01_1_7_2_1_06 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.2.1.06" ;
+    skos:prefLabel "Parwal/patal and Kundru"@en ;
+    skos:broader cpi:Concept_01_1_7_2 .
+
+cpi:Concept_01_1_7_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.3.1.01" ;
+    skos:prefLabel "Beans and Barbati"@en ;
+    skos:broader cpi:Concept_01_1_7_3 .
+
+cpi:Concept_01_1_7_3_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.3.1.02" ;
+    skos:prefLabel "Peas"@en ;
+    skos:broader cpi:Concept_01_1_7_3 .
+
+cpi:Concept_01_1_7_4_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.4.1.01" ;
+    skos:prefLabel "Onion"@en ;
+    skos:altLabel "onion"@en ;
+    skos:broader cpi:Concept_01_1_7_4 .
+
+cpi:Concept_01_1_7_4_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.4.1.02" ;
+    skos:prefLabel "Garlic"@en ;
+    skos:broader cpi:Concept_01_1_7_4 .
+
+cpi:Concept_01_1_7_4_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.4.1.03" ;
+    skos:prefLabel "Carrot"@en ;
+    skos:broader cpi:Concept_01_1_7_4 .
+
+cpi:Concept_01_1_7_4_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.4.1.04" ;
+    skos:prefLabel "Radish"@en ;
+    skos:broader cpi:Concept_01_1_7_4 .
+
+cpi:Concept_01_1_7_4_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.4.1.05" ;
+    skos:prefLabel "Jackfruit"@en ;
+    skos:broader cpi:Concept_01_1_7_4 .
+
+cpi:Concept_01_1_7_4_1_06 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.4.1.06" ;
+    skos:prefLabel "Other vegetables"@en ;
+    skos:broader cpi:Concept_01_1_7_4 .
+
+cpi:Concept_01_1_7_5_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.5.1.01" ;
+    skos:prefLabel "Potato"@en ;
+    skos:altLabel "potato"@en ;
+    skos:broader cpi:Concept_01_1_7_5 .
+
+cpi:Concept_01_1_7_6_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.6.1.01" ;
+    skos:prefLabel "Arhar, tur"@en ;
+    skos:broader cpi:Concept_01_1_7_6 .
+
+cpi:Concept_01_1_7_6_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.6.1.02" ;
+    skos:prefLabel "Moong"@en ;
+    skos:broader cpi:Concept_01_1_7_6 .
+
+cpi:Concept_01_1_7_6_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.6.1.03" ;
+    skos:prefLabel "Urd"@en ;
+    skos:broader cpi:Concept_01_1_7_6 .
+
+cpi:Concept_01_1_7_6_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.6.1.04" ;
+    skos:prefLabel "Masur"@en ;
+    skos:broader cpi:Concept_01_1_7_6 .
+
+cpi:Concept_01_1_7_6_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.6.1.05" ;
+    skos:prefLabel "Gram: split"@en ;
+    skos:broader cpi:Concept_01_1_7_6 .
+
+cpi:Concept_01_1_7_6_1_06 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.6.1.06" ;
+    skos:prefLabel "Gram: whole"@en ;
+    skos:broader cpi:Concept_01_1_7_6 .
+
+cpi:Concept_01_1_7_6_1_07 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.6.1.07" ;
+    skos:prefLabel "Peas, chickpeas"@en ;
+    skos:broader cpi:Concept_01_1_7_6 .
+
+cpi:Concept_01_1_7_6_1_08 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.6.1.08" ;
+    skos:prefLabel "Other pulses"@en ;
+    skos:broader cpi:Concept_01_1_7_6 .
+
+cpi:Concept_01_1_7_6_1_09 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.6.1.09" ;
+    skos:prefLabel "Pulses PDS"@en ;
+    skos:broader cpi:Concept_01_1_7_6 .
+
+cpi:Concept_01_1_7_9_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.9.1.01" ;
+    skos:prefLabel "Besan and Gram products"@en ;
+    skos:broader cpi:Concept_01_1_7_9 .
+
+cpi:Concept_01_1_7_9_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.9.1.02" ;
+    skos:prefLabel "Pickles"@en ;
+    skos:broader cpi:Concept_01_1_7_9 .
+
+cpi:Concept_01_1_7_9_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.7.9.1.03" ;
+    skos:prefLabel "Other pulse products"@en ;
+    skos:broader cpi:Concept_01_1_7_9 .
+
+cpi:Concept_01_1_8_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.1.1.01" ;
+    skos:prefLabel "Sugar"@en ;
+    skos:broader cpi:Concept_01_1_8_1 .
+
+cpi:Concept_01_1_8_1_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.1.1.02" ;
+    skos:prefLabel "Jaggery (gur)"@en ;
+    skos:broader cpi:Concept_01_1_8_1 .
+
+cpi:Concept_01_1_8_1_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.1.1.03" ;
+    skos:prefLabel "Sugar PDS"@en ;
+    skos:broader cpi:Concept_01_1_8_1 .
+
+cpi:Concept_01_1_8_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.3.1.01" ;
+    skos:prefLabel "Jam/ jelly"@en ;
+    skos:broader cpi:Concept_01_1_8_3 .
+
+cpi:Concept_01_1_8_3_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.3.1.02" ;
+    skos:prefLabel "Honey"@en ;
+    skos:broader cpi:Concept_01_1_8_3 .
+
+cpi:Concept_01_1_8_5_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.5.1.01" ;
+    skos:prefLabel "Chocolates, etc."@en ;
+    skos:broader cpi:Concept_01_1_8_5 .
+
+cpi:Concept_01_1_8_6_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.6.1.01" ;
+    skos:prefLabel "Ice-cream"@en ;
+    skos:broader cpi:Concept_01_1_8_6 .
+
+cpi:Concept_01_1_8_9_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.9.1.01" ;
+    skos:prefLabel "Prepared sweets - non milk based"@en ;
+    skos:broader cpi:Concept_01_1_8_9 .
+
+cpi:Concept_01_1_8_9_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.8.9.1.02" ;
+    skos:prefLabel "Candy, misri"@en ;
+    skos:broader cpi:Concept_01_1_8_9 .
+
+cpi:Concept_01_1_9_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.1.1.01" ;
+    skos:prefLabel "Other served processed food"@en ;
+    skos:broader cpi:Concept_01_1_9_1 .
+
+cpi:Concept_01_1_9_1_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.1.1.02" ;
+    skos:prefLabel "Other packaged processed food"@en ;
+    skos:broader cpi:Concept_01_1_9_1 .
+
+cpi:Concept_01_1_9_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.2.1.01" ;
+    skos:prefLabel "Baby food"@en ;
+    skos:broader cpi:Concept_01_1_9_2 .
+
+cpi:Concept_01_1_9_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.3.1.01" ;
+    skos:prefLabel "Salt"@en ;
+    skos:broader cpi:Concept_01_1_9_3 .
+
+cpi:Concept_01_1_9_3_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.3.1.02" ;
+    skos:prefLabel "Sauce and Mayonnaise"@en ;
+    skos:broader cpi:Concept_01_1_9_3 .
+
+cpi:Concept_01_1_9_3_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.3.1.03" ;
+    skos:prefLabel "Salt PDS"@en ;
+    skos:broader cpi:Concept_01_1_9_3 .
+
+cpi:Concept_01_1_9_4_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4.1.01" ;
+    skos:prefLabel "Dry chillies"@en ;
+    skos:broader cpi:Concept_01_1_9_4 .
+
+cpi:Concept_01_1_9_4_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4.1.02" ;
+    skos:prefLabel "Cumin (jeera)"@en ;
+    skos:broader cpi:Concept_01_1_9_4 .
+
+cpi:Concept_01_1_9_4_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4.1.03" ;
+    skos:prefLabel "Coriander (dhania)"@en ;
+    skos:broader cpi:Concept_01_1_9_4 .
+
+cpi:Concept_01_1_9_4_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4.1.04" ;
+    skos:prefLabel "Ginger"@en ;
+    skos:broader cpi:Concept_01_1_9_4 .
+
+cpi:Concept_01_1_9_4_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4.1.05" ;
+    skos:prefLabel "Turmeric"@en ;
+    skos:broader cpi:Concept_01_1_9_4 .
+
+cpi:Concept_01_1_9_4_1_06 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4.1.06" ;
+    skos:prefLabel "Curry powder"@en ;
+    skos:broader cpi:Concept_01_1_9_4 .
+
+cpi:Concept_01_1_9_4_1_07 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4.1.07" ;
+    skos:prefLabel "Black pepper"@en ;
+    skos:broader cpi:Concept_01_1_9_4 .
+
+cpi:Concept_01_1_9_4_1_08 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4.1.08" ;
+    skos:prefLabel "Tamarind"@en ;
+    skos:broader cpi:Concept_01_1_9_4 .
+
+cpi:Concept_01_1_9_4_1_09 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4.1.09" ;
+    skos:prefLabel "Oilseeds"@en ;
+    skos:broader cpi:Concept_01_1_9_4 .
+
+cpi:Concept_01_1_9_4_1_10 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4.1.10" ;
+    skos:prefLabel "Poppy seeds"@en ;
+    skos:broader cpi:Concept_01_1_9_4 .
+
+cpi:Concept_01_1_9_4_1_11 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.4.1.11" ;
+    skos:prefLabel "Other spices"@en ;
+    skos:broader cpi:Concept_01_1_9_4 .
+
+cpi:Concept_01_1_9_9_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.9.1.01" ;
+    skos:prefLabel "Papad, bhujia, namkeen, mixture and chanachur"@en ;
+    skos:broader cpi:Concept_01_1_9_9 .
+
+cpi:Concept_01_1_9_9_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.1.9.9.1.02" ;
+    skos:prefLabel "Health supplements (probiotic tablet and drinks)"@en ;
+    skos:broader cpi:Concept_01_1_9_9 .
+
+cpi:Concept_01_2_1_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.1.0.1.01" ;
+    skos:prefLabel "Fruit juice"@en ;
+    skos:broader cpi:Concept_01_2_1_0 .
+
+cpi:Concept_01_2_2_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.2.0.1.01" ;
+    skos:prefLabel "Coffee: powder"@en ;
+    skos:broader cpi:Concept_01_2_2_0 .
+
+cpi:Concept_01_2_3_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.3.0.1.01" ;
+    skos:prefLabel "Tea: leaf"@en ;
+    skos:broader cpi:Concept_01_2_3_0 .
+
+cpi:Concept_01_2_4_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.4.0.1.01" ;
+    skos:prefLabel "Beverages: cocoa and chocolate drink"@en ;
+    skos:broader cpi:Concept_01_2_4_0 .
+
+cpi:Concept_01_2_5_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.5.0.1.01" ;
+    skos:prefLabel "Packaged water"@en ;
+    skos:broader cpi:Concept_01_2_5_0 .
+
+cpi:Concept_01_2_6_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.6.0.1.01" ;
+    skos:prefLabel "Soda drinks"@en ;
+    skos:broader cpi:Concept_01_2_6_0 .
+
+cpi:Concept_01_2_9_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.9.0.1.01" ;
+    skos:prefLabel "Health supplements (protein powder)"@en ;
+    skos:broader cpi:Concept_01_2_9_0 .
+
+cpi:Concept_01_2_9_0_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.9.0.1.02" ;
+    skos:prefLabel "Health drinks"@en ;
+    skos:broader cpi:Concept_01_2_9_0 .
+
+cpi:Concept_01_2_9_0_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.2.9.0.1.03" ;
+    skos:prefLabel "Other cold beverages"@en ;
+    skos:broader cpi:Concept_01_2_9_0 .
+
+cpi:Concept_01_3_0_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "01.3.0.0.2.01" ;
+    skos:prefLabel "Grinding/ husking charges"@en ;
+    skos:broader cpi:Concept_01_3_0_0 .
+
+# =============================================================================
+# 2. RDF Data Cube DataStructureDefinition, DataSet & Sample Observations
+# =============================================================================
+cpi:dimGeography a qb:DimensionProperty ;
+    dcterms:title "Geography"@en .
+cpi:dimSector a qb:DimensionProperty ;
+    dcterms:title "Sector"@en .
+cpi:dimClassification a qb:DimensionProperty ;
+    dcterms:title "CPI Classification"@en .
+cpi:dimPeriod a qb:DimensionProperty ;
+    dcterms:title "Reference Period (YYYY-MM)"@en .
+cpi:measureIndexValue a qb:MeasureProperty ;
+    dcterms:title "CPI Index Value (2024=100)"@en .
+cpi:measureInflationRate a qb:MeasureProperty ;
+    dcterms:title "CPI Inflation Rate (%)"@en .
+cpi:attrReleaseStatus a qb:AttributeProperty ;
+    dcterms:title "Release Status"@en .
+
+cpi:CPI_DSD a qb:DataStructureDefinition ;
+    qb:component [ qb:dimension cpi:dimGeography ] ;
+    qb:component [ qb:dimension cpi:dimSector ] ;
+    qb:component [ qb:dimension cpi:dimClassification ] ;
+    qb:component [ qb:dimension cpi:dimPeriod ] ;
+    qb:component [ qb:measure cpi:measureIndexValue ] ;
+    qb:component [ qb:measure cpi:measureInflationRate ] ;
+    qb:component [ qb:attribute cpi:attrReleaseStatus ] .
+
+cpi:MoSPI_CPI_2024_DataSet a qb:DataSet ;
+    dcterms:title "MoSPI CPI Master Dataset (Base Year 2024 = 100)"@en ;
+    qb:structure cpi:CPI_DSD .
+
+# =============================================================================
+# 3. PROV-O Transformation Activity & DCAT Catalog
+# =============================================================================
+cpi:LayerAPipelineAgent a prov:SoftwareAgent ;
+    dcterms:title "CPI Intelligence Layer A Data Pipeline"@en .
+
+cpi:LayerAConsolidationActivity a prov:Activity ;
+    prov:wasAssociatedWith cpi:LayerAPipelineAgent ;
+    dcterms:description "Standardize, deduplicate, and load MoSPI CPI CSV files into PostgreSQL"@en .
+
+cpi:MoSPICPICatalog a dcat:Catalog ;
+    dcterms:title "MoSPI CPI Supplied Datasets Catalog"@en ;
+    dcat:dataset cpi:Dataset_all_india_all_sectors_food_2026_jan_oct ;
+    dcat:dataset cpi:Dataset_all_india_combined_food_2026_sep ;
+    dcat:dataset cpi:Dataset_all_india_combined_general_2026_jan_oct ;
+    dcat:dataset cpi:Dataset_all_india_combined_general_2026_oct ;
+    dcat:dataset cpi:Dataset_all_india_combined_general_2026_sep_oct ;
+    dcat:dataset cpi:Dataset_all_india_rural_general_2026_jan_oct ;
+    dcat:dataset cpi:Dataset_all_india_urban_general_2026_jan_oct ;
+    dcat:dataset cpi:Dataset_tamil_nadu_combined_food_2026_sep_oct ;
+    dcat:dataset cpi:Dataset_tamil_nadu_combined_general_2026_jan_oct ;
+    dcat:dataset cpi:Dataset_tamil_nadu_combined_general_2026_oct .
+
+cpi:Dataset_all_india_all_sectors_food_2026_jan_oct a dcat:Dataset, prov:Entity ;
+    dcterms:title "all_india_all_sectors_food_2026_jan_oct.csv"@en ;
+    dcterms:description "All India Rural, Urban, and Combined Food and beverages COICOP series for January–October 2026."@en ;
+    dcterms:publisher "MoSPI eSankhyiki"@en ;
+    dcat:distribution cpi:Dist_all_india_all_sectors_food_2026_jan_oct .
+
+cpi:Dist_all_india_all_sectors_food_2026_jan_oct a dcat:Distribution ;
+    dcat:downloadURL "all_india_all_sectors_food_2026_jan_oct.csv" ;
+    dcat:mediaType "text/csv" .
+
+cpi:Dataset_all_india_combined_food_2026_sep a dcat:Dataset, prov:Entity ;
+    dcterms:title "all_india_combined_food_2026_sep.csv"@en ;
+    dcterms:description "All India Combined Food and beverages detailed COICOP breakdown for September 2026."@en ;
+    dcterms:publisher "MoSPI eSankhyiki"@en ;
+    dcat:distribution cpi:Dist_all_india_combined_food_2026_sep .
+
+cpi:Dist_all_india_combined_food_2026_sep a dcat:Distribution ;
+    dcat:downloadURL "all_india_combined_food_2026_sep.csv" ;
+    dcat:mediaType "text/csv" .
+
+cpi:Dataset_all_india_combined_general_2026_jan_oct a dcat:Dataset, prov:Entity ;
+    dcterms:title "all_india_combined_general_2026_jan_oct.csv"@en ;
+    dcterms:description "All India Combined headline CPI (General) monthly series for January–October 2026."@en ;
+    dcterms:publisher "MoSPI eSankhyiki"@en ;
+    dcat:distribution cpi:Dist_all_india_combined_general_2026_jan_oct .
+
+cpi:Dist_all_india_combined_general_2026_jan_oct a dcat:Distribution ;
+    dcat:downloadURL "all_india_combined_general_2026_jan_oct.csv" ;
+    dcat:mediaType "text/csv" .
+
+cpi:Dataset_all_india_combined_general_2026_oct a dcat:Dataset, prov:Entity ;
+    dcterms:title "all_india_combined_general_2026_oct.csv"@en ;
+    dcterms:description "All India Combined headline CPI (General) snapshot for October 2026."@en ;
+    dcterms:publisher "MoSPI eSankhyiki"@en ;
+    dcat:distribution cpi:Dist_all_india_combined_general_2026_oct .
+
+cpi:Dist_all_india_combined_general_2026_oct a dcat:Distribution ;
+    dcat:downloadURL "all_india_combined_general_2026_oct.csv" ;
+    dcat:mediaType "text/csv" .
+
+cpi:Dataset_all_india_combined_general_2026_sep_oct a dcat:Dataset, prov:Entity ;
+    dcterms:title "all_india_combined_general_2026_sep_oct.csv"@en ;
+    dcterms:description "All India Combined headline CPI (General) for September–October 2026."@en ;
+    dcterms:publisher "MoSPI eSankhyiki"@en ;
+    dcat:distribution cpi:Dist_all_india_combined_general_2026_sep_oct .
+
+cpi:Dist_all_india_combined_general_2026_sep_oct a dcat:Distribution ;
+    dcat:downloadURL "all_india_combined_general_2026_sep_oct.csv" ;
+    dcat:mediaType "text/csv" .
+
+cpi:Dataset_all_india_rural_general_2026_jan_oct a dcat:Dataset, prov:Entity ;
+    dcterms:title "all_india_rural_general_2026_jan_oct.csv"@en ;
+    dcterms:description "All India Rural headline CPI (General) monthly series for January–October 2026."@en ;
+    dcterms:publisher "MoSPI eSankhyiki"@en ;
+    dcat:distribution cpi:Dist_all_india_rural_general_2026_jan_oct .
+
+cpi:Dist_all_india_rural_general_2026_jan_oct a dcat:Distribution ;
+    dcat:downloadURL "all_india_rural_general_2026_jan_oct.csv" ;
+    dcat:mediaType "text/csv" .
+
+cpi:Dataset_all_india_urban_general_2026_jan_oct a dcat:Dataset, prov:Entity ;
+    dcterms:title "all_india_urban_general_2026_jan_oct.csv"@en ;
+    dcterms:description "All India Urban headline CPI (General) monthly series for January–October 2026."@en ;
+    dcterms:publisher "MoSPI eSankhyiki"@en ;
+    dcat:distribution cpi:Dist_all_india_urban_general_2026_jan_oct .
+
+cpi:Dist_all_india_urban_general_2026_jan_oct a dcat:Distribution ;
+    dcat:downloadURL "all_india_urban_general_2026_jan_oct.csv" ;
+    dcat:mediaType "text/csv" .
+
+cpi:Dataset_tamil_nadu_combined_food_2026_sep_oct a dcat:Dataset, prov:Entity ;
+    dcterms:title "tamil_nadu_combined_food_2026_sep_oct.csv"@en ;
+    dcterms:description "Tamil Nadu Combined Food and beverages detailed COICOP breakdown for September–October 2026."@en ;
+    dcterms:publisher "MoSPI eSankhyiki"@en ;
+    dcat:distribution cpi:Dist_tamil_nadu_combined_food_2026_sep_oct .
+
+cpi:Dist_tamil_nadu_combined_food_2026_sep_oct a dcat:Distribution ;
+    dcat:downloadURL "tamil_nadu_combined_food_2026_sep_oct.csv" ;
+    dcat:mediaType "text/csv" .
+
+cpi:Dataset_tamil_nadu_combined_general_2026_jan_oct a dcat:Dataset, prov:Entity ;
+    dcterms:title "tamil_nadu_combined_general_2026_jan_oct.csv"@en ;
+    dcterms:description "Tamil Nadu Combined headline CPI (General) monthly series for January–October 2026."@en ;
+    dcterms:publisher "MoSPI eSankhyiki"@en ;
+    dcat:distribution cpi:Dist_tamil_nadu_combined_general_2026_jan_oct .
+
+cpi:Dist_tamil_nadu_combined_general_2026_jan_oct a dcat:Distribution ;
+    dcat:downloadURL "tamil_nadu_combined_general_2026_jan_oct.csv" ;
+    dcat:mediaType "text/csv" .
+
+cpi:Dataset_tamil_nadu_combined_general_2026_oct a dcat:Dataset, prov:Entity ;
+    dcterms:title "tamil_nadu_combined_general_2026_oct.csv"@en ;
+    dcterms:description "Tamil Nadu Combined headline CPI (General) snapshot for October 2026."@en ;
+    dcterms:publisher "MoSPI eSankhyiki"@en ;
+    dcat:distribution cpi:Dist_tamil_nadu_combined_general_2026_oct .
+
+cpi:Dist_tamil_nadu_combined_general_2026_oct a dcat:Distribution ;
+    dcat:downloadURL "tamil_nadu_combined_general_2026_oct.csv" ;
+    dcat:mediaType "text/csv" .
+
+cpi:OBS_2024_CURRENT_2026_09_ALL_INDIA_COMBINED_CPI_GENERAL a qb:Observation, prov:Entity ;
+    qb:dataSet cpi:MoSPI_CPI_2024_DataSet ;
+    cpi:dimGeography "ALL_INDIA" ;
+    cpi:dimSector "COMBINED" ;
+    cpi:dimClassification cpi:Concept_CPI_GENERAL ;
+    cpi:dimPeriod "2026-09"^^xsd:gYearMonth ;
+    cpi:measureIndexValue "109.49"^^xsd:decimal ;
+    cpi:measureInflationRate "5.54"^^xsd:decimal ;
+    cpi:attrReleaseStatus "final" ;
+    prov:wasDerivedFrom cpi:Dataset_all_india_combined_general_2026_jan_oct ;
+    prov:wasGeneratedBy cpi:LayerAConsolidationActivity .
+
+cpi:OBS_2024_CURRENT_2026_10_ALL_INDIA_COMBINED_CPI_GENERAL a qb:Observation, prov:Entity ;
+    qb:dataSet cpi:MoSPI_CPI_2024_DataSet ;
+    cpi:dimGeography "ALL_INDIA" ;
+    cpi:dimSector "COMBINED" ;
+    cpi:dimClassification cpi:Concept_CPI_GENERAL ;
+    cpi:dimPeriod "2026-10"^^xsd:gYearMonth ;
+    cpi:measureIndexValue "110.05"^^xsd:decimal ;
+    cpi:measureInflationRate "6.09"^^xsd:decimal ;
+    cpi:attrReleaseStatus "provisional" ;
+    prov:wasDerivedFrom cpi:Dataset_all_india_combined_general_2026_jan_oct ;
+    prov:wasGeneratedBy cpi:LayerAConsolidationActivity .
+
+cpi:OBS_2024_CURRENT_2026_10_ALL_INDIA_COMBINED_01 a qb:Observation, prov:Entity ;
+    qb:dataSet cpi:MoSPI_CPI_2024_DataSet ;
+    cpi:dimGeography "ALL_INDIA" ;
+    cpi:dimSector "COMBINED" ;
+    cpi:dimClassification cpi:Concept_01 ;
+    cpi:dimPeriod "2026-10"^^xsd:gYearMonth ;
+    cpi:measureIndexValue "112.78"^^xsd:decimal ;
+    cpi:measureInflationRate "8.51"^^xsd:decimal ;
+    cpi:attrReleaseStatus "provisional" ;
+    prov:wasDerivedFrom cpi:Dataset_all_india_all_sectors_food_2026_jan_oct ;
+    prov:wasGeneratedBy cpi:LayerAConsolidationActivity .
+
+cpi:OBS_2024_CURRENT_2026_10_TAMIL_NADU_COMBINED_CPI_GENERAL a qb:Observation, prov:Entity ;
+    qb:dataSet cpi:MoSPI_CPI_2024_DataSet ;
+    cpi:dimGeography "TAMIL_NADU" ;
+    cpi:dimSector "COMBINED" ;
+    cpi:dimClassification cpi:Concept_CPI_GENERAL ;
+    cpi:dimPeriod "2026-10"^^xsd:gYearMonth ;
+    cpi:measureIndexValue "111.01"^^xsd:decimal ;
+    cpi:measureInflationRate "7.29"^^xsd:decimal ;
+    cpi:attrReleaseStatus "provisional" ;
+    prov:wasDerivedFrom cpi:Dataset_tamil_nadu_combined_general_2026_jan_oct ;
+    prov:wasGeneratedBy cpi:LayerAConsolidationActivity .

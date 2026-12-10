@@ -1,0 +1,358 @@
+version: "1.0.0"
+domain: "Consumer Price Index (MoSPI eSankhyiki, Base Year 2024 = 100)"
+
+classes:
+  - name: StatisticalIndicator
+    description: "Top-level macroeconomic price indicator (CPI)."
+    required_properties: [indicator_code, official_label, base_year]
+  - name: CPIClassification
+    description: "Official MoSPI CPI or COICOP food hierarchy category."
+    required_properties: [classification_code, official_label]
+  - name: StatisticalObservation
+    description: "Validated numerical CPI observation anchored in PostgreSQL."
+    required_properties: [observation_id, geography_code, sector_code, classification_code, period, source]
+  - name: Geography
+    description: "Spatial reporting unit (All India or individual Indian state)."
+    required_properties: [geography_code, official_label]
+  - name: TimePeriod
+    description: "Monthly reference period (YYYY-MM)."
+    required_properties: [period]
+  - name: Sector
+    description: "Population segment covered by CPI weights (Combined, Rural, Urban)."
+    required_properties: [sector_code, official_label]
+  - name: Measure
+    description: "Distinct numerical statistical quantity (Index Value vs. Inflation Rate)."
+    required_properties: [official_label, unit]
+  - name: Dataset
+    description: "Source MoSPI dataset artifact."
+    required_properties: [source, base_year]
+
+properties:
+  - name: base_year
+    data_type: integer
+    description: "Index reference base year (2024 = 100)."
+  - name: indicator_code
+    data_type: string
+    description: "Canonical indicator identifier (CPI)."
+  - name: classification_code
+    data_type: string
+    description: "Canonical classification code (CPI_GENERAL or COICOP 01..01.3.0.0.2.01)."
+  - name: official_label
+    data_type: string
+    description: "Official MoSPI label."
+  - name: alternative_label
+    data_type: string
+    description: "Verified synonym or alias."
+  - name: geography_code
+    data_type: string
+    description: "Canonical geography identifier (ALL_INDIA, TAMIL_NADU)."
+  - name: sector_code
+    data_type: string
+    description: "Canonical sector identifier (COMBINED, RURAL, URBAN)."
+  - name: period
+    data_type: string
+    description: "ISO reference month (YYYY-MM)."
+  - name: index_value
+    data_type: decimal
+    description: "CPI index number (Base 2024 = 100)."
+  - name: inflation_rate
+    data_type: decimal
+    description: "Year-on-year CPI inflation percentage."
+  - name: unit
+    data_type: string
+    description: "Explicit unit of measurement."
+  - name: source
+    data_type: string
+    description: "Source filename or publisher metadata."
+  - name: release_status
+    data_type: string
+    description: "Release state (provisional, final, or unknown)."
+  - name: observation_id
+    data_type: string
+    description: "Stable deterministic identifier linking Neo4j to PostgreSQL."
+
+relationships:
+  - name: HAS_CLASSIFICATION
+    from_class: StatisticalIndicator
+    to_class: CPIClassification
+    causal: false
+    description: "Links CPI indicator to top-level CPI classifications."
+  - name: HAS_SUBCATEGORY
+    from_class: CPIClassification
+    to_class: CPIClassification
+    causal: false
+    description: "Official COICOP broader-to-narrower category decomposition."
+  - name: HAS_OBSERVATION
+    from_class: CPIClassification
+    to_class: StatisticalObservation
+    causal: false
+    description: "Links classification concept to PostgreSQL observation reference."
+  - name: MEASURED_FOR
+    from_class: StatisticalObservation
+    to_class: Geography
+    causal: false
+    description: "Associates an observation reference with its geography."
+  - name: HAS_REFERENCE_PERIOD
+    from_class: StatisticalObservation
+    to_class: TimePeriod
+    causal: false
+    description: "Associates an observation reference with its monthly TimePeriod."
+  - name: HAS_SECTOR
+    from_class: StatisticalObservation
+    to_class: Sector
+    causal: false
+    description: "Associates an observation reference with its population sector."
+  - name: DERIVED_FROM
+    from_class: StatisticalObservation
+    to_class: Dataset
+    causal: false
+    description: "Provenance edge linking an observation to its source CSV dataset."
+  - name: HAS_PARENT
+    from_class: CPIClassification
+    to_class: CPIClassification
+    causal: false
+    description: "Inverse of HAS_CHILD in COICOP taxonomy."
+  - name: HAS_CHILD
+    from_class: CPIClassification
+    to_class: CPIClassification
+    causal: false
+    description: "Direct narrower classification edge."
+  - name: HAS_ALIAS
+    from_class: CPIClassification
+    to_class: Alias
+    causal: false
+    description: "Connects a canonical concept to verified alternative terminology."
+
+indicators:
+  - indicator_code: CPI
+    official_label: "Consumer Price Index"
+    base_year: 2024
+    series: "Current"
+
+geographies:
+  - geography_code: ALL_INDIA
+    official_label: "All India"
+    geography_type: country
+  - geography_code: TAMIL_NADU
+    official_label: "Tamil Nadu"
+    geography_type: state
+
+sectors:
+  - sector_code: COMBINED
+    official_label: "Combined"
+  - sector_code: RURAL
+    official_label: "Rural"
+  - sector_code: URBAN
+    official_label: "Urban"
+
+measures:
+  - measure_id: INDEX_VALUE
+    official_label: "CPI Index Value"
+    unit: "index (2024=100)"
+    column_name: "index_value"
+  - measure_id: INFLATION_RATE
+    official_label: "CPI Inflation Rate"
+    unit: "percent"
+    column_name: "inflation_rate"
+
+aliases:
+  # Indicators
+  - phrase: "cpi"
+    target_type: indicator
+    target_id: "CPI"
+  - phrase: "consumer price index"
+    target_type: indicator
+    target_id: "CPI"
+
+  # Geographies
+  - phrase: "all india"
+    target_type: geography
+    target_id: "ALL_INDIA"
+  - phrase: "india"
+    target_type: geography
+    target_id: "ALL_INDIA"
+  - phrase: "national"
+    target_type: geography
+    target_id: "ALL_INDIA"
+  - phrase: "tamil nadu"
+    target_type: geography
+    target_id: "TAMIL_NADU"
+  - phrase: "tn"
+    target_type: geography
+    target_id: "TAMIL_NADU"
+
+  # Sectors
+  - phrase: "combined"
+    target_type: sector
+    target_id: "COMBINED"
+  - phrase: "rural"
+    target_type: sector
+    target_id: "RURAL"
+  - phrase: "urban"
+    target_type: sector
+    target_id: "URBAN"
+
+  # Measures
+  - phrase: "inflation"
+    target_type: measure
+    target_id: "INFLATION_RATE"
+  - phrase: "inflation rate"
+    target_type: measure
+    target_id: "INFLATION_RATE"
+  - phrase: "cpi inflation"
+    target_type: measure
+    target_id: "INFLATION_RATE"
+  - phrase: "index"
+    target_type: measure
+    target_id: "INDEX_VALUE"
+  - phrase: "index value"
+    target_type: measure
+    target_id: "INDEX_VALUE"
+  - phrase: "cpi index"
+    target_type: measure
+    target_id: "INDEX_VALUE"
+
+  # Classifications (unambiguous canonical concepts)
+  - phrase: "general"
+    target_type: classification
+    target_id: "CPI_GENERAL"
+  - phrase: "general cpi"
+    target_type: classification
+    target_id: "CPI_GENERAL"
+  - phrase: "headline cpi"
+    target_type: classification
+    target_id: "CPI_GENERAL"
+  - phrase: "overall cpi"
+    target_type: classification
+    target_id: "CPI_GENERAL"
+  - phrase: "general inflation"
+    target_type: classification
+    target_id: "CPI_GENERAL"
+    implied_measure: "INFLATION_RATE"
+  - phrase: "food and beverages"
+    target_type: classification
+    target_id: "01"
+  - phrase: "food & beverages"
+    target_type: classification
+    target_id: "01"
+  - phrase: "beverages"
+    target_type: classification
+    target_id: "01.2"
+  - phrase: "cereals and cereal products"
+    target_type: classification
+    target_id: "01.1.1"
+  - phrase: "cereals"
+    target_type: classification
+    target_id: "01.1.1.1"
+  - phrase: "pulses"
+    target_type: classification
+    target_id: "01.1.7.6"
+  - phrase: "oils and fats"
+    target_type: classification
+    target_id: "01.1.5"
+  - phrase: "fruits and nuts"
+    target_type: classification
+    target_id: "01.1.6"
+  - phrase: "vegetables and pulses"
+    target_type: classification
+    target_id: "01.1.7"
+  - phrase: "spices"
+    target_type: classification
+    target_id: "01.1.9.4"
+  - phrase: "eggs"
+    target_type: classification
+    target_id: "01.1.4.8"
+  - phrase: "tomato"
+    target_type: classification
+    target_id: "01.1.7.2.1.01"
+  - phrase: "onion"
+    target_type: classification
+    target_id: "01.1.7.4.1.01"
+  - phrase: "potato"
+    target_type: classification
+    target_id: "01.1.7.5.1.01"
+  - phrase: "coconut oil"
+    target_type: classification
+    target_id: "01.1.5.1.1.04"
+  - phrase: "mustard oil"
+    target_type: classification
+    target_id: "01.1.5.1.1.02"
+
+ambiguous_phrases:
+  - phrase: "cpi value"
+    ambiguity_type: "measure"
+    candidate_ids: ["INDEX_VALUE", "INFLATION_RATE"]
+    clarification_prompt: "Do you mean the CPI index value (Base 2024=100) or the CPI inflation rate (%)?"
+  - phrase: "food"
+    ambiguity_type: "classification"
+    candidate_ids: ["01", "01.1"]
+    clarification_prompt: "Did you mean 'Food and beverages' (Division 01) or the 'Food' subgroup (01.1)?"
+  - phrase: "food cpi"
+    ambiguity_type: "classification_and_measure"
+    candidate_ids: ["01", "01.1"]
+    clarification_prompt: "Please confirm whether you want 'Food and beverages' (01) or 'Food' (01.1), and whether you need the index value or inflation rate."
+  - phrase: "food prices"
+    ambiguity_type: "classification_and_measure"
+    candidate_ids: ["01", "01.1"]
+    clarification_prompt: "Could you clarify whether you mean 'Food and beverages' (01) or 'Food' (01.1), and whether you want the index level or inflation rate?"
+  - phrase: "food inflation"
+    ambiguity_type: "classification"
+    candidate_ids: ["01", "01.1"]
+    implied_measure: "INFLATION_RATE"
+    clarification_prompt: "Did you mean 'Food and beverages' (01) inflation or 'Food' (01.1) inflation?"
+  - phrase: "tea"
+    ambiguity_type: "classification"
+    candidate_ids: ["01.2.3.0.1.01", "01.1.4.7.1.01"]
+    clarification_prompt: "Did you mean 'Tea: leaf' (01.2.3.0.1.01) or 'Tea: cups' (01.1.4.7.1.01)?"
+  - phrase: "coffee"
+    ambiguity_type: "classification"
+    candidate_ids: ["01.2.2.0.1.01", "01.1.4.7.1.03"]
+    clarification_prompt: "Did you mean 'Coffee: powder' (01.2.2.0.1.01) or 'Coffee: cups' (01.1.4.7.1.03)?"
+  - phrase: "rice"
+    ambiguity_type: "classification"
+    candidate_ids: ["01.1.1.1.1.01", "01.1.1.1.1.11"]
+    clarification_prompt: "Did you mean market 'Rice' (01.1.1.1.1.01) or 'Rice PDS' (01.1.1.1.1.11)?"
+  - phrase: "wheat"
+    ambiguity_type: "classification"
+    candidate_ids: ["01.1.1.1.1.02", "01.1.1.1.1.12"]
+    clarification_prompt: "Did you mean market 'Wheat' (01.1.1.1.1.02) or 'Wheat PDS' (01.1.1.1.1.12)?"
+  - phrase: "sugar"
+    ambiguity_type: "classification"
+    candidate_ids: ["01.1.8.1.1.01", "01.1.8.1.1.03"]
+    clarification_prompt: "Did you mean market 'Sugar' (01.1.8.1.1.01) or 'Sugar PDS' (01.1.8.1.1.03)?"
+  - phrase: "milk"
+    ambiguity_type: "classification"
+    candidate_ids: ["01.1.4.1.1.01", "01.1.4.3.1.01"]
+    clarification_prompt: "Did you mean 'Milk: liquid' (01.1.4.1.1.01) or 'Milk: condensed/ powder' (01.1.4.3.1.01)?"
+
+semantic_rules:
+  - rule_id: "RULE_01_MEASURE_SEPARATION"
+    description: "Index value and inflation rate are distinct measures and must never be conflated."
+    enforcement: "Measure units must differ ('index (2024=100)' vs 'percent')."
+  - rule_id: "RULE_02_UNIT_DISTINCTION"
+    description: "A percentage rate and an index number have incompatible units and cannot share an unlabeled axis."
+    enforcement: "Validate unit parity before any numerical comparison or chart."
+  - rule_id: "RULE_03_NULL_NOT_ZERO"
+    description: "Missing numerical values represent unavailable statistics, never zero."
+    enforcement: "Never coerce None/NaN to 0.0 during retrieval or validation."
+  - rule_id: "RULE_04_VALID_PERIOD"
+    description: "Every CPI observation must reference a valid YYYY-MM TimePeriod."
+    enforcement: "Reject malformed periods before query planning."
+  - rule_id: "RULE_05_VERIFIED_GEOGRAPHY"
+    description: "Geography must resolve to a verified Geography concept (ALL_INDIA or TAMIL_NADU)."
+    enforcement: "Reject or clarify unresolved geographies."
+  - rule_id: "RULE_06_VERIFIED_CLASSIFICATION"
+    description: "Category must resolve to an official classification code present in the taxonomy."
+    enforcement: "Never invent COICOP codes."
+  - rule_id: "RULE_07_RELEASE_STATUS_PRESERVED"
+    description: "Provisional, final, and unknown release statuses must remain distinguishable."
+    enforcement: "Keep source_release_status separate from reference_release_status."
+  - rule_id: "RULE_08_NO_PARENT_CHILD_SUBSTITUTION"
+    description: "A parent category (e.g., 01 Food and beverages) is not automatically interchangeable with a child category (e.g., 01.1 Food)."
+    enforcement: "Require explicit classification match or user clarification."
+  - rule_id: "RULE_09_NO_CAUSAL_INFERENCE"
+    description: "Classification hierarchy edges do not establish economic causation."
+    enforcement: "All ontology relationships have causal=false."
+  - rule_id: "RULE_10_NO_AMBIGUOUS_ALIAS_COLLAPSE"
+    description: "An alias must never silently map an ambiguous user phrase to an arbitrary single concept."
+    enforcement: "Ambiguous phrases live in ambiguous_phrases and trigger clarification."

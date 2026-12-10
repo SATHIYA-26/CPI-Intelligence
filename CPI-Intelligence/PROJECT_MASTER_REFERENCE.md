@@ -2,7 +2,7 @@
 
 > **Positioning:** An evidence-aware, semantic-guided statistical retrieval engine that understands statistical meaning, retrieves exact MoSPI CPI observations, verifies that the evidence supports the answer, and knows when to clarify or abstain.
 
-**Last Updated:** Gate 1 Complete (Layer A Data Profiling, Cleaning, Schema & Migrations)  
+**Last Updated:** Gate 2 Complete (Layer B Semantic Mappings & Validated CPI Ontology)  
 **Primary Engineering Focus:** Layer C — Information Retrieval (supported by Layer A Data Foundation and Layer B Semantic Layer)
 
 ---
@@ -129,8 +129,8 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
 |---|---|---|---|
 | **Gate 0** | Repository Inspection & Plan | Repository inventory, data baseline, architecture reconciliation, `PROJECT_MASTER_REFERENCE.md`, `README.md` | **Done** |
 | **Gate 1** | Phase 1 & 2: Layer A (Data + PostgreSQL) | `.env.example`, `docker-compose.yml`, automated profiling (`reports/data_profile/`), data dictionary, PostgreSQL schema + migrations + ORM + lineage + stable IDs, loader + tests | **Done** *(verified on live PostgreSQL 16 + SQLite test engine)* |
-| **Gate 2** | Phase 3 & 4: Layer B (Standards + Ontology) | SKOS / RDF Data Cube / PROV-O / DCAT mappings, `ontology/cpi_ontology.yaml`, Pydantic validation, official aliases, semantic rules + tests | **Next** |
-| **Gate 3** | Phase 5: Neo4j Knowledge Graph | Idempotent graph loader, Cypher query repository, stable PostgreSQL ID links, cycle/integrity validation tests | Pending |
+| **Gate 2** | Phase 3 & 4: Layer B (Standards + Ontology) | SKOS / RDF Data Cube / PROV-O / DCAT mappings, `ontology/cpi_ontology.yaml`, Pydantic validation, official aliases, semantic rules + tests | **Done** |
+| **Gate 3** | Phase 5: Neo4j Knowledge Graph | Idempotent graph loader, Cypher query repository, stable PostgreSQL ID links, cycle/integrity validation tests | **Next** |
 | **Gate 4** | Phase 6: Semantic Intelligence | Deterministic semantic resolution service, alias & hierarchy traversal, ambiguity detection, structured semantic context, Neo4j fallback | Pending |
 | **Gate 5** | Phase 7: Layer C Retrieval Engine | Typed query plans, allow-listed parameterized SQL retrieval functions, evidence bundles, uniqueness/null/provenance/release-status validators | Pending |
 | **Gate 6** | Phase 8: 5-Role LangGraph Workflow | Shared typed state, 5 coordinated nodes, conditional routing, bounded retries, observability traces, Ollama/deterministic fallback | Pending |
@@ -160,8 +160,16 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
   - `pytest tests/test_layer_a.py -v` passed `4/4` tests on the isolated SQLite test engine.
   - **Live PostgreSQL 16 Verified (`127.0.0.1:5433`):** `alembic -c database/alembic.ini upgrade head` applied `001_initial_cpi_schema`, `python scripts/run_pipeline.py` loaded `7,042` unique observations and `7,265` lineage records, and idempotent rerun inserted `0` duplicates. Note: Host port `5433` is mapped to container `5432` to avoid colliding with a local Windows PostgreSQL service listening on `::1:5432`.
 
+---
+
+## 10. Semantic Standards Mapping & CPI Ontology Reference (Gate 2)
+
+- **Standards Mapping Specification:** [semantic_mappings.yaml](file:///D:/Internship-New-Venture/CPI-Intelligence/ontology/semantic_mappings.yaml) and [ontology.md](file:///D:/Internship-New-Venture/CPI-Intelligence/docs/ontology.md) map CPI fields to **SKOS**, **RDF Data Cube (`qb`)**, **PROV-O**, and **DCAT**, materialized in [sample_cpi_semantic.ttl](file:///D:/Internship-New-Venture/CPI-Intelligence/ontology/sample_cpi_semantic.ttl) (`220` `skos:Concept`s, `qb:DataStructureDefinition`, `4` benchmark `qb:Observation`s, `10` `dcat:Dataset`s, and `prov:Activity` lineage).
+- **Custom CPI Ontology & Taxonomy:** [cpi_ontology.yaml](file:///D:/Internship-New-Venture/CPI-Intelligence/ontology/cpi_ontology.yaml) + source-generated [classifications_taxonomy.yaml](file:///D:/Internship-New-Venture/CPI-Intelligence/ontology/classifications_taxonomy.yaml) (`220` verified COICOP/headline concepts), validated at load time by [ontology_models.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/ontology_models.py).
+- **Alias & Ambiguity Guardrails:** Separates `37` unambiguous aliases from `11` ambiguous phrases (`"cpi value"`, `"food"`, `"food cpi"`, `"food prices"`, `"food inflation"`, `"tea"`, `"coffee"`, `"rice"`, `"wheat"`, `"sugar"`, `"milk"`) and enforces `10` formal semantic rules (distinct units for index vs. inflation, acyclic hierarchy, non-causal edges).
+
 > **Pending Sections for Subsequent Gates:**
-> - **Section 10:** Semantic Standards Mapping & CPI Ontology Reference *(Gate 2)*
+> - **Section 11:** Neo4j Knowledge Graph & Semantic Resolution Service *(Gates 3–4)*
 > - **Section 11:** Neo4j Knowledge Graph & Semantic Resolution Service *(Gates 3–4)*
 > - **Section 12:** Layer C Retrieval Functions, Evidence Validator & LangGraph Workflow *(Gates 5–6)*
 > - **Section 13:** Ground Truth, Evaluation Metrics & Failure Analysis *(Gate 7)*
