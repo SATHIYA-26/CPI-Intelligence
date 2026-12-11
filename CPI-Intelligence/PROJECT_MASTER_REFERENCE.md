@@ -2,7 +2,7 @@
 
 > **Positioning:** An evidence-aware, semantic-guided statistical retrieval engine that understands statistical meaning, retrieves exact MoSPI CPI observations, verifies that the evidence supports the answer, and knows when to clarify or abstain.
 
-**Last Updated:** Gate 7 Complete (Dual Ground Truth, Guardrails Cases A–P & Measured Evaluation Report)  
+**Last Updated:** Gate 8 Complete (FastAPI v1 Backend & Responsive React + TypeScript + Recharts UI)  
 **Primary Engineering Focus:** Layer C — Information Retrieval (supported by Layer A Data Foundation and Layer B Semantic Layer)
 
 ---
@@ -135,8 +135,8 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
 | **Gate 5** | Phase 7: Layer C Retrieval Engine | Typed query plans, allow-listed parameterized SQL retrieval functions, evidence bundles, uniqueness/null/provenance/release-status validators | **Done** *(verified on live PostgreSQL 16 + SQLite test engine)* |
 | **Gate 6** | Phase 8: 5-Role LangGraph Workflow | Shared typed state, 5 coordinated nodes, conditional routing, bounded retries, observability traces, Ollama/deterministic fallback | **Done** *(verified on live PostgreSQL 16 + Neo4j 5; Ollama fallback tested)* |
 | **Gate 7** | Phase 9: Evaluation & Guardrails | Manual query-plan & observation ground truth, Cases A–P guardrail tests, metrics calculator, `evaluation_report.json` & `.md` | **Done** *(verified: 33/33 tests pass; deterministic 100% on 20 cases; Qwen3 live skipped — Ollama offline)* |
-| **Gate 8** | Phase 10 & 11: FastAPI + React UI | Versioned REST endpoints (`/api/v1/*`), responsive React + TypeScript + Tailwind + Recharts UI (Overview, Ask CPI, Explore, Trends, Compare, About Data), Vitest + API tests | **Next** |
-| **Gate 9** | Phase 12: Integration & Readiness | Full end-to-end verification, final `PROJECT_MASTER_REFERENCE.md` update, demo & deployment verification | Pending |
+| **Gate 8** | Phase 10 & 11: FastAPI + React UI | Versioned REST endpoints (`/api/v1/*`), responsive React + TypeScript + Tailwind + Recharts UI (Overview, Ask CPI, Explore, Trends, Compare, About Data), Vitest + API tests | **Done** *(36 backend tests + 3 Vitest tests + Vite production build pass)* |
+| **Gate 9** | Phase 12: Integration & Readiness | Full end-to-end verification, final `PROJECT_MASTER_REFERENCE.md` update, demo & deployment verification | **Next** |
 
 ---
 
@@ -203,8 +203,16 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
   - **Model Comparison Note:** Live `qwen3_assisted` and `qwen3_schema` mode comparisons were recorded as **Skipped** (`Ollama` not running on `127.0.0.1:11434`), while `Case M` timeout fallback (`qwen3_4b_fallback`) passed in automated guardrail tests.
   - **Resolved Failure During Gate 7:** Initial run flagged `CPI_018` (`95.0%` exact accuracy) because causal short-circuiting bypassed Role 2/3 before reading `measure`; updated `_actual_plan_fields()` in `backend/evaluation.py` to fall back to `requirements.measure`, raising exact accuracy to `100.0%` (`33/33` tests passing).
 
-> **Pending Sections for Subsequent Gates:**
-> - **Section 14:** FastAPI Endpoints & React UI Guide *(Gate 8)*
+---
+
+## 14. FastAPI Endpoints & React UI Guide (Gate 8)
+
+- **Backend API:** Implemented in [schemas.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/schemas.py), [service.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/service.py), [routes.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/routes.py), and [main.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/main.py), exposing `POST /api/v1/query`, `GET /api/v1/cpi`, `GET /api/v1/cpi/trends`, `GET /api/v1/cpi/compare`, `GET /api/v1/metadata`, and `GET /api/v1/health` with `X-Request-ID` tracing, safe error sanitization, and OpenAPI docs (`/docs`).
+- **Frontend Application (`frontend/`):** Responsive 6-page React + TypeScript + Vite + Tailwind + Recharts UI (`OverviewPage`, `AskCpiPage`, `ExploreDataPage`, `TrendsPage`, `ComparePage`, `AboutDataPage`) hiding all internal engineering terms from end-user views. Documented in [api_and_ui.md](file:///D:/Internship-New-Venture/CPI-Intelligence/docs/api_and_ui.md).
+- **Verification:** `pytest tests/test_api.py -v` (`3/3`), `npm test` (`3/3` Vitest + React Testing Library), and `npm run build` (`tsc -b && vite build`) all passed.
+
+> **Pending Sections for Gate 9:**
+> - **Section 15–17:** Final End-to-End Integration, Windows PowerShell Setup, Demonstration Guide & Presentation Summary *(Gate 9)*
 > - **Section 11:** Neo4j Knowledge Graph & Semantic Resolution Service *(Gates 3–4)*
 > - **Section 12:** Layer C Retrieval Functions, Evidence Validator & LangGraph Workflow *(Gates 5–6)*
 > - **Section 13:** Ground Truth, Evaluation Metrics & Failure Analysis *(Gate 7)*
