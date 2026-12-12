@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Navbar, type NavPage } from "./components/Navbar";
-import { AboutDataPage } from "./pages/AboutDataPage";
 import { AskCpiPage } from "./pages/AskCpiPage";
 import { ExploreDataPage } from "./pages/ExploreDataPage";
 import { OverviewPage } from "./pages/OverviewPage";
@@ -40,10 +39,11 @@ export function App() {
         )}
         {activePage === "ask" && <AskCpiPage metadata={metadata} />}
         {activePage === "explore" && <ExploreDataPage metadata={metadata} />}
-        {activePage === "about" && <AboutDataPage metadata={metadata} />}
       </main>
 
-      
+      <footer className="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-500">
+        CPI Intelligence · Official MoSPI eSankhyiki CPI (Base Year 2024 = 100)
+      </footer>
     </div>
   );
 }

@@ -212,6 +212,7 @@ describe("CPI Intelligence Frontend", () => {
     expect(screen.queryByText("Latest Verified Headline Snapshots")).not.toBeInTheDocument();
     expect(screen.queryByRole("button", { name: "Trends" })).not.toBeInTheDocument();
     expect(screen.queryByRole("button", { name: "Compare" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "About Data" })).not.toBeInTheDocument();
 
     const text = container.textContent ?? "";
     for (const forbidden of ["LangGraph", "Neo4j", "PostgreSQL", "Cypher", "Pydantic", "Agent 1", "Agent 2", "Ontology"]) {
@@ -231,11 +232,12 @@ describe("CPI Intelligence Frontend", () => {
     fireEvent.click(screen.getByRole("button", { name: "Combined" }));
 
     await waitFor(() => expect(screen.getByText("6.09%")).toBeInTheDocument());
+    expect(screen.getByText(/consumer prices for CPI \(General\) in All India/i)).toBeInTheDocument();
     fireEvent.click(screen.getByRole("button", { name: /View source details/i }));
     expect(screen.getByText(/all_india_combined_general_2026_jan_oct\.csv/)).toBeInTheDocument();
   });
 
-  it("displays user-friendly no-data message and About Data explanations", async () => {
+  it("displays user-friendly no-data message in Ask CPI", async () => {
     render(<App />);
     fireEvent.click(screen.getAllByRole("button", { name: "Ask CPI" })[0]);
 
@@ -246,12 +248,5 @@ describe("CPI Intelligence Frontend", () => {
     await waitFor(() =>
       expect(screen.getByText("I couldn't find a matching observation in the available CPI data.")).toBeInTheDocument()
     );
-
-    fireEvent.click(screen.getAllByRole("button", { name: "About Data" })[0]);
-    expect(screen.getByText("Understanding the CPI Data")).toBeInTheDocument();
-    expect(screen.getByText("What is an Index Value?")).toBeInTheDocument();
-    expect(screen.getByText("What Do Release Badges Mean?")).toBeInTheDocument();
-    fireEvent.click(screen.getByRole("button", { name: /Show source files/i }));
-    expect(screen.getByText("all_india_combined_general_2026_jan_oct.csv")).toBeInTheDocument();
   });
 });

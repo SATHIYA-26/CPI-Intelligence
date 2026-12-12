@@ -41,13 +41,6 @@ export function OverviewPage({ metadata, loading, error, onNavigate }: OverviewP
             >
               Explore Dataset
             </button>
-            <button
-              type="button"
-              onClick={() => onNavigate("about")}
-              className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"
-            >
-              About Data
-            </button>
           </div>
         </div>
       </section>

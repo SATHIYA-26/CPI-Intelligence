@@ -208,7 +208,7 @@ All 10 CSV files in `data/raw/cpi/` share 15 columns (`base_year`, `series`, `ye
 ## 14. FastAPI Endpoints & React UI Guide (Gate 8)
 
 - **Backend API:** Implemented in [schemas.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/schemas.py), [service.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/service.py), [routes.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/routes.py), and [main.py](file:///D:/Internship-New-Venture/CPI-Intelligence/backend/main.py), exposing `POST /api/v1/query`, `GET /api/v1/cpi`, `GET /api/v1/cpi/trends`, `GET /api/v1/cpi/compare`, `GET /api/v1/metadata`, and `GET /api/v1/health` with `X-Request-ID` tracing, safe error sanitization, and OpenAPI docs (`/docs`).
-- **Frontend Application (`frontend/`):** Responsive 4-page React + TypeScript + Vite + Tailwind UI (`OverviewPage`, `AskCpiPage`, `ExploreDataPage`, `AboutDataPage`) hiding all internal engineering terms from end-user views. Documented in [api_and_ui.md](file:///D:/Internship-New-Venture/CPI-Intelligence/docs/api_and_ui.md).
+- **Frontend Application (`frontend/`):** Responsive 3-page React + TypeScript + Vite + Tailwind UI (`OverviewPage`, `AskCpiPage`, `ExploreDataPage`) hiding all internal engineering terms from end-user views. Documented in [api_and_ui.md](file:///D:/Internship-New-Venture/CPI-Intelligence/docs/api_and_ui.md).
 - **Verification:** `pytest tests/test_api.py -v` (`3/3`), `npm test` (`3/3` Vitest + React Testing Library), and `npm run build` (`tsc -b && vite build`) all passed.
 
 ---
@@ -272,7 +272,7 @@ Push-Location frontend ; npm test ; npm run build ; Pop-Location
 2. **Benchmark Lookup + Provenance:** Ask *"What was India's Combined general CPI inflation rate in October 2026?"* → displays `6.09%`, `Provisional` badge, and **View source details** (`all_india_combined_general_2026_jan_oct.csv`, `OBS_2024_CURRENT_2026-10_ALL_INDIA_COMBINED_CPI_GENERAL`).
 3. **Interactive Clarification:** Ask *"What was India's general CPI inflation in October 2026?"* → prompts `Combined`, `Rural`, `Urban`; click **Combined** → resolves cleanly to `6.09%`.
 4. **Honest Abstention (`NO_DATA`):** Ask *"What was Tamil Nadu Combined general CPI inflation in December 2026?"* → displays *"I couldn't find a matching observation in the available CPI data"* without fabricating values.
-5. **Explore & About Data:** Filter/sort observations in **Explore Data** and inspect plain-language CPI concepts, release badge legend, coverage vs. limitations, and collapsible source files in **About Data**.
+5. **Explore Data:** Filter and sort observations by geography, sector, hierarchy level, month, or search term in **Explore Data**.
 
 ---
 

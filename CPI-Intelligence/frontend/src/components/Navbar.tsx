@@ -1,7 +1,7 @@
-import { Compass, Info, MessageSquareText, Menu, Table2, X } from "lucide-react";
+import { Compass, MessageSquareText, Menu, Table2, X } from "lucide-react";
 import { useState } from "react";
 
-export type NavPage = "overview" | "ask" | "explore" | "about";
+export type NavPage = "overview" | "ask" | "explore";
 
 interface NavbarProps {
   activePage: NavPage;
@@ -12,7 +12,6 @@ const NAV_ITEMS: Array<{ id: NavPage; label: string; icon: typeof Compass }> = [
   { id: "overview", label: "Overview", icon: Compass },
   { id: "ask", label: "Ask CPI", icon: MessageSquareText },
   { id: "explore", label: "Explore Data", icon: Table2 },
-  { id: "about", label: "About Data", icon: Info },
 ];
 
 export function Navbar({ activePage, onNavigate }: NavbarProps) {

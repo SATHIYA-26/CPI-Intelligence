@@ -1,8 +1,77 @@
 import { useEffect, useState } from "react";
 import { AlertCircle, ChevronDown, ChevronUp, FileText, HelpCircle, Search, ShieldAlert } from "lucide-react";
 import { postQuestion } from "../services/api";
-import type { MetadataResponse, QueryResponse } from "../types/cpi";
+import type { EvidenceRecord, MetadataResponse, QueryResponse } from "../types/cpi";
 import { StatusBadge } from "../components/StatusBadge";
+
+function formatSectorPhrase(geography: string, sector: string): string {
+  if (sector === "Combined") return `${geography} (Combined — Rural & Urban)`;
+  return `${sector} areas of ${geography}`;
+}
+
+function formatReleaseSentence(releaseStatus: string, monthName: string, year: number): string {
+  if (releaseStatus === "provisional") {
+    return `Note that ${monthName} ${year} is a provisional release, so this figure may be updated when final data is published.`;
+  }
+  if (releaseStatus === "final") {
+    return `This figure is from a confirmed final monthly release.`;
+  }
+  return "";
+}
+
+function formatSingleRecordExplanation(rec: EvidenceRecord): string {
+  const place = formatSectorPhrase(rec.geography, rec.sector);
+  const relNote = formatReleaseSentence(rec.release_status_display, rec.month_name, rec.year);
+
+  if (rec.value === null) {
+    return `An entry exists for ${rec.category} in ${place} for ${rec.month_name} ${rec.year}, but the numerical figure is unavailable in the supplied data.`;
+  }
+
+  if (rec.measure_id === "INFLATION_RATE") {
+    const absVal = Math.abs(rec.value).toFixed(2);
+    const direction =
+      rec.value > 0
+        ? `rose by ${absVal}%`
+        : rec.value < 0
+          ? `fell by ${absVal}%`
+          : "remained unchanged (0.00%)";
+    const main = `In ${rec.month_name} ${rec.year}, consumer prices for ${rec.category} in ${place} ${direction} compared to the same month a year earlier (year-on-year inflation).`;
+    return relNote ? `${main} ${relNote}` : main;
+  }
+
+  const diffFromBase = Math.abs(rec.value - 100).toFixed(2);
+  const baseComparison =
+    rec.value > 100
+      ? `meaning average prices were ${diffFromBase}% higher than the 2024 base level`
+      : rec.value < 100
+        ? `meaning average prices were ${diffFromBase}% lower than the 2024 base level`
+        : "matching the 2024 base average";
+  const main = `In ${rec.month_name} ${rec.year}, the Consumer Price Index for ${rec.category} in ${place} stood at ${rec.value.toFixed(2)} (Base Year 2024 = 100), ${baseComparison}.`;
+  return relNote ? `${main} ${relNote}` : main;
+}
+
+function formatReadableExplanation(result: QueryResponse): string {
+  const records = result.evidence.records;
+  if (records.length === 0) return result.answer;
+  if (records.length === 1) return formatSingleRecordExplanation(records[0]);
+
+  const first = records[0];
+  const parts: string[] = [
+    `Retrieved ${records.length} official ${first.measure.toLowerCase()} records for ${first.category} across the selected periods or groups.`,
+  ];
+  for (const cmp of result.evidence.comparisons) {
+    const unitLbl = cmp.difference_unit === "percentage_points" ? "percentage points" : "index points";
+    const valUnit = first.measure_id === "INFLATION_RATE" ? "%" : "";
+    const absDiff = Math.abs(cmp.difference).toFixed(2);
+    const changeVerb =
+      cmp.difference > 0 ? `increased by ${absDiff} ${unitLbl}` : cmp.difference < 0 ? `decreased by ${absDiff} ${unitLbl}` : "remained unchanged";
+    const pctNote = cmp.percent_change !== null ? ` (${cmp.percent_change > 0 ? "+" : ""}${cmp.percent_change.toFixed(2)}%)` : "";
+    parts.push(
+      `From ${cmp.from_label} (${cmp.from_value.toFixed(2)}${valUnit}) to ${cmp.to_label} (${cmp.to_value.toFixed(2)}${valUnit}), the figure ${changeVerb}${pctNote}.`
+    );
+  }
+  return parts.join(" ");
+}
 
 interface AskCpiPageProps {
   initialQuestion?: string;
@@ -232,7 +301,7 @@ export function AskCpiPage({ initialQuestion = "", metadata }: AskCpiPageProps) 
           <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-100 pb-5">
             <div>
               <div className="text-xs font-medium uppercase tracking-wide text-slate-500">
-                {primaryRecord ? `${primaryRecord.measure} · ${primaryRecord.period}` : "Verified Statistical Result"}
+                {primaryRecord ? `${primaryRecord.measure} · ${primaryRecord.month_name} ${primaryRecord.year}` : "Statistical Result"}
               </div>
               {primaryRecord && result.evidence.records.length === 1 ? (
                 <div className="mt-1 flex items-baseline gap-2">
@@ -255,13 +324,12 @@ export function AskCpiPage({ initialQuestion = "", metadata }: AskCpiPageProps) 
               {result.source.release_statuses.map((st) => (
                 <StatusBadge key={st} status={st} />
               ))}
-              <StatusBadge status="valid" />
             </div>
           </div>
 
           <div className="space-y-2">
             <h2 className="text-sm font-semibold text-slate-900">Explanation</h2>
-            <p className="whitespace-pre-line text-sm leading-relaxed text-slate-700">{result.answer}</p>
+            <p className="text-sm leading-relaxed text-slate-700">{formatReadableExplanation(result)}</p>
             {result.evidence.partial_comparison && result.evidence.missing_targets.length > 0 && (
               <div className="mt-2 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-900">
                 Unavailable targets in supplied dataset: {result.evidence.missing_targets.join(", ")}
