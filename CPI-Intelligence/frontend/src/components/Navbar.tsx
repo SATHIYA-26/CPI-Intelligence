@@ -1,7 +1,7 @@
-import { BarChart3, Compass, GitCompare, HelpCircle, Info, MessageSquareText, Menu, X } from "lucide-react";
+import { Compass, Info, MessageSquareText, Menu, Table2, X } from "lucide-react";
 import { useState } from "react";
 
-export type NavPage = "overview" | "ask" | "explore" | "trends" | "compare" | "about";
+export type NavPage = "overview" | "ask" | "explore" | "about";
 
 interface NavbarProps {
   activePage: NavPage;
@@ -11,9 +11,7 @@ interface NavbarProps {
 const NAV_ITEMS: Array<{ id: NavPage; label: string; icon: typeof Compass }> = [
   { id: "overview", label: "Overview", icon: Compass },
   { id: "ask", label: "Ask CPI", icon: MessageSquareText },
-  { id: "explore", label: "Explore Data", icon: BarChart3 },
-  { id: "trends", label: "Trends", icon: BarChart3 },
-  { id: "compare", label: "Compare", icon: GitCompare },
+  { id: "explore", label: "Explore Data", icon: Table2 },
   { id: "about", label: "About Data", icon: Info },
 ];
 

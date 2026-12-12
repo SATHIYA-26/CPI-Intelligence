@@ -204,10 +204,14 @@ describe("CPI Intelligence Frontend", () => {
     }) as typeof fetch;
   });
 
-  it("renders Overview with database coverage and hides internal engineering terms", async () => {
+  it("renders streamlined Overview without Trends/Compare tabs or internal engineering terms", async () => {
     const { container } = render(<App />);
     await waitFor(() => expect(screen.getByText("7,042")).toBeInTheDocument());
     expect(screen.getByText("2026-10")).toBeInTheDocument();
+    expect(screen.queryByText("Try an Example Question")).not.toBeInTheDocument();
+    expect(screen.queryByText("Latest Verified Headline Snapshots")).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Trends" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Compare" })).not.toBeInTheDocument();
 
     const text = container.textContent ?? "";
     for (const forbidden of ["LangGraph", "Neo4j", "PostgreSQL", "Cypher", "Pydantic", "Agent 1", "Agent 2", "Ontology"]) {
@@ -244,7 +248,10 @@ describe("CPI Intelligence Frontend", () => {
     );
 
     fireEvent.click(screen.getAllByRole("button", { name: "About Data" })[0]);
+    expect(screen.getByText("Understanding the CPI Data")).toBeInTheDocument();
     expect(screen.getByText("What is an Index Value?")).toBeInTheDocument();
-    expect(screen.getByText("What Does Provisional Mean?")).toBeInTheDocument();
+    expect(screen.getByText("What Do Release Badges Mean?")).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: /Show source files/i }));
+    expect(screen.getByText("all_india_combined_general_2026_jan_oct.csv")).toBeInTheDocument();
   });
 });

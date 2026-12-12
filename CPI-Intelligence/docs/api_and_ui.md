@@ -15,7 +15,7 @@ OpenAPI interactive docs are served at `/docs` and `/openapi.json`.
 
 ## 2. React + TypeScript UI (`frontend/`)
 
-Responsive 6-page statistical dashboard (`Overview`, `Ask CPI`, `Explore Data`, `Trends`, `Compare`, `About Data`) built with Vite, Tailwind CSS, and Recharts. Internal engineering terms are hidden from end-user views.
+Responsive 4-page statistical dashboard (`Overview`, `Ask CPI`, `Explore Data`, `About Data`) built with Vite and Tailwind CSS. Internal engineering terms are hidden from end-user views.
 
 ## 3. Run & Test Commands (Windows PowerShell)
 
