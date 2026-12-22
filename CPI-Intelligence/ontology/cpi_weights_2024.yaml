@@ -1,0 +1,91 @@
+version: "1.1.0"
+base_year: 2024
+series: "Current"
+scope: "All India (Rural, Urban, Combined)"
+source: "MoSPI CPI 2024 FAQ (Annexure V)"
+source_url: "https://www.mospi.gov.in/uploads/documents/documents/1770891066052-Annexure_V.pdf"
+division_weights:
+  - code: "01"
+    label: "Food and non-alcoholic beverages"
+    dataset_label: "Food and beverages"
+    weight_pct: 36.753
+    rural_weight_pct: 41.983
+    urban_weight_pct: 30.251
+    core_excluded: true
+  - code: "02"
+    label: "Alcoholic beverages, tobacco and narcotics"
+    dataset_label: "Paan, tobacco and intoxicants"
+    weight_pct: 2.989
+    rural_weight_pct: 3.733
+    urban_weight_pct: 2.065
+    core_excluded: false
+  - code: "03"
+    label: "Clothing and footwear"
+    dataset_label: "Clothing and footwear"
+    weight_pct: 6.383
+    rural_weight_pct: 7.123
+    urban_weight_pct: 5.464
+    core_excluded: false
+  - code: "04"
+    label: "Housing, water, electricity, gas and other fuels"
+    dataset_label: "Housing, water, electricity, gas and other fuels"
+    weight_pct: 17.665
+    rural_weight_pct: 11.764
+    urban_weight_pct: 25.000
+    core_excluded: true
+  - code: "05"
+    label: "Furnishings, household equipment and routine household maintenance"
+    dataset_label: "Furnishings, household equipment and routine household maintenance"
+    weight_pct: 4.469
+    rural_weight_pct: 4.609
+    urban_weight_pct: 4.296
+    core_excluded: false
+  - code: "06"
+    label: "Health"
+    dataset_label: "Health"
+    weight_pct: 6.100
+    rural_weight_pct: 6.764
+    urban_weight_pct: 5.275
+    core_excluded: false
+  - code: "07"
+    label: "Transport"
+    dataset_label: "Transport"
+    weight_pct: 8.796
+    rural_weight_pct: 8.644
+    urban_weight_pct: 8.985
+    core_excluded: false
+  - code: "08"
+    label: "Information and communication"
+    dataset_label: "Information and communication"
+    weight_pct: 3.609
+    rural_weight_pct: 3.647
+    urban_weight_pct: 3.563
+    core_excluded: false
+  - code: "09"
+    label: "Recreation, sport and culture"
+    dataset_label: "Recreation, sport and culture"
+    weight_pct: 1.516
+    rural_weight_pct: 1.359
+    urban_weight_pct: 1.710
+    core_excluded: false
+  - code: "10"
+    label: "Education services"
+    dataset_label: "Education services"
+    weight_pct: 3.333
+    rural_weight_pct: 2.383
+    urban_weight_pct: 4.515
+    core_excluded: false
+  - code: "11"
+    label: "Restaurants and accommodation services"
+    dataset_label: "Restaurants and accommodation services"
+    weight_pct: 3.348
+    rural_weight_pct: 2.841
+    urban_weight_pct: 3.978
+    core_excluded: false
+  - code: "12"
+    label: "Personal care, social protection and miscellaneous goods and services"
+    dataset_label: "Personal care, social protection and miscellaneous goods and services"
+    weight_pct: 5.038
+    rural_weight_pct: 5.150
+    urban_weight_pct: 4.899
+    core_excluded: false
