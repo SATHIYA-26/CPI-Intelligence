@@ -28,8 +28,16 @@ def _validate_filter_match(plan: QueryPlan, record: EvidenceRecord) -> Optional[
         return f"Sector mismatch: {record.sector_code} not in {f['sector_codes']}"
     if "classification_code" in f and f["classification_code"] and record.classification_code != f["classification_code"]:
         return f"Category mismatch: expected {f['classification_code']}, got {record.classification_code}"
-    if "classification_codes" in f and f["classification_codes"] and record.classification_code not in f["classification_codes"]:
-        return f"Category mismatch: {record.classification_code} not in {f['classification_codes']}"
+    if "classification_codes" in f and f["classification_codes"]:
+        if f.get("allow_prefix_fallback"):
+            ok_cat = any(
+                record.classification_code == c or record.classification_code.startswith(f"{c}.")
+                for c in f["classification_codes"]
+            )
+            if not ok_cat:
+                return f"Category mismatch: {record.classification_code} not in {f['classification_codes']} (or child prefix)"
+        elif record.classification_code not in f["classification_codes"]:
+            return f"Category mismatch: {record.classification_code} not in {f['classification_codes']}"
     if "period_code" in f and f["period_code"] and record.period != f["period_code"]:
         return f"Period mismatch: expected {f['period_code']}, got {record.period}"
     if "period_codes" in f and f["period_codes"] and record.period not in f["period_codes"]:
@@ -101,7 +109,7 @@ def _find_missing_targets(plan: QueryPlan, records: list[EvidenceRecord], expect
         present = {r.geography_code for r in records}
     elif plan.function_name == "get_cpi_by_sector":
         present = {r.sector_code for r in records}
-    elif plan.function_name == "get_cpi_by_category":
+    elif plan.function_name in ("get_cpi_by_category", "get_quarterly_and_imputation_summary"):
         present = {r.classification_code for r in records}
     else:
         return []
@@ -126,16 +134,28 @@ def validate_evidence(
         )
 
     # 2. Metadata-only queries
-    if plan.function_name in ("get_available_periods", "get_available_categories"):
+    if plan.function_name in ("get_available_periods", "get_available_categories", "get_hierarchy_counts"):
         if not result.metadata_result:
             return EvidenceBundle(
                 status=SystemStatus.NO_DATA,
                 validation_events=["NO_METADATA_FOUND"],
                 retrieval_function=plan.function_name,
             )
+        structured_rows: list[dict] = []
+        summary_title: Optional[str] = None
+        meta_status = SystemStatus.VALID
+        if "hierarchy_counts" in result.metadata_result:
+            hc = result.metadata_result["hierarchy_counts"]
+            structured_rows = list(hc.get("divisions", []))
+            summary_title = (
+                f"Distinct {hc.get('count_level', 'sub_class')} counts per Division "
+                f"(Base Year {hc.get('base_year', 2024)}, {hc.get('series', 'Current')})"
+            )
         return EvidenceBundle(
-            status=SystemStatus.VALID,
+            status=meta_status,
             metadata_result=result.metadata_result,
+            structured_rows=structured_rows,
+            structured_summary_title=summary_title,
             validation_events=["METADATA_VALIDATED"],
             retrieval_function=plan.function_name,
         )
@@ -266,8 +286,39 @@ def validate_evidence(
     events.append("EVIDENCE_VALIDATED")
     comparisons = _compute_comparisons(plan, valid_records)
 
+    structured_rows: list[dict] = []
+    summary_title: Optional[str] = None
+    final_status = SystemStatus.VALID
+    if result.metadata_result:
+        if "division_spreads" in result.metadata_result:
+            structured_rows = list(result.metadata_result["division_spreads"])
+            summary_title = "Urban vs. Rural Inflation Spread by Division"
+        elif "threshold_summary" in result.metadata_result:
+            ts = result.metadata_result["threshold_summary"]
+            structured_rows = list(ts.get("rows", []))
+            summary_title = f"Matching {ts.get('hierarchy_level', 'item')}s ({len(structured_rows)} found)"
+        elif "top_states" in result.metadata_result:
+            ts_meta = result.metadata_result["top_states"]
+            structured_rows = list(ts_meta.get("rankings", []))
+            summary_title = "State-Level CPI Ranking (Base 2024)"
+        elif "quarterly_summary" in result.metadata_result:
+            qs = result.metadata_result["quarterly_summary"]
+            structured_rows = list(qs.get("rows", []))
+            summary_title = f"Quarterly Average, Weighted Contribution & Imputation Audit ({qs.get('year', 2026)})"
+        elif "benchmark_comparison" in result.metadata_result:
+            bc = result.metadata_result["benchmark_comparison"]
+            structured_rows = list(bc.get("all_state_comparisons", [])) or [
+                {"geography": r.geography, "sector": r.sector, "period": r.period, "value": r.value, "unit": r.unit}
+                for r in valid_records
+            ]
+            summary_title = f"States Compared Against {bc.get('benchmark_geography', 'All India')} ({bc.get('benchmark_value')})"
+        elif "core_exclusion" in result.metadata_result:
+            ce = result.metadata_result["core_exclusion"]
+            structured_rows = list(ce.get("division_breakdown", []))
+            summary_title = "Core CPI Component Breakdown (Excluding Food '01' & Housing/Fuel '04')"
+
     return EvidenceBundle(
-        status=SystemStatus.VALID,
+        status=final_status,
         records=valid_records,
         comparisons=comparisons,
         missing_targets=missing_targets,
@@ -275,4 +326,7 @@ def validate_evidence(
         validation_events=events,
         warnings=warnings,
         retrieval_function=result.function_name,
+        metadata_result=result.metadata_result,
+        structured_rows=structured_rows,
+        structured_summary_title=summary_title,
     )

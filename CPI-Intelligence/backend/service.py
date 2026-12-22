@@ -82,16 +82,26 @@ class CPIService:
         release_statuses = sorted({r.release_status_display for r in records if r.release_status_display})
         obs_ids = [r.observation_id for r in records]
 
+        analysis = bundle.analysis if bundle else None
+
         # Build user-friendly interpretation without exposing internal engine names
-        geo_label = sem.geography_label if sem and sem.geography_label else (req.geography if req else None)
+        geo_label = (
+            analysis.geography
+            if analysis and analysis.geography
+            else (sem.geography_label if sem and sem.geography_label else (req.geography if req else None))
+        )
         cat_label = sem.classification_label if sem and sem.classification_label else (req.category if req else None)
         sec_label = (
-            records[0].sector
-            if records
-            else (sem.sector_id.title() if sem and sem.sector_id else (req.sector if req else None))
+            analysis.sector
+            if analysis and analysis.sector
+            else (
+                records[0].sector
+                if records
+                else (sem.sector_id.title() if sem and sem.sector_id else (req.sector if req else None))
+            )
         )
-        meas_label = sem.measure_label if sem and sem.measure_label else None
-        meas_unit = sem.measure_unit if sem and sem.measure_unit else None
+        meas_label = analysis.measure if analysis and analysis.measure else (sem.measure_label if sem and sem.measure_label else None)
+        meas_unit = analysis.unit if analysis and analysis.unit else (sem.measure_unit if sem and sem.measure_unit else None)
 
         preserved: dict[str, Any] = {}
         if sem and sem.geography_id:
@@ -120,10 +130,11 @@ class CPIService:
                 sector=sec_label,
                 category=cat_label,
                 classification_code=sem.classification_id if sem else None,
-                period=sem.period_id if sem else (req.period if req else None),
+                period=(analysis.period_range if analysis and analysis.period_range else (sem.period_id if sem else (req.period if req else None))),
                 measure=meas_label,
                 unit=meas_unit,
                 operation=req.operation if req else "SINGLE_LOOKUP",
+                question_intent=req.question_intent if req else None,
             ),
             evidence=EvidencePayload(
                 records=records,
@@ -131,6 +142,10 @@ class CPIService:
                 missing_targets=bundle.missing_targets if bundle else [],
                 partial_comparison=bundle.partial_comparison if bundle else False,
                 warnings=user_warnings,
+                structured_rows=bundle.structured_rows if bundle else [],
+                structured_summary_title=bundle.structured_summary_title if bundle else None,
+                external_sources=bundle.external_sources if bundle else [],
+                hybrid_web=bundle.hybrid_web if bundle else None,
             ),
             source=SourceSummary(
                 source_files=source_files,
@@ -143,6 +158,7 @@ class CPIService:
                 options=state.get("clarification_options", []),
                 preserved_context=preserved,
             ),
+            analysis=analysis,
             error=_safe_user_error(status),
         )
 

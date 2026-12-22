@@ -7,7 +7,14 @@ from typing import Any, Literal, Optional
 from pydantic import BaseModel, Field
 
 from backend.agents import ExtractionMode
-from backend.evidence import ComparisonDelta, EvidenceRecord, SystemStatus
+from backend.evidence import (
+    AnalyticalResult,
+    ComparisonDelta,
+    EvidenceRecord,
+    ExternalWebSource,
+    HybridWebEvidence,
+    SystemStatus,
+)
 
 
 class QueryRequest(BaseModel):
@@ -30,6 +37,7 @@ class InterpretationSummary(BaseModel):
     measure: Optional[str] = None
     unit: Optional[str] = None
     operation: str = "SINGLE_LOOKUP"
+    question_intent: Optional[str] = None
 
 
 class ClarificationPayload(BaseModel):
@@ -59,6 +67,10 @@ class EvidencePayload(BaseModel):
     missing_targets: list[str] = Field(default_factory=list)
     partial_comparison: bool = False
     warnings: list[str] = Field(default_factory=list)
+    structured_rows: list[dict[str, Any]] = Field(default_factory=list)
+    structured_summary_title: Optional[str] = None
+    external_sources: list[ExternalWebSource] = Field(default_factory=list)
+    hybrid_web: Optional[HybridWebEvidence] = None
 
 
 class QueryResponse(BaseModel):
@@ -71,6 +83,7 @@ class QueryResponse(BaseModel):
     evidence: EvidencePayload
     source: SourceSummary
     clarification: ClarificationPayload
+    analysis: Optional[AnalyticalResult] = None
     error: Optional[str] = None
 
 
