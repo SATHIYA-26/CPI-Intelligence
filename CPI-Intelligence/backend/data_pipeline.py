@@ -76,6 +76,7 @@ FILE_DESCRIPTIONS = {
     "all_india_all_sectors_food_2026_jan_oct.csv": "All India Rural, Urban, and Combined Food and beverages COICOP series for January–October 2026.",
     "all_india_combined_general_2026_jan_oct.csv": "All India Combined headline CPI (General) monthly series for January–October 2026.",
     "tamil_nadu_combined_general_2026_jan_oct.csv": "Tamil Nadu Combined headline CPI (General) monthly series for January–October 2026.",
+    "mospi_6states_10divisions_items_2025_2026_nov.csv": "MoSPI CPI (Base 2024=100) item-level series across 6 geographies, 3 sectors, and 10 COICOP divisions for Jan 2025–Nov 2026 (including imputation flags).",
 }
 
 
@@ -103,9 +104,9 @@ def derive_hierarchy_level(row: pd.Series) -> str:
         return "class"
     if pd.notna(row["group"]):
         return "group"
-    if str(row["division"]).strip() == "Food and beverages":
-        return "division"
-    return "headline"
+    if str(row["division"]).strip() == "CPI (General)":
+        return "headline"
+    return "division"
 
 
 def derive_official_label(row: pd.Series) -> str:
@@ -118,7 +119,7 @@ def derive_official_label(row: pd.Series) -> str:
 
 def derive_reference_release_status(period_code: str) -> str:
     """Map reference-note release status while keeping CSV absence distinct."""
-    if period_code == "2026-10":
+    if period_code in ("2026-10", "2026-11"):
         return "provisional"
     if period_code == "2026-09":
         return "final"
@@ -169,6 +170,8 @@ def profile_raw_datasets(raw_dir: Path | None = None, reports_dir: Path | None =
         combined_frames.append(df_copy)
 
         null_counts = {col: int(df[col].isna().sum()) for col in df.columns}
+        idx_num = pd.to_numeric(df["index"], errors="coerce")
+        inf_num = pd.to_numeric(df["inflation"], errors="coerce")
         profile = {
             "filename": path.name,
             "description": FILE_DESCRIPTIONS.get(path.name, "MoSPI CPI dataset"),
@@ -206,10 +209,10 @@ def profile_raw_datasets(raw_dir: Path | None = None, reports_dir: Path | None =
                 "inflation": "Percent (YoY)",
             },
             "numerical_ranges": {
-                "index_min": float(df["index"].min()),
-                "index_max": float(df["index"].max()),
-                "inflation_min": float(df["inflation"].min()),
-                "inflation_max": float(df["inflation"].max()),
+                "index_min": float(idx_num.min()) if idx_num.notna().any() else None,
+                "index_max": float(idx_num.max()) if idx_num.notna().any() else None,
+                "inflation_min": float(inf_num.min()) if inf_num.notna().any() else None,
+                "inflation_max": float(inf_num.max()) if inf_num.notna().any() else None,
             },
             "release_status_column_present": False,
         }
@@ -231,6 +234,7 @@ def profile_raw_datasets(raw_dir: Path | None = None, reports_dir: Path | None =
         "code",
     ]
     exact_dups = int(combined.drop(columns=["_source_file"]).duplicated().sum())
+    key_dups = int(combined.duplicated(subset=business_cols).sum())
     dup_mask = combined.duplicated(subset=business_cols, keep=False)
     conflicting_keys = 0
     if dup_mask.any():
@@ -242,8 +246,9 @@ def profile_raw_datasets(raw_dir: Path | None = None, reports_dir: Path | None =
         "total_files": len(file_profiles),
         "total_raw_rows": int(len(combined)),
         "exact_cross_file_duplicate_rows": exact_dups,
+        "superseded_revision_rows": max(0, key_dups - exact_dups),
         "conflicting_business_keys": conflicting_keys,
-        "unique_consolidated_rows": int(len(combined) - exact_dups),
+        "unique_consolidated_rows": int(len(combined) - key_dups),
         "files": file_profiles,
     }
 
@@ -271,8 +276,10 @@ def _write_profile_markdown(summary: dict[str, Any], path: Path) -> None:
         "|---|---:|---|---|---|---|---|---|",
     ]
     for fp in summary["files"]:
-        idx = f"{fp['numerical_ranges']['index_min']:.2f} – {fp['numerical_ranges']['index_max']:.2f}"
-        inf = f"{fp['numerical_ranges']['inflation_min']:.2f} – {fp['numerical_ranges']['inflation_max']:.2f}"
+        idx_min, idx_max = fp["numerical_ranges"]["index_min"], fp["numerical_ranges"]["index_max"]
+        inf_min, inf_max = fp["numerical_ranges"]["inflation_min"], fp["numerical_ranges"]["inflation_max"]
+        idx = f"{idx_min:.2f} – {idx_max:.2f}" if idx_min is not None else "N/A"
+        inf = f"{inf_min:.2f} – {inf_max:.2f}" if inf_min is not None else "N/A"
         months = ", ".join(fp["time_period_coverage"]["months"])
         lines.append(
             f"| `{fp['filename']}` | {fp['row_count']} | {', '.join(fp['geography_coverage'])} | "
@@ -383,8 +390,9 @@ def build_clean_datasets(
 
     all_rows = pd.concat(raw_frames, ignore_index=True)
 
-    # Verify zero value conflicts across overlapping snapshots before deduplication.
+    # Identify cross-file overlaps and apply documented revision resolution for Oct 2026 provisional->final updates.
     dup_mask = all_rows.duplicated(subset=["observation_id"], keep=False)
+    conflicting_obs_ids: set[str] = set()
     if dup_mask.any():
         conflicts = (
             all_rows.loc[dup_mask]
@@ -393,9 +401,20 @@ def build_clean_datasets(
         )
         bad = conflicts[(conflicts["index"] > 1) | (conflicts["inflation"] > 1)]
         if not bad.empty:
-            raise ValueError(f"Conflicting values detected for observation_ids: {bad.index.tolist()}")
+            conflicting_obs_ids = set(bad.index.tolist())
+            unexpected = [
+                oid for oid in conflicting_obs_ids
+                if "_2026-10_" not in oid
+            ]
+            if unexpected:
+                raise ValueError(f"Unresolved conflicting values detected for observation_ids: {unexpected[:10]}")
+            logger.info(
+                "Resolved %d October 2026 provisional-to-final revisions in favor of wider November release.",
+                len(conflicting_obs_ids),
+            )
 
     all_rows["is_primary_record"] = ~all_rows.duplicated(subset=["observation_id"], keep="first")
+    all_rows["is_superseded_revision"] = (~all_rows["is_primary_record"]) & all_rows["observation_id"].isin(conflicting_obs_ids)
 
     master_cols = [
         "observation_id",
@@ -437,6 +456,7 @@ def build_clean_datasets(
             "source_filename",
             "source_row_number",
             "is_primary_record",
+            "is_superseded_revision",
         ]
     ].copy()
     datasets_df = pd.DataFrame(dataset_rows)
@@ -444,6 +464,64 @@ def build_clean_datasets(
     master_df.to_csv(out_dir / "cpi_master.csv", index=False)
     lineage_df.to_csv(out_dir / "cpi_lineage_manifest.csv", index=False)
     return master_df, lineage_df, datasets_df
+
+
+def extract_classification_hierarchy_df(master_df: pd.DataFrame) -> pd.DataFrame:
+    """Build complete unique COICOP classification hierarchy including parent taxonomy nodes for item-only divisions."""
+    cls_cols = ["hierarchy_level", "canonical_code", "code", "official_label", "division", "group", "class", "sub_class", "item"]
+    cls_df = master_df[cls_cols].drop_duplicates().copy()
+
+    def _na_str(val: Any) -> str | None:
+        return None if pd.isna(val) else str(val)
+
+    existing_keys = {
+        (r["hierarchy_level"], _na_str(r["division"]), _na_str(r["group"]), _na_str(r["class"]), _na_str(r["sub_class"]))
+        for _, r in cls_df.iterrows()
+    }
+    existing_codes = {str(c) for c in cls_df["canonical_code"]}
+
+    synthetic_rows: list[dict[str, Any]] = []
+    # Synthesize structural parent taxonomy nodes (never numerical observations) when only leaf items exist for a division
+    for _, r in cls_df[cls_df["code"].notna()].iterrows():
+        code_str = str(r["code"])
+        parts = code_str.split(".")
+        if len(parts) < 5:
+            continue
+        div_name = _na_str(r["division"])
+        grp_name = _na_str(r["group"])
+        cls_name = _na_str(r["class"])
+        sc_name = _na_str(r["sub_class"])
+
+        candidates = [
+            ("division", parts[0], div_name, div_name, None, None, None),
+            ("group", ".".join(parts[:2]), grp_name, div_name, grp_name, None, None),
+            ("class", ".".join(parts[:3]), cls_name, div_name, grp_name, cls_name, None),
+            ("sub_class", ".".join(parts[:4]), sc_name, div_name, grp_name, cls_name, sc_name),
+        ]
+        for lvl, ccode, lbl, d, g, c, sc in candidates:
+            key = (lvl, d, g, c, sc)
+            if lbl and key not in existing_keys and ccode not in existing_codes:
+                existing_keys.add(key)
+                existing_codes.add(ccode)
+                synthetic_rows.append(
+                    {
+                        "hierarchy_level": lvl,
+                        "canonical_code": ccode,
+                        "code": ccode,
+                        "official_label": lbl,
+                        "division": d,
+                        "group": g,
+                        "class": c,
+                        "sub_class": sc,
+                        "item": None,
+                    }
+                )
+
+    if synthetic_rows:
+        cls_df = pd.concat([cls_df, pd.DataFrame(synthetic_rows)], ignore_index=True)
+
+    level_order = {"headline": 0, "division": 1, "group": 2, "class": 3, "sub_class": 4, "item": 5}
+    return cls_df.assign(_order=cls_df["hierarchy_level"].map(level_order)).sort_values(["_order", "canonical_code"]).drop(columns=["_order"]).reset_index(drop=True)
 
 
 def _resolve_parent_canonical_code(row: pd.Series, lookup: dict[tuple[Any, ...], str]) -> str | None:
@@ -512,11 +590,7 @@ def _upsert_dimensions(session: Session, master_df: pd.DataFrame, datasets_df: p
             ds_map[row["source_filename"]] = obj.dataset_id
 
     # Classifications (inserted in hierarchy order so parents exist first)
-    cls_df = master_df[
-        ["hierarchy_level", "canonical_code", "code", "official_label", "division", "group", "class", "sub_class", "item"]
-    ].drop_duplicates()
-    level_order = {"headline": 0, "division": 1, "group": 2, "class": 3, "sub_class": 4, "item": 5}
-    cls_df = cls_df.assign(_order=cls_df["hierarchy_level"].map(level_order)).sort_values(["_order", "canonical_code"])
+    cls_df = extract_classification_hierarchy_df(master_df)
 
     def _none_if_na(val: Any) -> str | None:
         return None if pd.isna(val) else str(val)
@@ -594,8 +668,8 @@ def load_to_database(
                         classification_id=dims["classifications"][r["canonical_code"]],
                         period_id=dims["time_periods"][r["period_code"]],
                         dataset_id=dims["datasets"][r["source_filename"]],
-                        index_value=Decimal(f"{float(r['index']):.2f}"),
-                        inflation_rate=Decimal(f"{float(r['inflation']):.2f}"),
+                        index_value=None if pd.isna(r["index"]) else Decimal(f"{float(r['index']):.2f}"),
+                        inflation_rate=None if pd.isna(r["inflation"]) else Decimal(f"{float(r['inflation']):.2f}"),
                         index_unit="index (2024=100)",
                         inflation_unit="percent",
                         imputation=None if pd.isna(r["imputation"]) else str(r["imputation"]),
@@ -604,8 +678,8 @@ def load_to_database(
                         source_filename=str(r["source_filename"]),
                     )
                 )
-            if obs_to_insert:
-                session.add_all(obs_to_insert)
+            for start in range(0, len(obs_to_insert), 10000):
+                session.add_all(obs_to_insert[start : start + 10000])
                 session.flush()
 
             existing_lineage = set(
@@ -617,11 +691,16 @@ def load_to_database(
                 if key in existing_lineage:
                     continue
                 is_primary = bool(r["is_primary_record"])
-                note = (
-                    "Primary observation record loaded after standardization"
-                    if is_primary
-                    else "Identical snapshot duplicate linked to canonical observation_id"
-                )
+                is_superseded = bool(r.get("is_superseded_revision", False))
+                if is_primary:
+                    note = "Primary observation record loaded after standardization"
+                    v_status = "VALID"
+                elif is_superseded:
+                    note = "Earlier provisional October snapshot superseded by revised November-release record"
+                    v_status = "SUPERSEDED_PROVISIONAL"
+                else:
+                    note = "Identical snapshot duplicate linked to canonical observation_id"
+                    v_status = "VALID"
                 lineage_to_insert.append(
                     DataLineage(
                         observation_id=str(r["observation_id"]),
@@ -630,11 +709,12 @@ def load_to_database(
                         source_row_number=int(r["source_row_number"]),
                         is_primary_record=is_primary,
                         transformation_note=note,
-                        validation_status="VALID",
+                        validation_status=v_status,
                     )
                 )
-            if lineage_to_insert:
-                session.add_all(lineage_to_insert)
+            for start in range(0, len(lineage_to_insert), 10000):
+                session.add_all(lineage_to_insert[start : start + 10000])
+                session.flush()
 
         counts = {
             "geographies": int(session.scalar(select(func.count()).select_from(Geography)) or 0),

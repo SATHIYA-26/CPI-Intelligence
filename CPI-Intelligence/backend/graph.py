@@ -307,7 +307,7 @@ def build_knowledge_graph(
             }
             for r in obs_rows
         ]
-        for batch in _chunked(obs_payload, size=500):
+        for batch in _chunked(obs_payload, size=2000):
             neo.run(
                 """
                 UNWIND $rows AS row

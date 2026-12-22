@@ -1,5 +1,5 @@
 version: 1.0.0
-total_classifications: 220
+total_classifications: 532
 classifications:
 - canonical_code: CPI_GENERAL
   source_code: null
@@ -13,6 +13,60 @@ classifications:
   hierarchy_level: division
   parent_code: null
   division: Food and beverages
+- canonical_code: '02'
+  source_code: '02'
+  official_label: Paan, tobacco and intoxicants
+  hierarchy_level: division
+  parent_code: null
+  division: Paan, tobacco and intoxicants
+- canonical_code: '03'
+  source_code: '03'
+  official_label: Clothing and footwear
+  hierarchy_level: division
+  parent_code: null
+  division: Clothing and footwear
+- canonical_code: '04'
+  source_code: '04'
+  official_label: Housing, water, electricity, gas and other fuels
+  hierarchy_level: division
+  parent_code: null
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: '06'
+  source_code: '06'
+  official_label: Health
+  hierarchy_level: division
+  parent_code: null
+  division: Health
+- canonical_code: '07'
+  source_code: '07'
+  official_label: Transport
+  hierarchy_level: division
+  parent_code: null
+  division: Transport
+- canonical_code: 08
+  source_code: 08
+  official_label: Information and communication
+  hierarchy_level: division
+  parent_code: null
+  division: Information and communication
+- canonical_code: 09
+  source_code: 09
+  official_label: Recreation, sport and culture
+  hierarchy_level: division
+  parent_code: null
+  division: Recreation, sport and culture
+- canonical_code: '10'
+  source_code: '10'
+  official_label: Education services
+  hierarchy_level: division
+  parent_code: null
+  division: Education services
+- canonical_code: '11'
+  source_code: '11'
+  official_label: Restaurants and accommodation services
+  hierarchy_level: division
+  parent_code: null
+  division: Restaurants and accommodation services
 - canonical_code: '01.1'
   source_code: '01.1'
   official_label: Food
@@ -31,6 +85,192 @@ classifications:
   hierarchy_level: group
   parent_code: '01'
   division: Food and beverages
+- canonical_code: '02.1'
+  source_code: '02.1'
+  official_label: Alcoholic beverages
+  hierarchy_level: group
+  parent_code: '02'
+  division: Paan, tobacco and intoxicants
+- canonical_code: '02.3'
+  source_code: '02.3'
+  official_label: Paan and tobacco
+  hierarchy_level: group
+  parent_code: '02'
+  division: Paan, tobacco and intoxicants
+- canonical_code: '03.1'
+  source_code: '03.1'
+  official_label: Clothing
+  hierarchy_level: group
+  parent_code: '03'
+  division: Clothing and footwear
+- canonical_code: '03.2'
+  source_code: '03.2'
+  official_label: Footwear
+  hierarchy_level: group
+  parent_code: '03'
+  division: Clothing and footwear
+- canonical_code: '04.1'
+  source_code: '04.1'
+  official_label: Actual rental payments made for housing
+  hierarchy_level: group
+  parent_code: '04'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: '04.3'
+  source_code: '04.3'
+  official_label: Maintenance, repair and security of the dwelling
+  hierarchy_level: group
+  parent_code: '04'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: '04.4'
+  source_code: '04.4'
+  official_label: Water supply and miscellaneous services relating to the dwelling
+  hierarchy_level: group
+  parent_code: '04'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: '04.5'
+  source_code: '04.5'
+  official_label: Electricity, gas and other fuels
+  hierarchy_level: group
+  parent_code: '04'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: '06.1'
+  source_code: '06.1'
+  official_label: Medicines and health products
+  hierarchy_level: group
+  parent_code: '06'
+  division: Health
+- canonical_code: '06.2'
+  source_code: '06.2'
+  official_label: Outpatient care services
+  hierarchy_level: group
+  parent_code: '06'
+  division: Health
+- canonical_code: '06.3'
+  source_code: '06.3'
+  official_label: Inpatient care services
+  hierarchy_level: group
+  parent_code: '06'
+  division: Health
+- canonical_code: '06.4'
+  source_code: '06.4'
+  official_label: Other health services
+  hierarchy_level: group
+  parent_code: '06'
+  division: Health
+- canonical_code: '07.1'
+  source_code: '07.1'
+  official_label: Purchase of vehicles
+  hierarchy_level: group
+  parent_code: '07'
+  division: Transport
+- canonical_code: '07.2'
+  source_code: '07.2'
+  official_label: Operation of personal transport equipment
+  hierarchy_level: group
+  parent_code: '07'
+  division: Transport
+- canonical_code: '07.3'
+  source_code: '07.3'
+  official_label: Passenger transport services
+  hierarchy_level: group
+  parent_code: '07'
+  division: Transport
+- canonical_code: '07.4'
+  source_code: '07.4'
+  official_label: Transport services for goods
+  hierarchy_level: group
+  parent_code: '07'
+  division: Transport
+- canonical_code: '08.1'
+  source_code: '08.1'
+  official_label: Information and communication equipment
+  hierarchy_level: group
+  parent_code: 08
+  division: Information and communication
+- canonical_code: '08.3'
+  source_code: '08.3'
+  official_label: Information and communication services
+  hierarchy_level: group
+  parent_code: 08
+  division: Information and communication
+- canonical_code: '09.1'
+  source_code: '09.1'
+  official_label: Recreational durables
+  hierarchy_level: group
+  parent_code: 09
+  division: Recreation, sport and culture
+- canonical_code: '09.2'
+  source_code: '09.2'
+  official_label: Other recreational goods
+  hierarchy_level: group
+  parent_code: 09
+  division: Recreation, sport and culture
+- canonical_code: '09.3'
+  source_code: '09.3'
+  official_label: Garden products and pets
+  hierarchy_level: group
+  parent_code: 09
+  division: Recreation, sport and culture
+- canonical_code: '09.4'
+  source_code: '09.4'
+  official_label: Recreational services
+  hierarchy_level: group
+  parent_code: 09
+  division: Recreation, sport and culture
+- canonical_code: '09.5'
+  source_code: '09.5'
+  official_label: Cultural goods
+  hierarchy_level: group
+  parent_code: 09
+  division: Recreation, sport and culture
+- canonical_code: '09.6'
+  source_code: '09.6'
+  official_label: Cultural services
+  hierarchy_level: group
+  parent_code: 09
+  division: Recreation, sport and culture
+- canonical_code: '09.7'
+  source_code: '09.7'
+  official_label: Newspapers, books and stationery
+  hierarchy_level: group
+  parent_code: 09
+  division: Recreation, sport and culture
+- canonical_code: '10.1'
+  source_code: '10.1'
+  official_label: Early childhood and primary education
+  hierarchy_level: group
+  parent_code: '10'
+  division: Education services
+- canonical_code: '10.2'
+  source_code: '10.2'
+  official_label: Secondary education
+  hierarchy_level: group
+  parent_code: '10'
+  division: Education services
+- canonical_code: '10.4'
+  source_code: '10.4'
+  official_label: Higher education
+  hierarchy_level: group
+  parent_code: '10'
+  division: Education services
+- canonical_code: '10.5'
+  source_code: '10.5'
+  official_label: Education not defined by level
+  hierarchy_level: group
+  parent_code: '10'
+  division: Education services
+- canonical_code: '11.1'
+  source_code: '11.1'
+  official_label: Food and beverage serving services
+  hierarchy_level: group
+  parent_code: '11'
+  division: Restaurants and accommodation services
+- canonical_code: '11.2'
+  source_code: '11.2'
+  official_label: Accommodation services
+  hierarchy_level: group
+  parent_code: '11'
+  division: Restaurants and accommodation services
 - canonical_code: 01.1.1
   source_code: 01.1.1
   official_label: Cereals and cereal products
@@ -133,6 +373,373 @@ classifications:
   hierarchy_level: class
   parent_code: '01.3'
   division: Food and beverages
+- canonical_code: 02.1.1
+  source_code: 02.1.1
+  official_label: Spirits and liquors
+  hierarchy_level: class
+  parent_code: '02.1'
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.1.2
+  source_code: 02.1.2
+  official_label: Wine
+  hierarchy_level: class
+  parent_code: '02.1'
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.1.3
+  source_code: 02.1.3
+  official_label: Beer
+  hierarchy_level: class
+  parent_code: '02.1'
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.1.9
+  source_code: 02.1.9
+  official_label: Other alcoholic beverages
+  hierarchy_level: class
+  parent_code: '02.1'
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0
+  source_code: 02.3.0
+  official_label: Paan and other tobacco products
+  hierarchy_level: class
+  parent_code: '02.3'
+  division: Paan, tobacco and intoxicants
+- canonical_code: 03.1.1
+  source_code: 03.1.1
+  official_label: Clothing materials
+  hierarchy_level: class
+  parent_code: '03.1'
+  division: Clothing and footwear
+- canonical_code: 03.1.2
+  source_code: 03.1.2
+  official_label: Garments
+  hierarchy_level: class
+  parent_code: '03.1'
+  division: Clothing and footwear
+- canonical_code: 03.1.3
+  source_code: 03.1.3
+  official_label: Other articles of clothing and clothing accessories
+  hierarchy_level: class
+  parent_code: '03.1'
+  division: Clothing and footwear
+- canonical_code: 03.1.4
+  source_code: 03.1.4
+  official_label: Cleaning, ironing, dry cleaning, dyeing, repair, tailoring and hire
+    of clothing
+  hierarchy_level: class
+  parent_code: '03.1'
+  division: Clothing and footwear
+- canonical_code: 03.2.1
+  source_code: 03.2.1
+  official_label: Shoes and other footwear
+  hierarchy_level: class
+  parent_code: '03.2'
+  division: Clothing and footwear
+- canonical_code: 04.1.1
+  source_code: 04.1.1
+  official_label: Actual rental payments made by tenants for main residence
+  hierarchy_level: class
+  parent_code: '04.1'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.3.1
+  source_code: 04.3.1
+  official_label: Security equipment and materials for dwelling maintenance and repair
+  hierarchy_level: class
+  parent_code: '04.3'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.3.2
+  source_code: 04.3.2
+  official_label: Services for the maintenance, repair and security of the dwelling
+  hierarchy_level: class
+  parent_code: '04.3'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.4.1
+  source_code: 04.4.1
+  official_label: Water supply
+  hierarchy_level: class
+  parent_code: '04.4'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.4.4
+  source_code: 04.4.4
+  official_label: Other services related to the dwelling
+  hierarchy_level: class
+  parent_code: '04.4'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.1
+  source_code: 04.5.1
+  official_label: Electricity
+  hierarchy_level: class
+  parent_code: '04.5'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.2
+  source_code: 04.5.2
+  official_label: Gas
+  hierarchy_level: class
+  parent_code: '04.5'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.3
+  source_code: 04.5.3
+  official_label: Liquid fuels
+  hierarchy_level: class
+  parent_code: '04.5'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.4
+  source_code: 04.5.4
+  official_label: Solid fuels
+  hierarchy_level: class
+  parent_code: '04.5'
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 06.1.1
+  source_code: 06.1.1
+  official_label: Medicines
+  hierarchy_level: class
+  parent_code: '06.1'
+  division: Health
+- canonical_code: 06.1.2
+  source_code: 06.1.2
+  official_label: Medical products
+  hierarchy_level: class
+  parent_code: '06.1'
+  division: Health
+- canonical_code: 06.1.3
+  source_code: 06.1.3
+  official_label: Assistive products
+  hierarchy_level: class
+  parent_code: '06.1'
+  division: Health
+- canonical_code: 06.2.3
+  source_code: 06.2.3
+  official_label: Other outpatient care services
+  hierarchy_level: class
+  parent_code: '06.2'
+  division: Health
+- canonical_code: 06.3.1
+  source_code: 06.3.1
+  official_label: Inpatient curative and rehabilitative services
+  hierarchy_level: class
+  parent_code: '06.3'
+  division: Health
+- canonical_code: 06.4.1
+  source_code: 06.4.1
+  official_label: Diagnostic imaging services and medical laboratory services
+  hierarchy_level: class
+  parent_code: '06.4'
+  division: Health
+- canonical_code: 07.1.1
+  source_code: 07.1.1
+  official_label: Motor cars
+  hierarchy_level: class
+  parent_code: '07.1'
+  division: Transport
+- canonical_code: 07.1.2
+  source_code: 07.1.2
+  official_label: Motorcycles
+  hierarchy_level: class
+  parent_code: '07.1'
+  division: Transport
+- canonical_code: 07.1.3
+  source_code: 07.1.3
+  official_label: Bicycles
+  hierarchy_level: class
+  parent_code: '07.1'
+  division: Transport
+- canonical_code: 07.2.1
+  source_code: 07.2.1
+  official_label: Parts and accessories for personal transport equipment
+  hierarchy_level: class
+  parent_code: '07.2'
+  division: Transport
+- canonical_code: 07.2.2
+  source_code: 07.2.2
+  official_label: Fuels and lubricants for personal transport equipment
+  hierarchy_level: class
+  parent_code: '07.2'
+  division: Transport
+- canonical_code: 07.3.1
+  source_code: 07.3.1
+  official_label: Passenger transport by railway
+  hierarchy_level: class
+  parent_code: '07.3'
+  division: Transport
+- canonical_code: 07.3.2
+  source_code: 07.3.2
+  official_label: Passenger transport by road
+  hierarchy_level: class
+  parent_code: '07.3'
+  division: Transport
+- canonical_code: 07.3.3
+  source_code: 07.3.3
+  official_label: Passenger transport by air
+  hierarchy_level: class
+  parent_code: '07.3'
+  division: Transport
+- canonical_code: 07.3.4
+  source_code: 07.3.4
+  official_label: Passenger transport by sea and inland waterway
+  hierarchy_level: class
+  parent_code: '07.3'
+  division: Transport
+- canonical_code: 07.4.1
+  source_code: 07.4.1
+  official_label: Postal and courier services
+  hierarchy_level: class
+  parent_code: '07.4'
+  division: Transport
+- canonical_code: 08.1.1
+  source_code: 08.1.1
+  official_label: Telephone instrument (landline)
+  hierarchy_level: class
+  parent_code: '08.1'
+  division: Information and communication
+- canonical_code: 08.1.2
+  source_code: 08.1.2
+  official_label: Mobile handset
+  hierarchy_level: class
+  parent_code: '08.1'
+  division: Information and communication
+- canonical_code: 08.1.3
+  source_code: 08.1.3
+  official_label: Information processing equipment
+  hierarchy_level: class
+  parent_code: '08.1'
+  division: Information and communication
+- canonical_code: 08.1.4
+  source_code: 08.1.4
+  official_label: Audio-visual devices
+  hierarchy_level: class
+  parent_code: '08.1'
+  division: Information and communication
+- canonical_code: 08.1.5
+  source_code: 08.1.5
+  official_label: Unrecorded recording media
+  hierarchy_level: class
+  parent_code: '08.1'
+  division: Information and communication
+- canonical_code: 08.3.3
+  source_code: 08.3.3
+  official_label: Internet access provision services and online storage services
+  hierarchy_level: class
+  parent_code: '08.3'
+  division: Information and communication
+- canonical_code: 08.3.4
+  source_code: 08.3.4
+  official_label: 'Telephone charges: mobile and landline'
+  hierarchy_level: class
+  parent_code: '08.3'
+  division: Information and communication
+- canonical_code: 08.3.9
+  source_code: 08.3.9
+  official_label: Other information and communication services
+  hierarchy_level: class
+  parent_code: '08.3'
+  division: Information and communication
+- canonical_code: 09.1.1
+  source_code: 09.1.1
+  official_label: Photographic and cinematographic equipment and optical instruments
+  hierarchy_level: class
+  parent_code: '09.1'
+  division: Recreation, sport and culture
+- canonical_code: 09.2.1
+  source_code: 09.2.1
+  official_label: Games, toys and hobby-related articles
+  hierarchy_level: class
+  parent_code: '09.2'
+  division: Recreation, sport and culture
+- canonical_code: 09.2.2
+  source_code: 09.2.2
+  official_label: Sporting, camping and open-air recreation equipment
+  hierarchy_level: class
+  parent_code: '09.2'
+  division: Recreation, sport and culture
+- canonical_code: 09.3.1
+  source_code: 09.3.1
+  official_label: Garden products, plants and flowers
+  hierarchy_level: class
+  parent_code: '09.3'
+  division: Recreation, sport and culture
+- canonical_code: 09.3.2
+  source_code: 09.3.2
+  official_label: Pets and pet products
+  hierarchy_level: class
+  parent_code: '09.3'
+  division: Recreation, sport and culture
+- canonical_code: 09.4.6
+  source_code: 09.4.6
+  official_label: Recreational and sporting services
+  hierarchy_level: class
+  parent_code: '09.4'
+  division: Recreation, sport and culture
+- canonical_code: 09.5.1
+  source_code: 09.5.1
+  official_label: Musical instruments
+  hierarchy_level: class
+  parent_code: '09.5'
+  division: Recreation, sport and culture
+- canonical_code: 09.6.1
+  source_code: 09.6.1
+  official_label: Services provided by cinemas, theatres and concert venues
+  hierarchy_level: class
+  parent_code: '09.6'
+  division: Recreation, sport and culture
+- canonical_code: 09.6.3
+  source_code: 09.6.3
+  official_label: Photographic services
+  hierarchy_level: class
+  parent_code: '09.6'
+  division: Recreation, sport and culture
+- canonical_code: 09.7.1
+  source_code: 09.7.1
+  official_label: Books
+  hierarchy_level: class
+  parent_code: '09.7'
+  division: Recreation, sport and culture
+- canonical_code: 09.7.2
+  source_code: 09.7.2
+  official_label: Newspapers and periodicals
+  hierarchy_level: class
+  parent_code: '09.7'
+  division: Recreation, sport and culture
+- canonical_code: 09.7.4
+  source_code: 09.7.4
+  official_label: Stationery and drawing materials
+  hierarchy_level: class
+  parent_code: '09.7'
+  division: Recreation, sport and culture
+- canonical_code: 10.1.0
+  source_code: 10.1.0
+  official_label: Early childhood and primary education
+  hierarchy_level: class
+  parent_code: '10.1'
+  division: Education services
+- canonical_code: 10.2.0
+  source_code: 10.2.0
+  official_label: Secondary education
+  hierarchy_level: class
+  parent_code: '10.2'
+  division: Education services
+- canonical_code: 10.4.0
+  source_code: 10.4.0
+  official_label: Higher education
+  hierarchy_level: class
+  parent_code: '10.4'
+  division: Education services
+- canonical_code: 10.5.0
+  source_code: 10.5.0
+  official_label: Education not defined by level
+  hierarchy_level: class
+  parent_code: '10.5'
+  division: Education services
+- canonical_code: 11.1.1
+  source_code: 11.1.1
+  official_label: Restaurants, cafés and the like
+  hierarchy_level: class
+  parent_code: '11.1'
+  division: Restaurants and accommodation services
+- canonical_code: 11.2.0
+  source_code: 11.2.0
+  official_label: Accommodation services
+  hierarchy_level: class
+  parent_code: '11.2'
+  division: Restaurants and accommodation services
 - canonical_code: 01.1.1.1
   source_code: 01.1.1.1
   official_label: Cereals
@@ -434,6 +1041,528 @@ classifications:
   hierarchy_level: sub_class
   parent_code: 01.3.0
   division: Food and beverages
+- canonical_code: 02.1.1.0
+  source_code: 02.1.1.0
+  official_label: Spirits and liquors
+  hierarchy_level: sub_class
+  parent_code: 02.1.1
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.1.2.2
+  source_code: 02.1.2.2
+  official_label: Wine from other sources
+  hierarchy_level: sub_class
+  parent_code: 02.1.2
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.1.3.0
+  source_code: 02.1.3.0
+  official_label: Beer
+  hierarchy_level: sub_class
+  parent_code: 02.1.3
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.1.9.0
+  source_code: 02.1.9.0
+  official_label: Other alcoholic beverages
+  hierarchy_level: sub_class
+  parent_code: 02.1.9
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.1
+  source_code: 02.3.0.1
+  official_label: Cigarettes
+  hierarchy_level: sub_class
+  parent_code: 02.3.0
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.2
+  source_code: 02.3.0.2
+  official_label: Cigars
+  hierarchy_level: sub_class
+  parent_code: 02.3.0
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.9
+  source_code: 02.3.0.9
+  official_label: Paan and other tobacco products
+  hierarchy_level: sub_class
+  parent_code: 02.3.0
+  division: Paan, tobacco and intoxicants
+- canonical_code: 03.1.1.0
+  source_code: 03.1.1.0
+  official_label: Clothing materials
+  hierarchy_level: sub_class
+  parent_code: 03.1.1
+  division: Clothing and footwear
+- canonical_code: 03.1.2.1
+  source_code: 03.1.2.1
+  official_label: Garments for men or boys
+  hierarchy_level: sub_class
+  parent_code: 03.1.2
+  division: Clothing and footwear
+- canonical_code: 03.1.2.2
+  source_code: 03.1.2.2
+  official_label: Garments for women or girls
+  hierarchy_level: sub_class
+  parent_code: 03.1.2
+  division: Clothing and footwear
+- canonical_code: 03.1.2.3
+  source_code: 03.1.2.3
+  official_label: Garments for infants (under 2 years of age)
+  hierarchy_level: sub_class
+  parent_code: 03.1.2
+  division: Clothing and footwear
+- canonical_code: 03.1.2.4
+  source_code: 03.1.2.4
+  official_label: School uniforms
+  hierarchy_level: sub_class
+  parent_code: 03.1.2
+  division: Clothing and footwear
+- canonical_code: 03.1.3.1
+  source_code: 03.1.3.1
+  official_label: Other articles of clothing
+  hierarchy_level: sub_class
+  parent_code: 03.1.3
+  division: Clothing and footwear
+- canonical_code: 03.1.4.1
+  source_code: 03.1.4.1
+  official_label: Cleaning, ironing, dry cleaning and dyeing of clothing
+  hierarchy_level: sub_class
+  parent_code: 03.1.4
+  division: Clothing and footwear
+- canonical_code: 03.1.4.2
+  source_code: 03.1.4.2
+  official_label: Repair, tailoring and hire of clothing
+  hierarchy_level: sub_class
+  parent_code: 03.1.4
+  division: Clothing and footwear
+- canonical_code: 03.2.1.1
+  source_code: 03.2.1.1
+  official_label: Footwear for men
+  hierarchy_level: sub_class
+  parent_code: 03.2.1
+  division: Clothing and footwear
+- canonical_code: 03.2.1.2
+  source_code: 03.2.1.2
+  official_label: Footwear for women
+  hierarchy_level: sub_class
+  parent_code: 03.2.1
+  division: Clothing and footwear
+- canonical_code: 03.2.1.3
+  source_code: 03.2.1.3
+  official_label: Footwear for infants and children
+  hierarchy_level: sub_class
+  parent_code: 03.2.1
+  division: Clothing and footwear
+- canonical_code: 04.1.1.0
+  source_code: 04.1.1.0
+  official_label: Actual rental payments made by tenants for main residence
+  hierarchy_level: sub_class
+  parent_code: 04.1.1
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.3.1.1
+  source_code: 04.3.1.1
+  official_label: Materials for the maintenance and repair of the dwelling
+  hierarchy_level: sub_class
+  parent_code: 04.3.1
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.3.2.0
+  source_code: 04.3.2.0
+  official_label: Services for the maintenance, repair and security of the dwelling
+  hierarchy_level: sub_class
+  parent_code: 04.3.2
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.4.1.1
+  source_code: 04.4.1.1
+  official_label: Water charges
+  hierarchy_level: sub_class
+  parent_code: 04.4.1
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.4.4.9
+  source_code: 04.4.4.9
+  official_label: Other services related to the dwelling n.e.c.
+  hierarchy_level: sub_class
+  parent_code: 04.4.4
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.1.0
+  source_code: 04.5.1.0
+  official_label: Electricity
+  hierarchy_level: sub_class
+  parent_code: 04.5.1
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.2.2
+  source_code: 04.5.2.2
+  official_label: LPG Cylinders and Piped natural gas
+  hierarchy_level: sub_class
+  parent_code: 04.5.2
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.3.0
+  source_code: 04.5.3.0
+  official_label: Liquid fuels
+  hierarchy_level: sub_class
+  parent_code: 04.5.3
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.4.1
+  source_code: 04.5.4.1
+  official_label: Coal
+  hierarchy_level: sub_class
+  parent_code: 04.5.4
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.4.2
+  source_code: 04.5.4.2
+  official_label: Firewood and chips
+  hierarchy_level: sub_class
+  parent_code: 04.5.4
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.4.3
+  source_code: 04.5.4.3
+  official_label: Charcoal
+  hierarchy_level: sub_class
+  parent_code: 04.5.4
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.4.9
+  source_code: 04.5.4.9
+  official_label: Other solid fuels
+  hierarchy_level: sub_class
+  parent_code: 04.5.4
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 06.1.1.1
+  source_code: 06.1.1.1
+  official_label: Medicines and vaccines
+  hierarchy_level: sub_class
+  parent_code: 06.1.1
+  division: Health
+- canonical_code: 06.1.1.2
+  source_code: 06.1.1.2
+  official_label: Health supplements
+  hierarchy_level: sub_class
+  parent_code: 06.1.1
+  division: Health
+- canonical_code: 06.1.2.1
+  source_code: 06.1.2.1
+  official_label: Medical diagnostic products
+  hierarchy_level: sub_class
+  parent_code: 06.1.2
+  division: Health
+- canonical_code: 06.1.2.2
+  source_code: 06.1.2.2
+  official_label: Family planning devices
+  hierarchy_level: sub_class
+  parent_code: 06.1.2
+  division: Health
+- canonical_code: 06.1.2.3
+  source_code: 06.1.2.3
+  official_label: Treatment devices for personal use
+  hierarchy_level: sub_class
+  parent_code: 06.1.2
+  division: Health
+- canonical_code: 06.1.3.1
+  source_code: 06.1.3.1
+  official_label: Assistive products for vision
+  hierarchy_level: sub_class
+  parent_code: 06.1.3
+  division: Health
+- canonical_code: 06.1.3.2
+  source_code: 06.1.3.2
+  official_label: Assistive products for hearing and communication
+  hierarchy_level: sub_class
+  parent_code: 06.1.3
+  division: Health
+- canonical_code: 06.1.3.3
+  source_code: 06.1.3.3
+  official_label: Assistive products for mobility and daily living
+  hierarchy_level: sub_class
+  parent_code: 06.1.3
+  division: Health
+- canonical_code: 06.2.3.1
+  source_code: 06.2.3.1
+  official_label: Outpatient curative and rehabilitative services
+  hierarchy_level: sub_class
+  parent_code: 06.2.3
+  division: Health
+- canonical_code: 06.3.1.0
+  source_code: 06.3.1.0
+  official_label: Inpatient curative and rehabilitative services
+  hierarchy_level: sub_class
+  parent_code: 06.3.1
+  division: Health
+- canonical_code: 06.4.1.0
+  source_code: 06.4.1.0
+  official_label: Diagnostic imaging services and medical laboratory services
+  hierarchy_level: sub_class
+  parent_code: 06.4.1
+  division: Health
+- canonical_code: 07.1.1.1
+  source_code: 07.1.1.1
+  official_label: Motor car and jeep
+  hierarchy_level: sub_class
+  parent_code: 07.1.1
+  division: Transport
+- canonical_code: 07.1.2.0
+  source_code: 07.1.2.0
+  official_label: Motor cycle and scooter
+  hierarchy_level: sub_class
+  parent_code: 07.1.2
+  division: Transport
+- canonical_code: 07.1.3.0
+  source_code: 07.1.3.0
+  official_label: Bicycle
+  hierarchy_level: sub_class
+  parent_code: 07.1.3
+  division: Transport
+- canonical_code: 07.2.1.1
+  source_code: 07.2.1.1
+  official_label: Tyres and tubes
+  hierarchy_level: sub_class
+  parent_code: 07.2.1
+  division: Transport
+- canonical_code: 07.2.1.2
+  source_code: 07.2.1.2
+  official_label: Parts for personal transport equipment
+  hierarchy_level: sub_class
+  parent_code: 07.2.1
+  division: Transport
+- canonical_code: 07.2.1.3
+  source_code: 07.2.1.3
+  official_label: Accessories for personal transport equipment
+  hierarchy_level: sub_class
+  parent_code: 07.2.1
+  division: Transport
+- canonical_code: 07.2.2.1
+  source_code: 07.2.2.1
+  official_label: Diesel
+  hierarchy_level: sub_class
+  parent_code: 07.2.2
+  division: Transport
+- canonical_code: 07.2.2.2
+  source_code: 07.2.2.2
+  official_label: Petrol
+  hierarchy_level: sub_class
+  parent_code: 07.2.2
+  division: Transport
+- canonical_code: 07.2.2.3
+  source_code: 07.2.2.3
+  official_label: Other fuels for personal transport equipment
+  hierarchy_level: sub_class
+  parent_code: 07.2.2
+  division: Transport
+- canonical_code: 07.3.1.1
+  source_code: 07.3.1.1
+  official_label: Passenger transport by train
+  hierarchy_level: sub_class
+  parent_code: 07.3.1
+  division: Transport
+- canonical_code: 07.3.1.2
+  source_code: 07.3.1.2
+  official_label: Passenger transport by rapid transit and tram
+  hierarchy_level: sub_class
+  parent_code: 07.3.1
+  division: Transport
+- canonical_code: 07.3.2.1
+  source_code: 07.3.2.1
+  official_label: Passenger transport by bus and coach
+  hierarchy_level: sub_class
+  parent_code: 07.3.2
+  division: Transport
+- canonical_code: 07.3.2.2
+  source_code: 07.3.2.2
+  official_label: Passenger transport by taxi and hired vehicle with driver
+  hierarchy_level: sub_class
+  parent_code: 07.3.2
+  division: Transport
+- canonical_code: 07.3.2.3
+  source_code: 07.3.2.3
+  official_label: Passenger transport for students to and from school
+  hierarchy_level: sub_class
+  parent_code: 07.3.2
+  division: Transport
+- canonical_code: 07.3.2.9
+  source_code: 07.3.2.9
+  official_label: Other passenger transport by road
+  hierarchy_level: sub_class
+  parent_code: 07.3.2
+  division: Transport
+- canonical_code: 07.3.3.1
+  source_code: 07.3.3.1
+  official_label: Passenger transport by air, domestic
+  hierarchy_level: sub_class
+  parent_code: 07.3.3
+  division: Transport
+- canonical_code: 07.3.4.0
+  source_code: 07.3.4.0
+  official_label: Passenger transport by sea and inland waterway
+  hierarchy_level: sub_class
+  parent_code: 07.3.4
+  division: Transport
+- canonical_code: 07.4.1.2
+  source_code: 07.4.1.2
+  official_label: Courier and parcel delivery services
+  hierarchy_level: sub_class
+  parent_code: 07.4.1
+  division: Transport
+- canonical_code: 08.1.1.0
+  source_code: 08.1.1.0
+  official_label: Telephone instrument (landline)
+  hierarchy_level: sub_class
+  parent_code: 08.1.1
+  division: Information and communication
+- canonical_code: 08.1.2.0
+  source_code: 08.1.2.0
+  official_label: Mobile handset
+  hierarchy_level: sub_class
+  parent_code: 08.1.2
+  division: Information and communication
+- canonical_code: 08.1.3.1
+  source_code: 08.1.3.1
+  official_label: Computers, laptops and tablets including Software
+  hierarchy_level: sub_class
+  parent_code: 08.1.3
+  division: Information and communication
+- canonical_code: 08.1.4.0
+  source_code: 08.1.4.0
+  official_label: Audio-visual devices
+  hierarchy_level: sub_class
+  parent_code: 08.1.4
+  division: Information and communication
+- canonical_code: 08.1.5.0
+  source_code: 08.1.5.0
+  official_label: Unrecorded recording media
+  hierarchy_level: sub_class
+  parent_code: 08.1.5
+  division: Information and communication
+- canonical_code: 08.3.3.0
+  source_code: 08.3.3.0
+  official_label: Internet expenses
+  hierarchy_level: sub_class
+  parent_code: 08.3.3
+  division: Information and communication
+- canonical_code: 08.3.4.0
+  source_code: 08.3.4.0
+  official_label: 'Telephone charges: mobile and landline'
+  hierarchy_level: sub_class
+  parent_code: 08.3.4
+  division: Information and communication
+- canonical_code: 08.3.9.2
+  source_code: 08.3.9.2
+  official_label: Subscriptions to streaming services
+  hierarchy_level: sub_class
+  parent_code: 08.3.9
+  division: Information and communication
+- canonical_code: 09.1.1.1
+  source_code: 09.1.1.1
+  official_label: Camera and photographic equipment
+  hierarchy_level: sub_class
+  parent_code: 09.1.1
+  division: Recreation, sport and culture
+- canonical_code: 09.2.1.1
+  source_code: 09.2.1.1
+  official_label: Other goods for recreation
+  hierarchy_level: sub_class
+  parent_code: 09.2.1
+  division: Recreation, sport and culture
+- canonical_code: 09.2.2.1
+  source_code: 09.2.2.1
+  official_label: Sporting equipment
+  hierarchy_level: sub_class
+  parent_code: 09.2.2
+  division: Recreation, sport and culture
+- canonical_code: 09.3.1.2
+  source_code: 09.3.1.2
+  official_label: Plants, seeds and flowers
+  hierarchy_level: sub_class
+  parent_code: 09.3.1
+  division: Recreation, sport and culture
+- canonical_code: 09.3.2.1
+  source_code: 09.3.2.1
+  official_label: Pets
+  hierarchy_level: sub_class
+  parent_code: 09.3.2
+  division: Recreation, sport and culture
+- canonical_code: 09.4.6.1
+  source_code: 09.4.6.1
+  official_label: Recreational and leisure services
+  hierarchy_level: sub_class
+  parent_code: 09.4.6
+  division: Recreation, sport and culture
+- canonical_code: 09.4.6.2
+  source_code: 09.4.6.2
+  official_label: Services associated with the practice of sports
+  hierarchy_level: sub_class
+  parent_code: 09.4.6
+  division: Recreation, sport and culture
+- canonical_code: 09.5.1.0
+  source_code: 09.5.1.0
+  official_label: Musical instruments
+  hierarchy_level: sub_class
+  parent_code: 09.5.1
+  division: Recreation, sport and culture
+- canonical_code: 09.6.1.0
+  source_code: 09.6.1.0
+  official_label: Cinema, theatre
+  hierarchy_level: sub_class
+  parent_code: 09.6.1
+  division: Recreation, sport and culture
+- canonical_code: 09.6.3.0
+  source_code: 09.6.3.0
+  official_label: Photography
+  hierarchy_level: sub_class
+  parent_code: 09.6.3
+  division: Recreation, sport and culture
+- canonical_code: 09.7.1.1
+  source_code: 09.7.1.1
+  official_label: Educational books and textbooks
+  hierarchy_level: sub_class
+  parent_code: 09.7.1
+  division: Recreation, sport and culture
+- canonical_code: 09.7.2.1
+  source_code: 09.7.2.1
+  official_label: Newspapers and periodicals
+  hierarchy_level: sub_class
+  parent_code: 09.7.2
+  division: Recreation, sport and culture
+- canonical_code: 09.7.4.0
+  source_code: 09.7.4.0
+  official_label: Stationery and drawing materials
+  hierarchy_level: sub_class
+  parent_code: 09.7.4
+  division: Recreation, sport and culture
+- canonical_code: 10.1.0.2
+  source_code: 10.1.0.2
+  official_label: Primary education
+  hierarchy_level: sub_class
+  parent_code: 10.1.0
+  division: Education services
+- canonical_code: 10.2.0.0
+  source_code: 10.2.0.0
+  official_label: Secondary education
+  hierarchy_level: sub_class
+  parent_code: 10.2.0
+  division: Education services
+- canonical_code: 10.4.0.0
+  source_code: 10.4.0.0
+  official_label: Higher education
+  hierarchy_level: sub_class
+  parent_code: 10.4.0
+  division: Education services
+- canonical_code: 10.5.0.1
+  source_code: 10.5.0.1
+  official_label: Private tutor/ coaching centre and other educational expenses
+  hierarchy_level: sub_class
+  parent_code: 10.5.0
+  division: Education services
+- canonical_code: 11.1.1.1
+  source_code: 11.1.1.1
+  official_label: Restaurants, cafés and the like – with full service
+  hierarchy_level: sub_class
+  parent_code: 11.1.1
+  division: Restaurants and accommodation services
+- canonical_code: 11.1.1.2
+  source_code: 11.1.1.2
+  official_label: Restaurants, cafés and the like – with limited service
+  hierarchy_level: sub_class
+  parent_code: 11.1.1
+  division: Restaurants and accommodation services
+- canonical_code: 11.2.0.1
+  source_code: 11.2.0.1
+  official_label: Hotels, motels, inns and similar accommodation services
+  hierarchy_level: sub_class
+  parent_code: 11.2.0
+  division: Restaurants and accommodation services
 - canonical_code: 01.1.1.1.1.01
   source_code: 01.1.1.1.1.01
   official_label: Rice
@@ -1322,3 +2451,748 @@ classifications:
   hierarchy_level: item
   parent_code: 01.3.0.0
   division: Food and beverages
+- canonical_code: 02.1.1.0.1.01
+  source_code: 02.1.1.0.1.01
+  official_label: Foreign/refined liquor or wine
+  hierarchy_level: item
+  parent_code: 02.1.1.0
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.1.1.0.1.02
+  source_code: 02.1.1.0.1.02
+  official_label: Country liquor
+  hierarchy_level: item
+  parent_code: 02.1.1.0
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.1.2.2.1.01
+  source_code: 02.1.2.2.1.01
+  official_label: Toddy
+  hierarchy_level: item
+  parent_code: 02.1.2.2
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.1.3.0.1.01
+  source_code: 02.1.3.0.1.01
+  official_label: Beer
+  hierarchy_level: item
+  parent_code: 02.1.3.0
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.1.9.0.1.01
+  source_code: 02.1.9.0.1.01
+  official_label: Other intoxicants
+  hierarchy_level: item
+  parent_code: 02.1.9.0
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.1.1.01
+  source_code: 02.3.0.1.1.01
+  official_label: Cigarettes
+  hierarchy_level: item
+  parent_code: 02.3.0.1
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.2.1.01
+  source_code: 02.3.0.2.1.01
+  official_label: Cheroot
+  hierarchy_level: item
+  parent_code: 02.3.0.2
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.9.1.01
+  source_code: 02.3.0.9.1.01
+  official_label: Gutka, zarda, kimam, surti
+  hierarchy_level: item
+  parent_code: 02.3.0.9
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.9.1.02
+  source_code: 02.3.0.9.1.02
+  official_label: 'Paan: finished'
+  hierarchy_level: item
+  parent_code: 02.3.0.9
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.9.1.03
+  source_code: 02.3.0.9.1.03
+  official_label: Bidi
+  hierarchy_level: item
+  parent_code: 02.3.0.9
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.9.1.04
+  source_code: 02.3.0.9.1.04
+  official_label: Ingredients for paan
+  hierarchy_level: item
+  parent_code: 02.3.0.9
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.9.1.05
+  source_code: 02.3.0.9.1.05
+  official_label: Leaf tobacco
+  hierarchy_level: item
+  parent_code: 02.3.0.9
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.9.1.06
+  source_code: 02.3.0.9.1.06
+  official_label: 'Paan: leaf'
+  hierarchy_level: item
+  parent_code: 02.3.0.9
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.9.1.07
+  source_code: 02.3.0.9.1.07
+  official_label: Hookah tobacco
+  hierarchy_level: item
+  parent_code: 02.3.0.9
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.9.1.08
+  source_code: 02.3.0.9.1.08
+  official_label: Snuff
+  hierarchy_level: item
+  parent_code: 02.3.0.9
+  division: Paan, tobacco and intoxicants
+- canonical_code: 02.3.0.9.1.09
+  source_code: 02.3.0.9.1.09
+  official_label: Other tobacco products
+  hierarchy_level: item
+  parent_code: 02.3.0.9
+  division: Paan, tobacco and intoxicants
+- canonical_code: 03.1.1.0.1.01
+  source_code: 03.1.1.0.1.01
+  official_label: Clothing materials
+  hierarchy_level: item
+  parent_code: 03.1.1.0
+  division: Clothing and footwear
+- canonical_code: 03.1.2.1.1.01
+  source_code: 03.1.2.1.1.01
+  official_label: Shirts, T-shirts, Kurta (gents)
+  hierarchy_level: item
+  parent_code: 03.1.2.1
+  division: Clothing and footwear
+- canonical_code: 03.1.2.1.1.02
+  source_code: 03.1.2.1.1.02
+  official_label: Trousers, jeans, track pant, shorts (gents)
+  hierarchy_level: item
+  parent_code: 03.1.2.1
+  division: Clothing and footwear
+- canonical_code: 03.1.2.1.1.03
+  source_code: 03.1.2.1.1.03
+  official_label: Coat, jacket, blazer, sweater, sweatshirts and windcheater (gents)
+  hierarchy_level: item
+  parent_code: 03.1.2.1
+  division: Clothing and footwear
+- canonical_code: 03.1.2.1.1.04
+  source_code: 03.1.2.1.1.04
+  official_label: Dhoti/ Lungi
+  hierarchy_level: item
+  parent_code: 03.1.2.1
+  division: Clothing and footwear
+- canonical_code: 03.1.2.1.1.05
+  source_code: 03.1.2.1.1.05
+  official_label: Other garments for men or boys
+  hierarchy_level: item
+  parent_code: 03.1.2.1
+  division: Clothing and footwear
+- canonical_code: 03.1.2.2.1.01
+  source_code: 03.1.2.2.1.01
+  official_label: Saree
+  hierarchy_level: item
+  parent_code: 03.1.2.2
+  division: Clothing and footwear
+- canonical_code: 03.1.2.2.1.02
+  source_code: 03.1.2.2.1.02
+  official_label: Tops, shrugs, kurti (ladies)
+  hierarchy_level: item
+  parent_code: 03.1.2.2
+  division: Clothing and footwear
+- canonical_code: 03.1.2.2.1.03
+  source_code: 03.1.2.2.1.03
+  official_label: Trousers, jeans, slawars, Skirts (ladies)
+  hierarchy_level: item
+  parent_code: 03.1.2.2
+  division: Clothing and footwear
+- canonical_code: 03.1.2.2.1.04
+  source_code: 03.1.2.2.1.04
+  official_label: Coat, jacket, blazer, sweater, sweatshirts and windcheater  (ladies)
+  hierarchy_level: item
+  parent_code: 03.1.2.2
+  division: Clothing and footwear
+- canonical_code: 03.1.2.2.1.05
+  source_code: 03.1.2.2.1.05
+  official_label: Other garments for women or girls
+  hierarchy_level: item
+  parent_code: 03.1.2.2
+  division: Clothing and footwear
+- canonical_code: 03.1.2.3.1.01
+  source_code: 03.1.2.3.1.01
+  official_label: Garments for infants
+  hierarchy_level: item
+  parent_code: 03.1.2.3
+  division: Clothing and footwear
+- canonical_code: 03.1.2.4.1.01
+  source_code: 03.1.2.4.1.01
+  official_label: School uniforms
+  hierarchy_level: item
+  parent_code: 03.1.2.4
+  division: Clothing and footwear
+- canonical_code: 03.1.3.1.1.01
+  source_code: 03.1.3.1.1.01
+  official_label: Gamchha, towel and handkerchief
+  hierarchy_level: item
+  parent_code: 03.1.3.1
+  division: Clothing and footwear
+- canonical_code: 03.1.3.1.1.02
+  source_code: 03.1.3.1.1.02
+  official_label: Shawl and chaddar
+  hierarchy_level: item
+  parent_code: 03.1.3.1
+  division: Clothing and footwear
+- canonical_code: 03.1.3.1.1.03
+  source_code: 03.1.3.1.1.03
+  official_label: Other articles of clothing (including knitting wool)
+  hierarchy_level: item
+  parent_code: 03.1.3.1
+  division: Clothing and footwear
+- canonical_code: 03.1.4.1.2.01
+  source_code: 03.1.4.1.2.01
+  official_label: Washerman, laundry, ironing, dry cleaning and dyeing
+  hierarchy_level: item
+  parent_code: 03.1.4.1
+  division: Clothing and footwear
+- canonical_code: 03.1.4.2.2.01
+  source_code: 03.1.4.2.2.01
+  official_label: Tailor
+  hierarchy_level: item
+  parent_code: 03.1.4.2
+  division: Clothing and footwear
+- canonical_code: 03.2.1.1.1.01
+  source_code: 03.2.1.1.1.01
+  official_label: Footwear for men
+  hierarchy_level: item
+  parent_code: 03.2.1.1
+  division: Clothing and footwear
+- canonical_code: 03.2.1.2.1.01
+  source_code: 03.2.1.2.1.01
+  official_label: Footwear for women
+  hierarchy_level: item
+  parent_code: 03.2.1.2
+  division: Clothing and footwear
+- canonical_code: 03.2.1.3.1.01
+  source_code: 03.2.1.3.1.01
+  official_label: Footwear for infants and children
+  hierarchy_level: item
+  parent_code: 03.2.1.3
+  division: Clothing and footwear
+- canonical_code: 04.1.1.0.2.01
+  source_code: 04.1.1.0.2.01
+  official_label: House Rent
+  hierarchy_level: item
+  parent_code: 04.1.1.0
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.3.1.1.1.01
+  source_code: 04.3.1.1.1.01
+  official_label: Plugs, switches and other electrical fittings
+  hierarchy_level: item
+  parent_code: 04.3.1.1
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.3.2.0.2.01
+  source_code: 04.3.2.0.2.01
+  official_label: Residential building and land (minor repairs)
+  hierarchy_level: item
+  parent_code: 04.3.2.0
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.3.2.0.2.02
+  source_code: 04.3.2.0.2.02
+  official_label: Repair charges for non-durables (electricity charges, plumbing charges
+    etc.)
+  hierarchy_level: item
+  parent_code: 04.3.2.0
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.3.2.0.2.03
+  source_code: 04.3.2.0.2.03
+  official_label: Watchmen/security guard
+  hierarchy_level: item
+  parent_code: 04.3.2.0
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.3.2.0.2.04
+  source_code: 04.3.2.0.2.04
+  official_label: Other consumer rent
+  hierarchy_level: item
+  parent_code: 04.3.2.0
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.4.1.1.2.01
+  source_code: 04.4.1.1.2.01
+  official_label: Water charges
+  hierarchy_level: item
+  parent_code: 04.4.1.1
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.4.4.9.2.01
+  source_code: 04.4.4.9.2.01
+  official_label: Sweeper
+  hierarchy_level: item
+  parent_code: 04.4.4.9
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.1.0.2.01
+  source_code: 04.5.1.0.2.01
+  official_label: Electricity charges
+  hierarchy_level: item
+  parent_code: 04.5.1.0
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.2.2.1.01
+  source_code: 04.5.2.2.1.01
+  official_label: LPG cylinder and piped natural gas
+  hierarchy_level: item
+  parent_code: 04.5.2.2
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.3.0.1.01
+  source_code: 04.5.3.0.1.01
+  official_label: Kerosene
+  hierarchy_level: item
+  parent_code: 04.5.3.0
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.3.0.1.02
+  source_code: 04.5.3.0.1.02
+  official_label: Kerosene PDS
+  hierarchy_level: item
+  parent_code: 04.5.3.0
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.4.1.1.01
+  source_code: 04.5.4.1.1.01
+  official_label: Coal
+  hierarchy_level: item
+  parent_code: 04.5.4.1
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.4.2.1.01
+  source_code: 04.5.4.2.1.01
+  official_label: Firewood and chips
+  hierarchy_level: item
+  parent_code: 04.5.4.2
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.4.3.1.01
+  source_code: 04.5.4.3.1.01
+  official_label: Charcoal
+  hierarchy_level: item
+  parent_code: 04.5.4.3
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.4.9.1.01
+  source_code: 04.5.4.9.1.01
+  official_label: Dung cake
+  hierarchy_level: item
+  parent_code: 04.5.4.9
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 04.5.4.9.1.02
+  source_code: 04.5.4.9.1.02
+  official_label: Fuel (biogas and gobar gas)
+  hierarchy_level: item
+  parent_code: 04.5.4.9
+  division: Housing, water, electricity, gas and other fuels
+- canonical_code: 06.1.1.1.1.01
+  source_code: 06.1.1.1.1.01
+  official_label: Medicine
+  hierarchy_level: item
+  parent_code: 06.1.1.1
+  division: Health
+- canonical_code: 06.1.1.2.1.01
+  source_code: 06.1.1.2.1.01
+  official_label: Health supplements (chawanprash)
+  hierarchy_level: item
+  parent_code: 06.1.1.2
+  division: Health
+- canonical_code: 06.1.2.1.1.01
+  source_code: 06.1.2.1.1.01
+  official_label: Other medical equipment
+  hierarchy_level: item
+  parent_code: 06.1.2.1
+  division: Health
+- canonical_code: 06.1.2.2.1.01
+  source_code: 06.1.2.2.1.01
+  official_label: Family planning devices
+  hierarchy_level: item
+  parent_code: 06.1.2.2
+  division: Health
+- canonical_code: 06.1.2.3.1.01
+  source_code: 06.1.2.3.1.01
+  official_label: Nebulizer
+  hierarchy_level: item
+  parent_code: 06.1.2.3
+  division: Health
+- canonical_code: 06.1.3.1.1.01
+  source_code: 06.1.3.1.1.01
+  official_label: Spectacles/goggles, contact lenses
+  hierarchy_level: item
+  parent_code: 06.1.3.1
+  division: Health
+- canonical_code: 06.1.3.2.1.01
+  source_code: 06.1.3.2.1.01
+  official_label: Hearing aids and orthopaedic equipment
+  hierarchy_level: item
+  parent_code: 06.1.3.2
+  division: Health
+- canonical_code: 06.1.3.3.1.01
+  source_code: 06.1.3.3.1.01
+  official_label: Massager
+  hierarchy_level: item
+  parent_code: 06.1.3.3
+  division: Health
+- canonical_code: 06.1.3.3.1.02
+  source_code: 06.1.3.3.1.02
+  official_label: Wheelchair
+  hierarchy_level: item
+  parent_code: 06.1.3.3
+  division: Health
+- canonical_code: 06.2.3.1.2.01
+  source_code: 06.2.3.1.2.01
+  official_label: Doctor's/surgeon's fee
+  hierarchy_level: item
+  parent_code: 06.2.3.1
+  division: Health
+- canonical_code: 06.2.3.1.2.02
+  source_code: 06.2.3.1.2.02
+  official_label: Other medical expenses
+  hierarchy_level: item
+  parent_code: 06.2.3.1
+  division: Health
+- canonical_code: 06.3.1.0.2.01
+  source_code: 06.3.1.0.2.01
+  official_label: Hospital and nursing home charges
+  hierarchy_level: item
+  parent_code: 06.3.1.0
+  division: Health
+- canonical_code: 06.4.1.0.2.01
+  source_code: 06.4.1.0.2.01
+  official_label: X-ray, ECG and pathological test
+  hierarchy_level: item
+  parent_code: 06.4.1.0
+  division: Health
+- canonical_code: 07.1.1.1.1.01
+  source_code: 07.1.1.1.1.01
+  official_label: Motor car and jeep
+  hierarchy_level: item
+  parent_code: 07.1.1.1
+  division: Transport
+- canonical_code: 07.1.2.0.1.01
+  source_code: 07.1.2.0.1.01
+  official_label: Motor cycle and scooter
+  hierarchy_level: item
+  parent_code: 07.1.2.0
+  division: Transport
+- canonical_code: 07.1.3.0.1.01
+  source_code: 07.1.3.0.1.01
+  official_label: Bicycle
+  hierarchy_level: item
+  parent_code: 07.1.3.0
+  division: Transport
+- canonical_code: 07.2.1.1.1.01
+  source_code: 07.2.1.1.1.01
+  official_label: Tyres and tubes
+  hierarchy_level: item
+  parent_code: 07.2.1.1
+  division: Transport
+- canonical_code: 07.2.1.2.1.01
+  source_code: 07.2.1.2.1.01
+  official_label: Other transport equipment
+  hierarchy_level: item
+  parent_code: 07.2.1.2
+  division: Transport
+- canonical_code: 07.2.1.3.1.01
+  source_code: 07.2.1.3.1.01
+  official_label: Helmet
+  hierarchy_level: item
+  parent_code: 07.2.1.3
+  division: Transport
+- canonical_code: 07.2.2.1.1.01
+  source_code: 07.2.2.1.1.01
+  official_label: Diesel
+  hierarchy_level: item
+  parent_code: 07.2.2.1
+  division: Transport
+- canonical_code: 07.2.2.2.1.01
+  source_code: 07.2.2.2.1.01
+  official_label: Petrol
+  hierarchy_level: item
+  parent_code: 07.2.2.2
+  division: Transport
+- canonical_code: 07.2.2.3.1.01
+  source_code: 07.2.2.3.1.01
+  official_label: Other natural gas (CNG)
+  hierarchy_level: item
+  parent_code: 07.2.2.3
+  division: Transport
+- canonical_code: 07.3.1.1.2.01
+  source_code: 07.3.1.1.2.01
+  official_label: Rail fare
+  hierarchy_level: item
+  parent_code: 07.3.1.1
+  division: Transport
+- canonical_code: 07.3.1.2.2.01
+  source_code: 07.3.1.2.2.01
+  official_label: 'Bus/tram fare: occasional'
+  hierarchy_level: item
+  parent_code: 07.3.1.2
+  division: Transport
+- canonical_code: 07.3.2.1.2.01
+  source_code: 07.3.2.1.2.01
+  official_label: 'Bus/tram fare for commuting to work: daily'
+  hierarchy_level: item
+  parent_code: 07.3.2.1
+  division: Transport
+- canonical_code: 07.3.2.1.2.02
+  source_code: 07.3.2.1.2.02
+  official_label: 'Bus fare for commuting to work: periodic'
+  hierarchy_level: item
+  parent_code: 07.3.2.1
+  division: Transport
+- canonical_code: 07.3.2.2.2.01
+  source_code: 07.3.2.2.2.01
+  official_label: Taxi fare
+  hierarchy_level: item
+  parent_code: 07.3.2.2
+  division: Transport
+- canonical_code: 07.3.2.2.2.02
+  source_code: 07.3.2.2.2.02
+  official_label: Car/bus hired for ceremonial occasion, picnic, etc
+  hierarchy_level: item
+  parent_code: 07.3.2.2
+  division: Transport
+- canonical_code: 07.3.2.3.2.01
+  source_code: 07.3.2.3.2.01
+  official_label: 'Bus fare for school, college: periodic'
+  hierarchy_level: item
+  parent_code: 07.3.2.3
+  division: Transport
+- canonical_code: 07.3.2.3.2.02
+  source_code: 07.3.2.3.2.02
+  official_label: 'Bus /tram fare for school, college: daily'
+  hierarchy_level: item
+  parent_code: 07.3.2.3
+  division: Transport
+- canonical_code: 07.3.2.9.2.01
+  source_code: 07.3.2.9.2.01
+  official_label: Auto-rickshaw/e-rickshaw fare
+  hierarchy_level: item
+  parent_code: 07.3.2.9
+  division: Transport
+- canonical_code: 07.3.2.9.2.02
+  source_code: 07.3.2.9.2.02
+  official_label: Rickshaw fare
+  hierarchy_level: item
+  parent_code: 07.3.2.9
+  division: Transport
+- canonical_code: 07.3.2.9.2.03
+  source_code: 07.3.2.9.2.03
+  official_label: Other conveyance expenses
+  hierarchy_level: item
+  parent_code: 07.3.2.9
+  division: Transport
+- canonical_code: 07.3.3.1.2.01
+  source_code: 07.3.3.1.2.01
+  official_label: Airfare
+  hierarchy_level: item
+  parent_code: 07.3.3.1
+  division: Transport
+- canonical_code: 07.3.4.0.2.01
+  source_code: 07.3.4.0.2.01
+  official_label: Steamer, boat fare
+  hierarchy_level: item
+  parent_code: 07.3.4.0
+  division: Transport
+- canonical_code: 07.4.1.2.2.01
+  source_code: 07.4.1.2.2.01
+  official_label: Postage, couriers and money order
+  hierarchy_level: item
+  parent_code: 07.4.1.2
+  division: Transport
+- canonical_code: 08.1.1.0.1.01
+  source_code: 08.1.1.0.1.01
+  official_label: Telephone instrument (landline)
+  hierarchy_level: item
+  parent_code: 08.1.1.0
+  division: Information and communication
+- canonical_code: 08.1.2.0.1.01
+  source_code: 08.1.2.0.1.01
+  official_label: Mobile handset
+  hierarchy_level: item
+  parent_code: 08.1.2.0
+  division: Information and communication
+- canonical_code: 08.1.3.1.1.01
+  source_code: 08.1.3.1.1.01
+  official_label: PC/ Laptop/ tablet and other peripherals incl. software
+  hierarchy_level: item
+  parent_code: 08.1.3.1
+  division: Information and communication
+- canonical_code: 08.1.4.0.1.01
+  source_code: 08.1.4.0.1.01
+  official_label: Television
+  hierarchy_level: item
+  parent_code: 08.1.4.0
+  division: Information and communication
+- canonical_code: 08.1.4.0.1.02
+  source_code: 08.1.4.0.1.02
+  official_label: Headphone, earphone, ear pod, airpod and bluetooth devices
+  hierarchy_level: item
+  parent_code: 08.1.4.0
+  division: Information and communication
+- canonical_code: 08.1.5.0.1.01
+  source_code: 08.1.5.0.1.01
+  official_label: Pen-drive and external hard disk
+  hierarchy_level: item
+  parent_code: 08.1.5.0
+  division: Information and communication
+- canonical_code: 08.3.3.0.2.01
+  source_code: 08.3.3.0.2.01
+  official_label: Internet expenses
+  hierarchy_level: item
+  parent_code: 08.3.3.0
+  division: Information and communication
+- canonical_code: 08.3.4.0.2.01
+  source_code: 08.3.4.0.2.01
+  official_label: 'Telephone charges: mobile'
+  hierarchy_level: item
+  parent_code: 08.3.4.0
+  division: Information and communication
+- canonical_code: 08.3.4.0.2.02
+  source_code: 08.3.4.0.2.02
+  official_label: 'Telephone charges: landline'
+  hierarchy_level: item
+  parent_code: 08.3.4.0
+  division: Information and communication
+- canonical_code: 08.3.9.2.1.01
+  source_code: 08.3.9.2.1.01
+  official_label: Cable TV/DTH/set top box
+  hierarchy_level: item
+  parent_code: 08.3.9.2
+  division: Information and communication
+- canonical_code: 08.3.9.2.2.02
+  source_code: 08.3.9.2.2.02
+  official_label: Online media service provider/streaming services
+  hierarchy_level: item
+  parent_code: 08.3.9.2
+  division: Information and communication
+- canonical_code: 09.1.1.1.1.01
+  source_code: 09.1.1.1.1.01
+  official_label: Camera and photographic equipment
+  hierarchy_level: item
+  parent_code: 09.1.1.1
+  division: Recreation, sport and culture
+- canonical_code: 09.2.1.1.1.01
+  source_code: 09.2.1.1.1.01
+  official_label: Other goods for recreation
+  hierarchy_level: item
+  parent_code: 09.2.1.1
+  division: Recreation, sport and culture
+- canonical_code: 09.2.2.1.1.01
+  source_code: 09.2.2.1.1.01
+  official_label: Sports goods
+  hierarchy_level: item
+  parent_code: 09.2.2.1
+  division: Recreation, sport and culture
+- canonical_code: 09.2.2.1.1.02
+  source_code: 09.2.2.1.1.02
+  official_label: Exercise equipment
+  hierarchy_level: item
+  parent_code: 09.2.2.1
+  division: Recreation, sport and culture
+- canonical_code: 09.2.2.1.1.03
+  source_code: 09.2.2.1.1.03
+  official_label: Other sports goods
+  hierarchy_level: item
+  parent_code: 09.2.2.1
+  division: Recreation, sport and culture
+- canonical_code: 09.3.1.2.1.01
+  source_code: 09.3.1.2.1.01
+  official_label: Flower (fresh)
+  hierarchy_level: item
+  parent_code: 09.3.1.2
+  division: Recreation, sport and culture
+- canonical_code: 09.3.2.1.1.01
+  source_code: 09.3.2.1.1.01
+  official_label: Pet animals
+  hierarchy_level: item
+  parent_code: 09.3.2.1
+  division: Recreation, sport and culture
+- canonical_code: 09.4.6.1.2.01
+  source_code: 09.4.6.1.2.01
+  official_label: Other entertainment (mela, fair, picnic, etc.)
+  hierarchy_level: item
+  parent_code: 09.4.6.1
+  division: Recreation, sport and culture
+- canonical_code: 09.4.6.2.2.01
+  source_code: 09.4.6.2.2.01
+  official_label: Club, gym, swimming fees and other subscriptions
+  hierarchy_level: item
+  parent_code: 09.4.6.2
+  division: Recreation, sport and culture
+- canonical_code: 09.5.1.0.1.01
+  source_code: 09.5.1.0.1.01
+  official_label: Musical instruments
+  hierarchy_level: item
+  parent_code: 09.5.1.0
+  division: Recreation, sport and culture
+- canonical_code: 09.6.1.0.2.01
+  source_code: 09.6.1.0.2.01
+  official_label: Cinema, theatre
+  hierarchy_level: item
+  parent_code: 09.6.1.0
+  division: Recreation, sport and culture
+- canonical_code: 09.6.3.0.1.01
+  source_code: 09.6.3.0.1.01
+  official_label: Photography
+  hierarchy_level: item
+  parent_code: 09.6.3.0
+  division: Recreation, sport and culture
+- canonical_code: 09.7.1.1.1.01
+  source_code: 09.7.1.1.1.01
+  official_label: Books/ journals
+  hierarchy_level: item
+  parent_code: 09.7.1.1
+  division: Recreation, sport and culture
+- canonical_code: 09.7.2.1.1.01
+  source_code: 09.7.2.1.1.01
+  official_label: Newspapers and periodicals
+  hierarchy_level: item
+  parent_code: 09.7.2.1
+  division: Recreation, sport and culture
+- canonical_code: 09.7.4.0.1.01
+  source_code: 09.7.4.0.1.01
+  official_label: Stationery
+  hierarchy_level: item
+  parent_code: 09.7.4.0
+  division: Recreation, sport and culture
+- canonical_code: 10.1.0.2.2.01
+  source_code: 10.1.0.2.2.01
+  official_label: Tuition fees (Primary/Upper Primary class)
+  hierarchy_level: item
+  parent_code: 10.1.0.2
+  division: Education services
+- canonical_code: 10.2.0.0.2.01
+  source_code: 10.2.0.0.2.01
+  official_label: Tuition fees (Secondary/Upper Secondary class)
+  hierarchy_level: item
+  parent_code: 10.2.0.0
+  division: Education services
+- canonical_code: 10.4.0.0.2.01
+  source_code: 10.4.0.0.2.01
+  official_label: Tuition fees (Higher education)
+  hierarchy_level: item
+  parent_code: 10.4.0.0
+  division: Education services
+- canonical_code: 10.5.0.1.2.01
+  source_code: 10.5.0.1.2.01
+  official_label: Private tutor/ coaching centre
+  hierarchy_level: item
+  parent_code: 10.5.0.1
+  division: Education services
+- canonical_code: 10.5.0.1.2.02
+  source_code: 10.5.0.1.2.02
+  official_label: Other educational expenses
+  hierarchy_level: item
+  parent_code: 10.5.0.1
+  division: Education services
+- canonical_code: 11.1.1.1.1.01
+  source_code: 11.1.1.1.1.01
+  official_label: Cooked meals
+  hierarchy_level: item
+  parent_code: 11.1.1.1
+  division: Restaurants and accommodation services
+- canonical_code: 11.1.1.2.1.01
+  source_code: 11.1.1.2.1.01
+  official_label: Cooked snacks
+  hierarchy_level: item
+  parent_code: 11.1.1.2
+  division: Restaurants and accommodation services
+- canonical_code: 11.2.0.1.2.01
+  source_code: 11.2.0.1.2.01
+  official_label: Hotel lodging charges
+  hierarchy_level: item
+  parent_code: 11.2.0.1
+  division: Restaurants and accommodation services

@@ -2,12 +2,12 @@
 
 ## Summary of Checks
 
-- **Schema consistency:** All `10` CSV files share the exact 15 expected columns.
-- **Missing required dimensions (`base_year`, `series`, `year`, `month`, `state`, `sector`, `division`):** `0` nulls across all `7265` rows.
-- **Missing numerical measures (`index`, `inflation`):** `0` nulls across all `7265` rows.
+- **Schema consistency:** All `11` CSV files share the exact 15 expected columns.
+- **Missing required dimensions (`base_year`, `series`, `year`, `month`, `state`, `sector`, `division`):** `0` nulls across all `114997` rows.
+- **Missing numerical measures (`index`, `inflation`):** `0` nulls across all `114997` rows.
 - **Missing hierarchy metadata (`group`, `class`, `sub_class`, `item`, `code`):** Expected structural nulls at aggregate levels (`CPI (General)` headline rows have `code = NULL`; `Food and beverages` parent levels have null child columns).
-- **Intra-file duplicates:** `0` across all `10` files.
-- **Cross-file overlaps:** `223` exact overlapping rows across smaller monthly snapshots (`cpi_709`, `cpi_710`, `cpi_711`, `cpi_713` equivalents), with **`0` conflicting values**.
+- **Intra-file duplicates:** `0` across all `11` files.
+- **Cross-file overlaps:** `4451` exact overlapping rows across smaller monthly snapshots (`cpi_709`, `cpi_710`, `cpi_711`, `cpi_713` equivalents), with **`212` conflicting values**.
 
 ## Known Source Limitations & Unresolved Metadata Gaps
 

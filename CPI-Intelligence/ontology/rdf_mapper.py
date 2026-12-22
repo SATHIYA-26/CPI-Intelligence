@@ -9,7 +9,7 @@ import pandas as pd
 import yaml
 
 from backend.config import PROJECT_ROOT
-from backend.data_pipeline import FILE_DESCRIPTIONS, _resolve_parent_canonical_code
+from backend.data_pipeline import FILE_DESCRIPTIONS, _resolve_parent_canonical_code, extract_classification_hierarchy_df
 from backend.ontology_models import CPIModelOntology, TAXONOMY_PATH, load_and_validate_ontology
 
 SAMPLE_TTL_PATH = PROJECT_ROOT / "ontology" / "sample_cpi_semantic.ttl"
@@ -33,12 +33,7 @@ def build_taxonomy_from_master(
     src = master_csv_path or (PROJECT_ROOT / "data" / "processed" / "cpi_master.csv")
     df = pd.read_csv(src, dtype={"code": "string", "canonical_code": "string"})
 
-    cls_df = df[
-        ["canonical_code", "code", "official_label", "hierarchy_level", "division", "group", "class", "sub_class"]
-    ].drop_duplicates()
-
-    level_order = {"headline": 0, "division": 1, "group": 2, "class": 3, "sub_class": 4, "item": 5}
-    cls_df = cls_df.assign(_order=cls_df["hierarchy_level"].map(level_order)).sort_values(["_order", "canonical_code"])
+    cls_df = extract_classification_hierarchy_df(df)
 
     def _none_if_na(val: Any) -> str | None:
         return None if pd.isna(val) else str(val)

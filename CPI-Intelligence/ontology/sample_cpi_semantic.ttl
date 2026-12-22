@@ -17,8 +17,11 @@ cpi:Concept_CPI_GENERAL a skos:Concept ;
     skos:notation "CPI_GENERAL" ;
     skos:prefLabel "CPI (General)"@en ;
     skos:altLabel "general"@en ;
+    skos:altLabel "cpi (general)"@en ;
     skos:altLabel "general cpi"@en ;
     skos:altLabel "headline cpi"@en ;
+    skos:altLabel "headline retail inflation"@en ;
+    skos:altLabel "retail inflation"@en ;
     skos:altLabel "overall cpi"@en ;
     skos:altLabel "general inflation"@en ;
     skos:topConceptOf cpi:MoSPICPIConceptScheme .
@@ -29,10 +32,97 @@ cpi:Concept_01 a skos:Concept ;
     skos:prefLabel "Food and beverages"@en ;
     skos:altLabel "food and beverages"@en ;
     skos:altLabel "food & beverages"@en ;
+    skos:altLabel "division 01"@en ;
+    skos:altLabel "division code 01"@en ;
     skos:topConceptOf cpi:MoSPICPIConceptScheme ;
     skos:narrower cpi:Concept_01_1 ;
     skos:narrower cpi:Concept_01_2 ;
     skos:narrower cpi:Concept_01_3 .
+
+cpi:Concept_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02" ;
+    skos:prefLabel "Paan, tobacco and intoxicants"@en ;
+    skos:topConceptOf cpi:MoSPICPIConceptScheme ;
+    skos:narrower cpi:Concept_02_1 ;
+    skos:narrower cpi:Concept_02_3 .
+
+cpi:Concept_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03" ;
+    skos:prefLabel "Clothing and footwear"@en ;
+    skos:topConceptOf cpi:MoSPICPIConceptScheme ;
+    skos:narrower cpi:Concept_03_1 ;
+    skos:narrower cpi:Concept_03_2 .
+
+cpi:Concept_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04" ;
+    skos:prefLabel "Housing, water, electricity, gas and other fuels"@en ;
+    skos:topConceptOf cpi:MoSPICPIConceptScheme ;
+    skos:narrower cpi:Concept_04_1 ;
+    skos:narrower cpi:Concept_04_3 ;
+    skos:narrower cpi:Concept_04_4 ;
+    skos:narrower cpi:Concept_04_5 .
+
+cpi:Concept_06 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06" ;
+    skos:prefLabel "Health"@en ;
+    skos:topConceptOf cpi:MoSPICPIConceptScheme ;
+    skos:narrower cpi:Concept_06_1 ;
+    skos:narrower cpi:Concept_06_2 ;
+    skos:narrower cpi:Concept_06_3 ;
+    skos:narrower cpi:Concept_06_4 .
+
+cpi:Concept_07 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07" ;
+    skos:prefLabel "Transport"@en ;
+    skos:topConceptOf cpi:MoSPICPIConceptScheme ;
+    skos:narrower cpi:Concept_07_1 ;
+    skos:narrower cpi:Concept_07_2 ;
+    skos:narrower cpi:Concept_07_3 ;
+    skos:narrower cpi:Concept_07_4 .
+
+cpi:Concept_08 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08" ;
+    skos:prefLabel "Information and communication"@en ;
+    skos:topConceptOf cpi:MoSPICPIConceptScheme ;
+    skos:narrower cpi:Concept_08_1 ;
+    skos:narrower cpi:Concept_08_3 .
+
+cpi:Concept_09 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09" ;
+    skos:prefLabel "Recreation, sport and culture"@en ;
+    skos:topConceptOf cpi:MoSPICPIConceptScheme ;
+    skos:narrower cpi:Concept_09_1 ;
+    skos:narrower cpi:Concept_09_2 ;
+    skos:narrower cpi:Concept_09_3 ;
+    skos:narrower cpi:Concept_09_4 ;
+    skos:narrower cpi:Concept_09_5 ;
+    skos:narrower cpi:Concept_09_6 ;
+    skos:narrower cpi:Concept_09_7 .
+
+cpi:Concept_10 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10" ;
+    skos:prefLabel "Education services"@en ;
+    skos:topConceptOf cpi:MoSPICPIConceptScheme ;
+    skos:narrower cpi:Concept_10_1 ;
+    skos:narrower cpi:Concept_10_2 ;
+    skos:narrower cpi:Concept_10_4 ;
+    skos:narrower cpi:Concept_10_5 .
+
+cpi:Concept_11 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "11" ;
+    skos:prefLabel "Restaurants and accommodation services"@en ;
+    skos:topConceptOf cpi:MoSPICPIConceptScheme ;
+    skos:narrower cpi:Concept_11_1 ;
+    skos:narrower cpi:Concept_11_2 .
 
 cpi:Concept_01_1 a skos:Concept ;
     skos:inScheme cpi:MoSPICPIConceptScheme ;
@@ -69,6 +159,253 @@ cpi:Concept_01_3 a skos:Concept ;
     skos:prefLabel "Services for processing primary goods for food"@en ;
     skos:broader cpi:Concept_01 ;
     skos:narrower cpi:Concept_01_3_0 .
+
+cpi:Concept_02_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1" ;
+    skos:prefLabel "Alcoholic beverages"@en ;
+    skos:broader cpi:Concept_02 ;
+    skos:narrower cpi:Concept_02_1_1 ;
+    skos:narrower cpi:Concept_02_1_2 ;
+    skos:narrower cpi:Concept_02_1_3 ;
+    skos:narrower cpi:Concept_02_1_9 .
+
+cpi:Concept_02_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3" ;
+    skos:prefLabel "Paan and tobacco"@en ;
+    skos:broader cpi:Concept_02 ;
+    skos:narrower cpi:Concept_02_3_0 .
+
+cpi:Concept_03_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1" ;
+    skos:prefLabel "Clothing"@en ;
+    skos:broader cpi:Concept_03 ;
+    skos:narrower cpi:Concept_03_1_1 ;
+    skos:narrower cpi:Concept_03_1_2 ;
+    skos:narrower cpi:Concept_03_1_3 ;
+    skos:narrower cpi:Concept_03_1_4 .
+
+cpi:Concept_03_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.2" ;
+    skos:prefLabel "Footwear"@en ;
+    skos:broader cpi:Concept_03 ;
+    skos:narrower cpi:Concept_03_2_1 .
+
+cpi:Concept_04_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.1" ;
+    skos:prefLabel "Actual rental payments made for housing"@en ;
+    skos:broader cpi:Concept_04 ;
+    skos:narrower cpi:Concept_04_1_1 .
+
+cpi:Concept_04_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.3" ;
+    skos:prefLabel "Maintenance, repair and security of the dwelling"@en ;
+    skos:broader cpi:Concept_04 ;
+    skos:narrower cpi:Concept_04_3_1 ;
+    skos:narrower cpi:Concept_04_3_2 .
+
+cpi:Concept_04_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.4" ;
+    skos:prefLabel "Water supply and miscellaneous services relating to the dwelling"@en ;
+    skos:broader cpi:Concept_04 ;
+    skos:narrower cpi:Concept_04_4_1 ;
+    skos:narrower cpi:Concept_04_4_4 .
+
+cpi:Concept_04_5 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5" ;
+    skos:prefLabel "Electricity, gas and other fuels"@en ;
+    skos:broader cpi:Concept_04 ;
+    skos:narrower cpi:Concept_04_5_1 ;
+    skos:narrower cpi:Concept_04_5_2 ;
+    skos:narrower cpi:Concept_04_5_3 ;
+    skos:narrower cpi:Concept_04_5_4 .
+
+cpi:Concept_06_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1" ;
+    skos:prefLabel "Medicines and health products"@en ;
+    skos:broader cpi:Concept_06 ;
+    skos:narrower cpi:Concept_06_1_1 ;
+    skos:narrower cpi:Concept_06_1_2 ;
+    skos:narrower cpi:Concept_06_1_3 .
+
+cpi:Concept_06_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.2" ;
+    skos:prefLabel "Outpatient care services"@en ;
+    skos:broader cpi:Concept_06 ;
+    skos:narrower cpi:Concept_06_2_3 .
+
+cpi:Concept_06_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.3" ;
+    skos:prefLabel "Inpatient care services"@en ;
+    skos:broader cpi:Concept_06 ;
+    skos:narrower cpi:Concept_06_3_1 .
+
+cpi:Concept_06_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.4" ;
+    skos:prefLabel "Other health services"@en ;
+    skos:broader cpi:Concept_06 ;
+    skos:narrower cpi:Concept_06_4_1 .
+
+cpi:Concept_07_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.1" ;
+    skos:prefLabel "Purchase of vehicles"@en ;
+    skos:broader cpi:Concept_07 ;
+    skos:narrower cpi:Concept_07_1_1 ;
+    skos:narrower cpi:Concept_07_1_2 ;
+    skos:narrower cpi:Concept_07_1_3 .
+
+cpi:Concept_07_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2" ;
+    skos:prefLabel "Operation of personal transport equipment"@en ;
+    skos:broader cpi:Concept_07 ;
+    skos:narrower cpi:Concept_07_2_1 ;
+    skos:narrower cpi:Concept_07_2_2 .
+
+cpi:Concept_07_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3" ;
+    skos:prefLabel "Passenger transport services"@en ;
+    skos:broader cpi:Concept_07 ;
+    skos:narrower cpi:Concept_07_3_1 ;
+    skos:narrower cpi:Concept_07_3_2 ;
+    skos:narrower cpi:Concept_07_3_3 ;
+    skos:narrower cpi:Concept_07_3_4 .
+
+cpi:Concept_07_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.4" ;
+    skos:prefLabel "Transport services for goods"@en ;
+    skos:broader cpi:Concept_07 ;
+    skos:narrower cpi:Concept_07_4_1 .
+
+cpi:Concept_08_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1" ;
+    skos:prefLabel "Information and communication equipment"@en ;
+    skos:broader cpi:Concept_08 ;
+    skos:narrower cpi:Concept_08_1_1 ;
+    skos:narrower cpi:Concept_08_1_2 ;
+    skos:narrower cpi:Concept_08_1_3 ;
+    skos:narrower cpi:Concept_08_1_4 ;
+    skos:narrower cpi:Concept_08_1_5 .
+
+cpi:Concept_08_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3" ;
+    skos:prefLabel "Information and communication services"@en ;
+    skos:broader cpi:Concept_08 ;
+    skos:narrower cpi:Concept_08_3_3 ;
+    skos:narrower cpi:Concept_08_3_4 ;
+    skos:narrower cpi:Concept_08_3_9 .
+
+cpi:Concept_09_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.1" ;
+    skos:prefLabel "Recreational durables"@en ;
+    skos:broader cpi:Concept_09 ;
+    skos:narrower cpi:Concept_09_1_1 .
+
+cpi:Concept_09_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.2" ;
+    skos:prefLabel "Other recreational goods"@en ;
+    skos:broader cpi:Concept_09 ;
+    skos:narrower cpi:Concept_09_2_1 ;
+    skos:narrower cpi:Concept_09_2_2 .
+
+cpi:Concept_09_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.3" ;
+    skos:prefLabel "Garden products and pets"@en ;
+    skos:broader cpi:Concept_09 ;
+    skos:narrower cpi:Concept_09_3_1 ;
+    skos:narrower cpi:Concept_09_3_2 .
+
+cpi:Concept_09_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.4" ;
+    skos:prefLabel "Recreational services"@en ;
+    skos:broader cpi:Concept_09 ;
+    skos:narrower cpi:Concept_09_4_6 .
+
+cpi:Concept_09_5 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.5" ;
+    skos:prefLabel "Cultural goods"@en ;
+    skos:broader cpi:Concept_09 ;
+    skos:narrower cpi:Concept_09_5_1 .
+
+cpi:Concept_09_6 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.6" ;
+    skos:prefLabel "Cultural services"@en ;
+    skos:broader cpi:Concept_09 ;
+    skos:narrower cpi:Concept_09_6_1 ;
+    skos:narrower cpi:Concept_09_6_3 .
+
+cpi:Concept_09_7 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.7" ;
+    skos:prefLabel "Newspapers, books and stationery"@en ;
+    skos:broader cpi:Concept_09 ;
+    skos:narrower cpi:Concept_09_7_1 ;
+    skos:narrower cpi:Concept_09_7_2 ;
+    skos:narrower cpi:Concept_09_7_4 .
+
+cpi:Concept_10_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.1" ;
+    skos:prefLabel "Early childhood and primary education"@en ;
+    skos:broader cpi:Concept_10 ;
+    skos:narrower cpi:Concept_10_1_0 .
+
+cpi:Concept_10_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.2" ;
+    skos:prefLabel "Secondary education"@en ;
+    skos:broader cpi:Concept_10 ;
+    skos:narrower cpi:Concept_10_2_0 .
+
+cpi:Concept_10_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.4" ;
+    skos:prefLabel "Higher education"@en ;
+    skos:broader cpi:Concept_10 ;
+    skos:narrower cpi:Concept_10_4_0 .
+
+cpi:Concept_10_5 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.5" ;
+    skos:prefLabel "Education not defined by level"@en ;
+    skos:broader cpi:Concept_10 ;
+    skos:narrower cpi:Concept_10_5_0 .
+
+cpi:Concept_11_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "11.1" ;
+    skos:prefLabel "Food and beverage serving services"@en ;
+    skos:broader cpi:Concept_11 ;
+    skos:narrower cpi:Concept_11_1_1 .
+
+cpi:Concept_11_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "11.2" ;
+    skos:prefLabel "Accommodation services"@en ;
+    skos:broader cpi:Concept_11 ;
+    skos:narrower cpi:Concept_11_2_0 .
 
 cpi:Concept_01_1_1 a skos:Concept ;
     skos:inScheme cpi:MoSPICPIConceptScheme ;
@@ -139,6 +476,9 @@ cpi:Concept_01_1_7 a skos:Concept ;
     skos:notation "01.1.7" ;
     skos:prefLabel "Vegetables, tubers, plantains, cooking bananas and pulses"@en ;
     skos:altLabel "vegetables and pulses"@en ;
+    skos:altLabel "vegetables"@en ;
+    skos:altLabel "vegetable"@en ;
+    skos:altLabel "veggies"@en ;
     skos:broader cpi:Concept_01_1 ;
     skos:narrower cpi:Concept_01_1_7_1 ;
     skos:narrower cpi:Concept_01_1_7_2 ;
@@ -225,6 +565,459 @@ cpi:Concept_01_3_0 a skos:Concept ;
     skos:prefLabel "Services for processing primary goods for food"@en ;
     skos:broader cpi:Concept_01_3 ;
     skos:narrower cpi:Concept_01_3_0_0 .
+
+cpi:Concept_02_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.1" ;
+    skos:prefLabel "Spirits and liquors"@en ;
+    skos:broader cpi:Concept_02_1 ;
+    skos:narrower cpi:Concept_02_1_1_0 .
+
+cpi:Concept_02_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.2" ;
+    skos:prefLabel "Wine"@en ;
+    skos:broader cpi:Concept_02_1 ;
+    skos:narrower cpi:Concept_02_1_2_2 .
+
+cpi:Concept_02_1_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.3" ;
+    skos:prefLabel "Beer"@en ;
+    skos:broader cpi:Concept_02_1 ;
+    skos:narrower cpi:Concept_02_1_3_0 .
+
+cpi:Concept_02_1_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.9" ;
+    skos:prefLabel "Other alcoholic beverages"@en ;
+    skos:broader cpi:Concept_02_1 ;
+    skos:narrower cpi:Concept_02_1_9_0 .
+
+cpi:Concept_02_3_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0" ;
+    skos:prefLabel "Paan and other tobacco products"@en ;
+    skos:broader cpi:Concept_02_3 ;
+    skos:narrower cpi:Concept_02_3_0_1 ;
+    skos:narrower cpi:Concept_02_3_0_2 ;
+    skos:narrower cpi:Concept_02_3_0_9 .
+
+cpi:Concept_03_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.1" ;
+    skos:prefLabel "Clothing materials"@en ;
+    skos:broader cpi:Concept_03_1 ;
+    skos:narrower cpi:Concept_03_1_1_0 .
+
+cpi:Concept_03_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2" ;
+    skos:prefLabel "Garments"@en ;
+    skos:broader cpi:Concept_03_1 ;
+    skos:narrower cpi:Concept_03_1_2_1 ;
+    skos:narrower cpi:Concept_03_1_2_2 ;
+    skos:narrower cpi:Concept_03_1_2_3 ;
+    skos:narrower cpi:Concept_03_1_2_4 .
+
+cpi:Concept_03_1_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.3" ;
+    skos:prefLabel "Other articles of clothing and clothing accessories"@en ;
+    skos:broader cpi:Concept_03_1 ;
+    skos:narrower cpi:Concept_03_1_3_1 .
+
+cpi:Concept_03_1_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.4" ;
+    skos:prefLabel "Cleaning, ironing, dry cleaning, dyeing, repair, tailoring and hire of clothing"@en ;
+    skos:broader cpi:Concept_03_1 ;
+    skos:narrower cpi:Concept_03_1_4_1 ;
+    skos:narrower cpi:Concept_03_1_4_2 .
+
+cpi:Concept_03_2_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.2.1" ;
+    skos:prefLabel "Shoes and other footwear"@en ;
+    skos:broader cpi:Concept_03_2 ;
+    skos:narrower cpi:Concept_03_2_1_1 ;
+    skos:narrower cpi:Concept_03_2_1_2 ;
+    skos:narrower cpi:Concept_03_2_1_3 .
+
+cpi:Concept_04_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.1.1" ;
+    skos:prefLabel "Actual rental payments made by tenants for main residence"@en ;
+    skos:broader cpi:Concept_04_1 ;
+    skos:narrower cpi:Concept_04_1_1_0 .
+
+cpi:Concept_04_3_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.3.1" ;
+    skos:prefLabel "Security equipment and materials for dwelling maintenance and repair"@en ;
+    skos:broader cpi:Concept_04_3 ;
+    skos:narrower cpi:Concept_04_3_1_1 .
+
+cpi:Concept_04_3_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.3.2" ;
+    skos:prefLabel "Services for the maintenance, repair and security of the dwelling"@en ;
+    skos:broader cpi:Concept_04_3 ;
+    skos:narrower cpi:Concept_04_3_2_0 .
+
+cpi:Concept_04_4_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.4.1" ;
+    skos:prefLabel "Water supply"@en ;
+    skos:broader cpi:Concept_04_4 ;
+    skos:narrower cpi:Concept_04_4_1_1 .
+
+cpi:Concept_04_4_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.4.4" ;
+    skos:prefLabel "Other services related to the dwelling"@en ;
+    skos:broader cpi:Concept_04_4 ;
+    skos:narrower cpi:Concept_04_4_4_9 .
+
+cpi:Concept_04_5_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.1" ;
+    skos:prefLabel "Electricity"@en ;
+    skos:broader cpi:Concept_04_5 ;
+    skos:narrower cpi:Concept_04_5_1_0 .
+
+cpi:Concept_04_5_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.2" ;
+    skos:prefLabel "Gas"@en ;
+    skos:broader cpi:Concept_04_5 ;
+    skos:narrower cpi:Concept_04_5_2_2 .
+
+cpi:Concept_04_5_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.3" ;
+    skos:prefLabel "Liquid fuels"@en ;
+    skos:broader cpi:Concept_04_5 ;
+    skos:narrower cpi:Concept_04_5_3_0 .
+
+cpi:Concept_04_5_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.4" ;
+    skos:prefLabel "Solid fuels"@en ;
+    skos:broader cpi:Concept_04_5 ;
+    skos:narrower cpi:Concept_04_5_4_1 ;
+    skos:narrower cpi:Concept_04_5_4_2 ;
+    skos:narrower cpi:Concept_04_5_4_3 ;
+    skos:narrower cpi:Concept_04_5_4_9 .
+
+cpi:Concept_06_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.1" ;
+    skos:prefLabel "Medicines"@en ;
+    skos:broader cpi:Concept_06_1 ;
+    skos:narrower cpi:Concept_06_1_1_1 ;
+    skos:narrower cpi:Concept_06_1_1_2 .
+
+cpi:Concept_06_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.2" ;
+    skos:prefLabel "Medical products"@en ;
+    skos:broader cpi:Concept_06_1 ;
+    skos:narrower cpi:Concept_06_1_2_1 ;
+    skos:narrower cpi:Concept_06_1_2_2 ;
+    skos:narrower cpi:Concept_06_1_2_3 .
+
+cpi:Concept_06_1_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.3" ;
+    skos:prefLabel "Assistive products"@en ;
+    skos:broader cpi:Concept_06_1 ;
+    skos:narrower cpi:Concept_06_1_3_1 ;
+    skos:narrower cpi:Concept_06_1_3_2 ;
+    skos:narrower cpi:Concept_06_1_3_3 .
+
+cpi:Concept_06_2_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.2.3" ;
+    skos:prefLabel "Other outpatient care services"@en ;
+    skos:broader cpi:Concept_06_2 ;
+    skos:narrower cpi:Concept_06_2_3_1 .
+
+cpi:Concept_06_3_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.3.1" ;
+    skos:prefLabel "Inpatient curative and rehabilitative services"@en ;
+    skos:broader cpi:Concept_06_3 ;
+    skos:narrower cpi:Concept_06_3_1_0 .
+
+cpi:Concept_06_4_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.4.1" ;
+    skos:prefLabel "Diagnostic imaging services and medical laboratory services"@en ;
+    skos:broader cpi:Concept_06_4 ;
+    skos:narrower cpi:Concept_06_4_1_0 .
+
+cpi:Concept_07_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.1.1" ;
+    skos:prefLabel "Motor cars"@en ;
+    skos:broader cpi:Concept_07_1 ;
+    skos:narrower cpi:Concept_07_1_1_1 .
+
+cpi:Concept_07_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.1.2" ;
+    skos:prefLabel "Motorcycles"@en ;
+    skos:broader cpi:Concept_07_1 ;
+    skos:narrower cpi:Concept_07_1_2_0 .
+
+cpi:Concept_07_1_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.1.3" ;
+    skos:prefLabel "Bicycles"@en ;
+    skos:broader cpi:Concept_07_1 ;
+    skos:narrower cpi:Concept_07_1_3_0 .
+
+cpi:Concept_07_2_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.1" ;
+    skos:prefLabel "Parts and accessories for personal transport equipment"@en ;
+    skos:broader cpi:Concept_07_2 ;
+    skos:narrower cpi:Concept_07_2_1_1 ;
+    skos:narrower cpi:Concept_07_2_1_2 ;
+    skos:narrower cpi:Concept_07_2_1_3 .
+
+cpi:Concept_07_2_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.2" ;
+    skos:prefLabel "Fuels and lubricants for personal transport equipment"@en ;
+    skos:broader cpi:Concept_07_2 ;
+    skos:narrower cpi:Concept_07_2_2_1 ;
+    skos:narrower cpi:Concept_07_2_2_2 ;
+    skos:narrower cpi:Concept_07_2_2_3 .
+
+cpi:Concept_07_3_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.1" ;
+    skos:prefLabel "Passenger transport by railway"@en ;
+    skos:broader cpi:Concept_07_3 ;
+    skos:narrower cpi:Concept_07_3_1_1 ;
+    skos:narrower cpi:Concept_07_3_1_2 .
+
+cpi:Concept_07_3_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2" ;
+    skos:prefLabel "Passenger transport by road"@en ;
+    skos:broader cpi:Concept_07_3 ;
+    skos:narrower cpi:Concept_07_3_2_1 ;
+    skos:narrower cpi:Concept_07_3_2_2 ;
+    skos:narrower cpi:Concept_07_3_2_3 ;
+    skos:narrower cpi:Concept_07_3_2_9 .
+
+cpi:Concept_07_3_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.3" ;
+    skos:prefLabel "Passenger transport by air"@en ;
+    skos:broader cpi:Concept_07_3 ;
+    skos:narrower cpi:Concept_07_3_3_1 .
+
+cpi:Concept_07_3_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.4" ;
+    skos:prefLabel "Passenger transport by sea and inland waterway"@en ;
+    skos:broader cpi:Concept_07_3 ;
+    skos:narrower cpi:Concept_07_3_4_0 .
+
+cpi:Concept_07_4_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.4.1" ;
+    skos:prefLabel "Postal and courier services"@en ;
+    skos:broader cpi:Concept_07_4 ;
+    skos:narrower cpi:Concept_07_4_1_2 .
+
+cpi:Concept_08_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.1" ;
+    skos:prefLabel "Telephone instrument (landline)"@en ;
+    skos:broader cpi:Concept_08_1 ;
+    skos:narrower cpi:Concept_08_1_1_0 .
+
+cpi:Concept_08_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.2" ;
+    skos:prefLabel "Mobile handset"@en ;
+    skos:broader cpi:Concept_08_1 ;
+    skos:narrower cpi:Concept_08_1_2_0 .
+
+cpi:Concept_08_1_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.3" ;
+    skos:prefLabel "Information processing equipment"@en ;
+    skos:broader cpi:Concept_08_1 ;
+    skos:narrower cpi:Concept_08_1_3_1 .
+
+cpi:Concept_08_1_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.4" ;
+    skos:prefLabel "Audio-visual devices"@en ;
+    skos:broader cpi:Concept_08_1 ;
+    skos:narrower cpi:Concept_08_1_4_0 .
+
+cpi:Concept_08_1_5 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.5" ;
+    skos:prefLabel "Unrecorded recording media"@en ;
+    skos:broader cpi:Concept_08_1 ;
+    skos:narrower cpi:Concept_08_1_5_0 .
+
+cpi:Concept_08_3_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3.3" ;
+    skos:prefLabel "Internet access provision services and online storage services"@en ;
+    skos:broader cpi:Concept_08_3 ;
+    skos:narrower cpi:Concept_08_3_3_0 .
+
+cpi:Concept_08_3_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3.4" ;
+    skos:prefLabel "Telephone charges: mobile and landline"@en ;
+    skos:broader cpi:Concept_08_3 ;
+    skos:narrower cpi:Concept_08_3_4_0 .
+
+cpi:Concept_08_3_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3.9" ;
+    skos:prefLabel "Other information and communication services"@en ;
+    skos:broader cpi:Concept_08_3 ;
+    skos:narrower cpi:Concept_08_3_9_2 .
+
+cpi:Concept_09_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.1.1" ;
+    skos:prefLabel "Photographic and cinematographic equipment and optical instruments"@en ;
+    skos:broader cpi:Concept_09_1 ;
+    skos:narrower cpi:Concept_09_1_1_1 .
+
+cpi:Concept_09_2_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.2.1" ;
+    skos:prefLabel "Games, toys and hobby-related articles"@en ;
+    skos:broader cpi:Concept_09_2 ;
+    skos:narrower cpi:Concept_09_2_1_1 .
+
+cpi:Concept_09_2_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.2.2" ;
+    skos:prefLabel "Sporting, camping and open-air recreation equipment"@en ;
+    skos:broader cpi:Concept_09_2 ;
+    skos:narrower cpi:Concept_09_2_2_1 .
+
+cpi:Concept_09_3_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.3.1" ;
+    skos:prefLabel "Garden products, plants and flowers"@en ;
+    skos:broader cpi:Concept_09_3 ;
+    skos:narrower cpi:Concept_09_3_1_2 .
+
+cpi:Concept_09_3_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.3.2" ;
+    skos:prefLabel "Pets and pet products"@en ;
+    skos:broader cpi:Concept_09_3 ;
+    skos:narrower cpi:Concept_09_3_2_1 .
+
+cpi:Concept_09_4_6 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.4.6" ;
+    skos:prefLabel "Recreational and sporting services"@en ;
+    skos:broader cpi:Concept_09_4 ;
+    skos:narrower cpi:Concept_09_4_6_1 ;
+    skos:narrower cpi:Concept_09_4_6_2 .
+
+cpi:Concept_09_5_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.5.1" ;
+    skos:prefLabel "Musical instruments"@en ;
+    skos:broader cpi:Concept_09_5 ;
+    skos:narrower cpi:Concept_09_5_1_0 .
+
+cpi:Concept_09_6_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.6.1" ;
+    skos:prefLabel "Services provided by cinemas, theatres and concert venues"@en ;
+    skos:broader cpi:Concept_09_6 ;
+    skos:narrower cpi:Concept_09_6_1_0 .
+
+cpi:Concept_09_6_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.6.3" ;
+    skos:prefLabel "Photographic services"@en ;
+    skos:broader cpi:Concept_09_6 ;
+    skos:narrower cpi:Concept_09_6_3_0 .
+
+cpi:Concept_09_7_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.7.1" ;
+    skos:prefLabel "Books"@en ;
+    skos:broader cpi:Concept_09_7 ;
+    skos:narrower cpi:Concept_09_7_1_1 .
+
+cpi:Concept_09_7_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.7.2" ;
+    skos:prefLabel "Newspapers and periodicals"@en ;
+    skos:broader cpi:Concept_09_7 ;
+    skos:narrower cpi:Concept_09_7_2_1 .
+
+cpi:Concept_09_7_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.7.4" ;
+    skos:prefLabel "Stationery and drawing materials"@en ;
+    skos:broader cpi:Concept_09_7 ;
+    skos:narrower cpi:Concept_09_7_4_0 .
+
+cpi:Concept_10_1_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.1.0" ;
+    skos:prefLabel "Early childhood and primary education"@en ;
+    skos:broader cpi:Concept_10_1 ;
+    skos:narrower cpi:Concept_10_1_0_2 .
+
+cpi:Concept_10_2_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.2.0" ;
+    skos:prefLabel "Secondary education"@en ;
+    skos:broader cpi:Concept_10_2 ;
+    skos:narrower cpi:Concept_10_2_0_0 .
+
+cpi:Concept_10_4_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.4.0" ;
+    skos:prefLabel "Higher education"@en ;
+    skos:broader cpi:Concept_10_4 ;
+    skos:narrower cpi:Concept_10_4_0_0 .
+
+cpi:Concept_10_5_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.5.0" ;
+    skos:prefLabel "Education not defined by level"@en ;
+    skos:broader cpi:Concept_10_5 ;
+    skos:narrower cpi:Concept_10_5_0_1 .
+
+cpi:Concept_11_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "11.1.1" ;
+    skos:prefLabel "Restaurants, cafés and the like"@en ;
+    skos:broader cpi:Concept_11_1 ;
+    skos:narrower cpi:Concept_11_1_1_1 ;
+    skos:narrower cpi:Concept_11_1_1_2 .
+
+cpi:Concept_11_2_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "11.2.0" ;
+    skos:prefLabel "Accommodation services"@en ;
+    skos:broader cpi:Concept_11_2 ;
+    skos:narrower cpi:Concept_11_2_0_1 .
 
 cpi:Concept_01_1_1_1 a skos:Concept ;
     skos:inScheme cpi:MoSPICPIConceptScheme ;
@@ -599,6 +1392,7 @@ cpi:Concept_01_1_9_4 a skos:Concept ;
     skos:notation "01.1.9.4" ;
     skos:prefLabel "Spices, culinary herbs and seeds"@en ;
     skos:altLabel "spices"@en ;
+    skos:altLabel "spice"@en ;
     skos:broader cpi:Concept_01_1_9 ;
     skos:narrower cpi:Concept_01_1_9_4_1_01 ;
     skos:narrower cpi:Concept_01_1_9_4_1_02 ;
@@ -677,6 +1471,652 @@ cpi:Concept_01_3_0_0 a skos:Concept ;
     skos:prefLabel "Services for processing primary goods for food"@en ;
     skos:broader cpi:Concept_01_3_0 ;
     skos:narrower cpi:Concept_01_3_0_0_2_01 .
+
+cpi:Concept_02_1_1_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.1.0" ;
+    skos:prefLabel "Spirits and liquors"@en ;
+    skos:broader cpi:Concept_02_1_1 ;
+    skos:narrower cpi:Concept_02_1_1_0_1_01 ;
+    skos:narrower cpi:Concept_02_1_1_0_1_02 .
+
+cpi:Concept_02_1_2_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.2.2" ;
+    skos:prefLabel "Wine from other sources"@en ;
+    skos:broader cpi:Concept_02_1_2 ;
+    skos:narrower cpi:Concept_02_1_2_2_1_01 .
+
+cpi:Concept_02_1_3_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.3.0" ;
+    skos:prefLabel "Beer"@en ;
+    skos:broader cpi:Concept_02_1_3 ;
+    skos:narrower cpi:Concept_02_1_3_0_1_01 .
+
+cpi:Concept_02_1_9_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.9.0" ;
+    skos:prefLabel "Other alcoholic beverages"@en ;
+    skos:broader cpi:Concept_02_1_9 ;
+    skos:narrower cpi:Concept_02_1_9_0_1_01 .
+
+cpi:Concept_02_3_0_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.1" ;
+    skos:prefLabel "Cigarettes"@en ;
+    skos:broader cpi:Concept_02_3_0 ;
+    skos:narrower cpi:Concept_02_3_0_1_1_01 .
+
+cpi:Concept_02_3_0_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.2" ;
+    skos:prefLabel "Cigars"@en ;
+    skos:broader cpi:Concept_02_3_0 ;
+    skos:narrower cpi:Concept_02_3_0_2_1_01 .
+
+cpi:Concept_02_3_0_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.9" ;
+    skos:prefLabel "Paan and other tobacco products"@en ;
+    skos:broader cpi:Concept_02_3_0 ;
+    skos:narrower cpi:Concept_02_3_0_9_1_01 ;
+    skos:narrower cpi:Concept_02_3_0_9_1_02 ;
+    skos:narrower cpi:Concept_02_3_0_9_1_03 ;
+    skos:narrower cpi:Concept_02_3_0_9_1_04 ;
+    skos:narrower cpi:Concept_02_3_0_9_1_05 ;
+    skos:narrower cpi:Concept_02_3_0_9_1_06 ;
+    skos:narrower cpi:Concept_02_3_0_9_1_07 ;
+    skos:narrower cpi:Concept_02_3_0_9_1_08 ;
+    skos:narrower cpi:Concept_02_3_0_9_1_09 .
+
+cpi:Concept_03_1_1_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.1.0" ;
+    skos:prefLabel "Clothing materials"@en ;
+    skos:broader cpi:Concept_03_1_1 ;
+    skos:narrower cpi:Concept_03_1_1_0_1_01 .
+
+cpi:Concept_03_1_2_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.1" ;
+    skos:prefLabel "Garments for men or boys"@en ;
+    skos:broader cpi:Concept_03_1_2 ;
+    skos:narrower cpi:Concept_03_1_2_1_1_01 ;
+    skos:narrower cpi:Concept_03_1_2_1_1_02 ;
+    skos:narrower cpi:Concept_03_1_2_1_1_03 ;
+    skos:narrower cpi:Concept_03_1_2_1_1_04 ;
+    skos:narrower cpi:Concept_03_1_2_1_1_05 .
+
+cpi:Concept_03_1_2_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.2" ;
+    skos:prefLabel "Garments for women or girls"@en ;
+    skos:broader cpi:Concept_03_1_2 ;
+    skos:narrower cpi:Concept_03_1_2_2_1_01 ;
+    skos:narrower cpi:Concept_03_1_2_2_1_02 ;
+    skos:narrower cpi:Concept_03_1_2_2_1_03 ;
+    skos:narrower cpi:Concept_03_1_2_2_1_04 ;
+    skos:narrower cpi:Concept_03_1_2_2_1_05 .
+
+cpi:Concept_03_1_2_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.3" ;
+    skos:prefLabel "Garments for infants (under 2 years of age)"@en ;
+    skos:broader cpi:Concept_03_1_2 ;
+    skos:narrower cpi:Concept_03_1_2_3_1_01 .
+
+cpi:Concept_03_1_2_4 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.4" ;
+    skos:prefLabel "School uniforms"@en ;
+    skos:broader cpi:Concept_03_1_2 ;
+    skos:narrower cpi:Concept_03_1_2_4_1_01 .
+
+cpi:Concept_03_1_3_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.3.1" ;
+    skos:prefLabel "Other articles of clothing"@en ;
+    skos:broader cpi:Concept_03_1_3 ;
+    skos:narrower cpi:Concept_03_1_3_1_1_01 ;
+    skos:narrower cpi:Concept_03_1_3_1_1_02 ;
+    skos:narrower cpi:Concept_03_1_3_1_1_03 .
+
+cpi:Concept_03_1_4_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.4.1" ;
+    skos:prefLabel "Cleaning, ironing, dry cleaning and dyeing of clothing"@en ;
+    skos:broader cpi:Concept_03_1_4 ;
+    skos:narrower cpi:Concept_03_1_4_1_2_01 .
+
+cpi:Concept_03_1_4_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.4.2" ;
+    skos:prefLabel "Repair, tailoring and hire of clothing"@en ;
+    skos:broader cpi:Concept_03_1_4 ;
+    skos:narrower cpi:Concept_03_1_4_2_2_01 .
+
+cpi:Concept_03_2_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.2.1.1" ;
+    skos:prefLabel "Footwear for men"@en ;
+    skos:broader cpi:Concept_03_2_1 ;
+    skos:narrower cpi:Concept_03_2_1_1_1_01 .
+
+cpi:Concept_03_2_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.2.1.2" ;
+    skos:prefLabel "Footwear for women"@en ;
+    skos:broader cpi:Concept_03_2_1 ;
+    skos:narrower cpi:Concept_03_2_1_2_1_01 .
+
+cpi:Concept_03_2_1_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.2.1.3" ;
+    skos:prefLabel "Footwear for infants and children"@en ;
+    skos:broader cpi:Concept_03_2_1 ;
+    skos:narrower cpi:Concept_03_2_1_3_1_01 .
+
+cpi:Concept_04_1_1_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.1.1.0" ;
+    skos:prefLabel "Actual rental payments made by tenants for main residence"@en ;
+    skos:broader cpi:Concept_04_1_1 ;
+    skos:narrower cpi:Concept_04_1_1_0_2_01 .
+
+cpi:Concept_04_3_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.3.1.1" ;
+    skos:prefLabel "Materials for the maintenance and repair of the dwelling"@en ;
+    skos:broader cpi:Concept_04_3_1 ;
+    skos:narrower cpi:Concept_04_3_1_1_1_01 .
+
+cpi:Concept_04_3_2_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.3.2.0" ;
+    skos:prefLabel "Services for the maintenance, repair and security of the dwelling"@en ;
+    skos:broader cpi:Concept_04_3_2 ;
+    skos:narrower cpi:Concept_04_3_2_0_2_01 ;
+    skos:narrower cpi:Concept_04_3_2_0_2_02 ;
+    skos:narrower cpi:Concept_04_3_2_0_2_03 ;
+    skos:narrower cpi:Concept_04_3_2_0_2_04 .
+
+cpi:Concept_04_4_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.4.1.1" ;
+    skos:prefLabel "Water charges"@en ;
+    skos:broader cpi:Concept_04_4_1 ;
+    skos:narrower cpi:Concept_04_4_1_1_2_01 .
+
+cpi:Concept_04_4_4_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.4.4.9" ;
+    skos:prefLabel "Other services related to the dwelling n.e.c."@en ;
+    skos:broader cpi:Concept_04_4_4 ;
+    skos:narrower cpi:Concept_04_4_4_9_2_01 .
+
+cpi:Concept_04_5_1_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.1.0" ;
+    skos:prefLabel "Electricity"@en ;
+    skos:broader cpi:Concept_04_5_1 ;
+    skos:narrower cpi:Concept_04_5_1_0_2_01 .
+
+cpi:Concept_04_5_2_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.2.2" ;
+    skos:prefLabel "LPG Cylinders and Piped natural gas"@en ;
+    skos:broader cpi:Concept_04_5_2 ;
+    skos:narrower cpi:Concept_04_5_2_2_1_01 .
+
+cpi:Concept_04_5_3_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.3.0" ;
+    skos:prefLabel "Liquid fuels"@en ;
+    skos:broader cpi:Concept_04_5_3 ;
+    skos:narrower cpi:Concept_04_5_3_0_1_01 ;
+    skos:narrower cpi:Concept_04_5_3_0_1_02 .
+
+cpi:Concept_04_5_4_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.4.1" ;
+    skos:prefLabel "Coal"@en ;
+    skos:broader cpi:Concept_04_5_4 ;
+    skos:narrower cpi:Concept_04_5_4_1_1_01 .
+
+cpi:Concept_04_5_4_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.4.2" ;
+    skos:prefLabel "Firewood and chips"@en ;
+    skos:broader cpi:Concept_04_5_4 ;
+    skos:narrower cpi:Concept_04_5_4_2_1_01 .
+
+cpi:Concept_04_5_4_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.4.3" ;
+    skos:prefLabel "Charcoal"@en ;
+    skos:broader cpi:Concept_04_5_4 ;
+    skos:narrower cpi:Concept_04_5_4_3_1_01 .
+
+cpi:Concept_04_5_4_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.4.9" ;
+    skos:prefLabel "Other solid fuels"@en ;
+    skos:broader cpi:Concept_04_5_4 ;
+    skos:narrower cpi:Concept_04_5_4_9_1_01 ;
+    skos:narrower cpi:Concept_04_5_4_9_1_02 .
+
+cpi:Concept_06_1_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.1.1" ;
+    skos:prefLabel "Medicines and vaccines"@en ;
+    skos:broader cpi:Concept_06_1_1 ;
+    skos:narrower cpi:Concept_06_1_1_1_1_01 .
+
+cpi:Concept_06_1_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.1.2" ;
+    skos:prefLabel "Health supplements"@en ;
+    skos:broader cpi:Concept_06_1_1 ;
+    skos:narrower cpi:Concept_06_1_1_2_1_01 .
+
+cpi:Concept_06_1_2_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.2.1" ;
+    skos:prefLabel "Medical diagnostic products"@en ;
+    skos:broader cpi:Concept_06_1_2 ;
+    skos:narrower cpi:Concept_06_1_2_1_1_01 .
+
+cpi:Concept_06_1_2_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.2.2" ;
+    skos:prefLabel "Family planning devices"@en ;
+    skos:broader cpi:Concept_06_1_2 ;
+    skos:narrower cpi:Concept_06_1_2_2_1_01 .
+
+cpi:Concept_06_1_2_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.2.3" ;
+    skos:prefLabel "Treatment devices for personal use"@en ;
+    skos:broader cpi:Concept_06_1_2 ;
+    skos:narrower cpi:Concept_06_1_2_3_1_01 .
+
+cpi:Concept_06_1_3_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.3.1" ;
+    skos:prefLabel "Assistive products for vision"@en ;
+    skos:broader cpi:Concept_06_1_3 ;
+    skos:narrower cpi:Concept_06_1_3_1_1_01 .
+
+cpi:Concept_06_1_3_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.3.2" ;
+    skos:prefLabel "Assistive products for hearing and communication"@en ;
+    skos:broader cpi:Concept_06_1_3 ;
+    skos:narrower cpi:Concept_06_1_3_2_1_01 .
+
+cpi:Concept_06_1_3_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.3.3" ;
+    skos:prefLabel "Assistive products for mobility and daily living"@en ;
+    skos:broader cpi:Concept_06_1_3 ;
+    skos:narrower cpi:Concept_06_1_3_3_1_01 ;
+    skos:narrower cpi:Concept_06_1_3_3_1_02 .
+
+cpi:Concept_06_2_3_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.2.3.1" ;
+    skos:prefLabel "Outpatient curative and rehabilitative services"@en ;
+    skos:broader cpi:Concept_06_2_3 ;
+    skos:narrower cpi:Concept_06_2_3_1_2_01 ;
+    skos:narrower cpi:Concept_06_2_3_1_2_02 .
+
+cpi:Concept_06_3_1_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.3.1.0" ;
+    skos:prefLabel "Inpatient curative and rehabilitative services"@en ;
+    skos:broader cpi:Concept_06_3_1 ;
+    skos:narrower cpi:Concept_06_3_1_0_2_01 .
+
+cpi:Concept_06_4_1_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.4.1.0" ;
+    skos:prefLabel "Diagnostic imaging services and medical laboratory services"@en ;
+    skos:broader cpi:Concept_06_4_1 ;
+    skos:narrower cpi:Concept_06_4_1_0_2_01 .
+
+cpi:Concept_07_1_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.1.1.1" ;
+    skos:prefLabel "Motor car and jeep"@en ;
+    skos:broader cpi:Concept_07_1_1 ;
+    skos:narrower cpi:Concept_07_1_1_1_1_01 .
+
+cpi:Concept_07_1_2_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.1.2.0" ;
+    skos:prefLabel "Motor cycle and scooter"@en ;
+    skos:broader cpi:Concept_07_1_2 ;
+    skos:narrower cpi:Concept_07_1_2_0_1_01 .
+
+cpi:Concept_07_1_3_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.1.3.0" ;
+    skos:prefLabel "Bicycle"@en ;
+    skos:broader cpi:Concept_07_1_3 ;
+    skos:narrower cpi:Concept_07_1_3_0_1_01 .
+
+cpi:Concept_07_2_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.1.1" ;
+    skos:prefLabel "Tyres and tubes"@en ;
+    skos:broader cpi:Concept_07_2_1 ;
+    skos:narrower cpi:Concept_07_2_1_1_1_01 .
+
+cpi:Concept_07_2_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.1.2" ;
+    skos:prefLabel "Parts for personal transport equipment"@en ;
+    skos:broader cpi:Concept_07_2_1 ;
+    skos:narrower cpi:Concept_07_2_1_2_1_01 .
+
+cpi:Concept_07_2_1_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.1.3" ;
+    skos:prefLabel "Accessories for personal transport equipment"@en ;
+    skos:broader cpi:Concept_07_2_1 ;
+    skos:narrower cpi:Concept_07_2_1_3_1_01 .
+
+cpi:Concept_07_2_2_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.2.1" ;
+    skos:prefLabel "Diesel"@en ;
+    skos:broader cpi:Concept_07_2_2 ;
+    skos:narrower cpi:Concept_07_2_2_1_1_01 .
+
+cpi:Concept_07_2_2_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.2.2" ;
+    skos:prefLabel "Petrol"@en ;
+    skos:broader cpi:Concept_07_2_2 ;
+    skos:narrower cpi:Concept_07_2_2_2_1_01 .
+
+cpi:Concept_07_2_2_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.2.3" ;
+    skos:prefLabel "Other fuels for personal transport equipment"@en ;
+    skos:broader cpi:Concept_07_2_2 ;
+    skos:narrower cpi:Concept_07_2_2_3_1_01 .
+
+cpi:Concept_07_3_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.1.1" ;
+    skos:prefLabel "Passenger transport by train"@en ;
+    skos:broader cpi:Concept_07_3_1 ;
+    skos:narrower cpi:Concept_07_3_1_1_2_01 .
+
+cpi:Concept_07_3_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.1.2" ;
+    skos:prefLabel "Passenger transport by rapid transit and tram"@en ;
+    skos:broader cpi:Concept_07_3_1 ;
+    skos:narrower cpi:Concept_07_3_1_2_2_01 .
+
+cpi:Concept_07_3_2_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.1" ;
+    skos:prefLabel "Passenger transport by bus and coach"@en ;
+    skos:broader cpi:Concept_07_3_2 ;
+    skos:narrower cpi:Concept_07_3_2_1_2_01 ;
+    skos:narrower cpi:Concept_07_3_2_1_2_02 .
+
+cpi:Concept_07_3_2_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.2" ;
+    skos:prefLabel "Passenger transport by taxi and hired vehicle with driver"@en ;
+    skos:broader cpi:Concept_07_3_2 ;
+    skos:narrower cpi:Concept_07_3_2_2_2_01 ;
+    skos:narrower cpi:Concept_07_3_2_2_2_02 .
+
+cpi:Concept_07_3_2_3 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.3" ;
+    skos:prefLabel "Passenger transport for students to and from school"@en ;
+    skos:broader cpi:Concept_07_3_2 ;
+    skos:narrower cpi:Concept_07_3_2_3_2_01 ;
+    skos:narrower cpi:Concept_07_3_2_3_2_02 .
+
+cpi:Concept_07_3_2_9 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.9" ;
+    skos:prefLabel "Other passenger transport by road"@en ;
+    skos:broader cpi:Concept_07_3_2 ;
+    skos:narrower cpi:Concept_07_3_2_9_2_01 ;
+    skos:narrower cpi:Concept_07_3_2_9_2_02 ;
+    skos:narrower cpi:Concept_07_3_2_9_2_03 .
+
+cpi:Concept_07_3_3_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.3.1" ;
+    skos:prefLabel "Passenger transport by air, domestic"@en ;
+    skos:broader cpi:Concept_07_3_3 ;
+    skos:narrower cpi:Concept_07_3_3_1_2_01 .
+
+cpi:Concept_07_3_4_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.4.0" ;
+    skos:prefLabel "Passenger transport by sea and inland waterway"@en ;
+    skos:broader cpi:Concept_07_3_4 ;
+    skos:narrower cpi:Concept_07_3_4_0_2_01 .
+
+cpi:Concept_07_4_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.4.1.2" ;
+    skos:prefLabel "Courier and parcel delivery services"@en ;
+    skos:broader cpi:Concept_07_4_1 ;
+    skos:narrower cpi:Concept_07_4_1_2_2_01 .
+
+cpi:Concept_08_1_1_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.1.0" ;
+    skos:prefLabel "Telephone instrument (landline)"@en ;
+    skos:broader cpi:Concept_08_1_1 ;
+    skos:narrower cpi:Concept_08_1_1_0_1_01 .
+
+cpi:Concept_08_1_2_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.2.0" ;
+    skos:prefLabel "Mobile handset"@en ;
+    skos:broader cpi:Concept_08_1_2 ;
+    skos:narrower cpi:Concept_08_1_2_0_1_01 .
+
+cpi:Concept_08_1_3_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.3.1" ;
+    skos:prefLabel "Computers, laptops and tablets including Software"@en ;
+    skos:broader cpi:Concept_08_1_3 ;
+    skos:narrower cpi:Concept_08_1_3_1_1_01 .
+
+cpi:Concept_08_1_4_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.4.0" ;
+    skos:prefLabel "Audio-visual devices"@en ;
+    skos:broader cpi:Concept_08_1_4 ;
+    skos:narrower cpi:Concept_08_1_4_0_1_01 ;
+    skos:narrower cpi:Concept_08_1_4_0_1_02 .
+
+cpi:Concept_08_1_5_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.5.0" ;
+    skos:prefLabel "Unrecorded recording media"@en ;
+    skos:broader cpi:Concept_08_1_5 ;
+    skos:narrower cpi:Concept_08_1_5_0_1_01 .
+
+cpi:Concept_08_3_3_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3.3.0" ;
+    skos:prefLabel "Internet expenses"@en ;
+    skos:broader cpi:Concept_08_3_3 ;
+    skos:narrower cpi:Concept_08_3_3_0_2_01 .
+
+cpi:Concept_08_3_4_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3.4.0" ;
+    skos:prefLabel "Telephone charges: mobile and landline"@en ;
+    skos:broader cpi:Concept_08_3_4 ;
+    skos:narrower cpi:Concept_08_3_4_0_2_01 ;
+    skos:narrower cpi:Concept_08_3_4_0_2_02 .
+
+cpi:Concept_08_3_9_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3.9.2" ;
+    skos:prefLabel "Subscriptions to streaming services"@en ;
+    skos:broader cpi:Concept_08_3_9 ;
+    skos:narrower cpi:Concept_08_3_9_2_1_01 ;
+    skos:narrower cpi:Concept_08_3_9_2_2_02 .
+
+cpi:Concept_09_1_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.1.1.1" ;
+    skos:prefLabel "Camera and photographic equipment"@en ;
+    skos:broader cpi:Concept_09_1_1 ;
+    skos:narrower cpi:Concept_09_1_1_1_1_01 .
+
+cpi:Concept_09_2_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.2.1.1" ;
+    skos:prefLabel "Other goods for recreation"@en ;
+    skos:broader cpi:Concept_09_2_1 ;
+    skos:narrower cpi:Concept_09_2_1_1_1_01 .
+
+cpi:Concept_09_2_2_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.2.2.1" ;
+    skos:prefLabel "Sporting equipment"@en ;
+    skos:broader cpi:Concept_09_2_2 ;
+    skos:narrower cpi:Concept_09_2_2_1_1_01 ;
+    skos:narrower cpi:Concept_09_2_2_1_1_02 ;
+    skos:narrower cpi:Concept_09_2_2_1_1_03 .
+
+cpi:Concept_09_3_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.3.1.2" ;
+    skos:prefLabel "Plants, seeds and flowers"@en ;
+    skos:broader cpi:Concept_09_3_1 ;
+    skos:narrower cpi:Concept_09_3_1_2_1_01 .
+
+cpi:Concept_09_3_2_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.3.2.1" ;
+    skos:prefLabel "Pets"@en ;
+    skos:broader cpi:Concept_09_3_2 ;
+    skos:narrower cpi:Concept_09_3_2_1_1_01 .
+
+cpi:Concept_09_4_6_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.4.6.1" ;
+    skos:prefLabel "Recreational and leisure services"@en ;
+    skos:broader cpi:Concept_09_4_6 ;
+    skos:narrower cpi:Concept_09_4_6_1_2_01 .
+
+cpi:Concept_09_4_6_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.4.6.2" ;
+    skos:prefLabel "Services associated with the practice of sports"@en ;
+    skos:broader cpi:Concept_09_4_6 ;
+    skos:narrower cpi:Concept_09_4_6_2_2_01 .
+
+cpi:Concept_09_5_1_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.5.1.0" ;
+    skos:prefLabel "Musical instruments"@en ;
+    skos:broader cpi:Concept_09_5_1 ;
+    skos:narrower cpi:Concept_09_5_1_0_1_01 .
+
+cpi:Concept_09_6_1_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.6.1.0" ;
+    skos:prefLabel "Cinema, theatre"@en ;
+    skos:broader cpi:Concept_09_6_1 ;
+    skos:narrower cpi:Concept_09_6_1_0_2_01 .
+
+cpi:Concept_09_6_3_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.6.3.0" ;
+    skos:prefLabel "Photography"@en ;
+    skos:broader cpi:Concept_09_6_3 ;
+    skos:narrower cpi:Concept_09_6_3_0_1_01 .
+
+cpi:Concept_09_7_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.7.1.1" ;
+    skos:prefLabel "Educational books and textbooks"@en ;
+    skos:broader cpi:Concept_09_7_1 ;
+    skos:narrower cpi:Concept_09_7_1_1_1_01 .
+
+cpi:Concept_09_7_2_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.7.2.1" ;
+    skos:prefLabel "Newspapers and periodicals"@en ;
+    skos:broader cpi:Concept_09_7_2 ;
+    skos:narrower cpi:Concept_09_7_2_1_1_01 .
+
+cpi:Concept_09_7_4_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.7.4.0" ;
+    skos:prefLabel "Stationery and drawing materials"@en ;
+    skos:broader cpi:Concept_09_7_4 ;
+    skos:narrower cpi:Concept_09_7_4_0_1_01 .
+
+cpi:Concept_10_1_0_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.1.0.2" ;
+    skos:prefLabel "Primary education"@en ;
+    skos:broader cpi:Concept_10_1_0 ;
+    skos:narrower cpi:Concept_10_1_0_2_2_01 .
+
+cpi:Concept_10_2_0_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.2.0.0" ;
+    skos:prefLabel "Secondary education"@en ;
+    skos:broader cpi:Concept_10_2_0 ;
+    skos:narrower cpi:Concept_10_2_0_0_2_01 .
+
+cpi:Concept_10_4_0_0 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.4.0.0" ;
+    skos:prefLabel "Higher education"@en ;
+    skos:broader cpi:Concept_10_4_0 ;
+    skos:narrower cpi:Concept_10_4_0_0_2_01 .
+
+cpi:Concept_10_5_0_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.5.0.1" ;
+    skos:prefLabel "Private tutor/ coaching centre and other educational expenses"@en ;
+    skos:broader cpi:Concept_10_5_0 ;
+    skos:narrower cpi:Concept_10_5_0_1_2_01 ;
+    skos:narrower cpi:Concept_10_5_0_1_2_02 .
+
+cpi:Concept_11_1_1_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "11.1.1.1" ;
+    skos:prefLabel "Restaurants, cafés and the like – with full service"@en ;
+    skos:broader cpi:Concept_11_1_1 ;
+    skos:narrower cpi:Concept_11_1_1_1_1_01 .
+
+cpi:Concept_11_1_1_2 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "11.1.1.2" ;
+    skos:prefLabel "Restaurants, cafés and the like – with limited service"@en ;
+    skos:broader cpi:Concept_11_1_1 ;
+    skos:narrower cpi:Concept_11_1_1_2_1_01 .
+
+cpi:Concept_11_2_0_1 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "11.2.0.1" ;
+    skos:prefLabel "Hotels, motels, inns and similar accommodation services"@en ;
+    skos:broader cpi:Concept_11_2_0 ;
+    skos:narrower cpi:Concept_11_2_0_1_2_01 .
 
 cpi:Concept_01_1_1_1_1_01 a skos:Concept ;
     skos:inScheme cpi:MoSPICPIConceptScheme ;
@@ -1571,6 +3011,750 @@ cpi:Concept_01_3_0_0_2_01 a skos:Concept ;
     skos:prefLabel "Grinding/ husking charges"@en ;
     skos:broader cpi:Concept_01_3_0_0 .
 
+cpi:Concept_02_1_1_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.1.0.1.01" ;
+    skos:prefLabel "Foreign/refined liquor or wine"@en ;
+    skos:broader cpi:Concept_02_1_1_0 .
+
+cpi:Concept_02_1_1_0_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.1.0.1.02" ;
+    skos:prefLabel "Country liquor"@en ;
+    skos:broader cpi:Concept_02_1_1_0 .
+
+cpi:Concept_02_1_2_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.2.2.1.01" ;
+    skos:prefLabel "Toddy"@en ;
+    skos:broader cpi:Concept_02_1_2_2 .
+
+cpi:Concept_02_1_3_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.3.0.1.01" ;
+    skos:prefLabel "Beer"@en ;
+    skos:broader cpi:Concept_02_1_3_0 .
+
+cpi:Concept_02_1_9_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.1.9.0.1.01" ;
+    skos:prefLabel "Other intoxicants"@en ;
+    skos:broader cpi:Concept_02_1_9_0 .
+
+cpi:Concept_02_3_0_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.1.1.01" ;
+    skos:prefLabel "Cigarettes"@en ;
+    skos:broader cpi:Concept_02_3_0_1 .
+
+cpi:Concept_02_3_0_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.2.1.01" ;
+    skos:prefLabel "Cheroot"@en ;
+    skos:broader cpi:Concept_02_3_0_2 .
+
+cpi:Concept_02_3_0_9_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.9.1.01" ;
+    skos:prefLabel "Gutka, zarda, kimam, surti"@en ;
+    skos:broader cpi:Concept_02_3_0_9 .
+
+cpi:Concept_02_3_0_9_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.9.1.02" ;
+    skos:prefLabel "Paan: finished"@en ;
+    skos:broader cpi:Concept_02_3_0_9 .
+
+cpi:Concept_02_3_0_9_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.9.1.03" ;
+    skos:prefLabel "Bidi"@en ;
+    skos:broader cpi:Concept_02_3_0_9 .
+
+cpi:Concept_02_3_0_9_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.9.1.04" ;
+    skos:prefLabel "Ingredients for paan"@en ;
+    skos:broader cpi:Concept_02_3_0_9 .
+
+cpi:Concept_02_3_0_9_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.9.1.05" ;
+    skos:prefLabel "Leaf tobacco"@en ;
+    skos:broader cpi:Concept_02_3_0_9 .
+
+cpi:Concept_02_3_0_9_1_06 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.9.1.06" ;
+    skos:prefLabel "Paan: leaf"@en ;
+    skos:broader cpi:Concept_02_3_0_9 .
+
+cpi:Concept_02_3_0_9_1_07 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.9.1.07" ;
+    skos:prefLabel "Hookah tobacco"@en ;
+    skos:broader cpi:Concept_02_3_0_9 .
+
+cpi:Concept_02_3_0_9_1_08 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.9.1.08" ;
+    skos:prefLabel "Snuff"@en ;
+    skos:broader cpi:Concept_02_3_0_9 .
+
+cpi:Concept_02_3_0_9_1_09 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "02.3.0.9.1.09" ;
+    skos:prefLabel "Other tobacco products"@en ;
+    skos:broader cpi:Concept_02_3_0_9 .
+
+cpi:Concept_03_1_1_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.1.0.1.01" ;
+    skos:prefLabel "Clothing materials"@en ;
+    skos:broader cpi:Concept_03_1_1_0 .
+
+cpi:Concept_03_1_2_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.1.1.01" ;
+    skos:prefLabel "Shirts, T-shirts, Kurta (gents)"@en ;
+    skos:broader cpi:Concept_03_1_2_1 .
+
+cpi:Concept_03_1_2_1_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.1.1.02" ;
+    skos:prefLabel "Trousers, jeans, track pant, shorts (gents)"@en ;
+    skos:broader cpi:Concept_03_1_2_1 .
+
+cpi:Concept_03_1_2_1_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.1.1.03" ;
+    skos:prefLabel "Coat, jacket, blazer, sweater, sweatshirts and windcheater (gents)"@en ;
+    skos:broader cpi:Concept_03_1_2_1 .
+
+cpi:Concept_03_1_2_1_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.1.1.04" ;
+    skos:prefLabel "Dhoti/ Lungi"@en ;
+    skos:broader cpi:Concept_03_1_2_1 .
+
+cpi:Concept_03_1_2_1_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.1.1.05" ;
+    skos:prefLabel "Other garments for men or boys"@en ;
+    skos:broader cpi:Concept_03_1_2_1 .
+
+cpi:Concept_03_1_2_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.2.1.01" ;
+    skos:prefLabel "Saree"@en ;
+    skos:broader cpi:Concept_03_1_2_2 .
+
+cpi:Concept_03_1_2_2_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.2.1.02" ;
+    skos:prefLabel "Tops, shrugs, kurti (ladies)"@en ;
+    skos:broader cpi:Concept_03_1_2_2 .
+
+cpi:Concept_03_1_2_2_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.2.1.03" ;
+    skos:prefLabel "Trousers, jeans, slawars, Skirts (ladies)"@en ;
+    skos:broader cpi:Concept_03_1_2_2 .
+
+cpi:Concept_03_1_2_2_1_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.2.1.04" ;
+    skos:prefLabel "Coat, jacket, blazer, sweater, sweatshirts and windcheater  (ladies)"@en ;
+    skos:broader cpi:Concept_03_1_2_2 .
+
+cpi:Concept_03_1_2_2_1_05 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.2.1.05" ;
+    skos:prefLabel "Other garments for women or girls"@en ;
+    skos:broader cpi:Concept_03_1_2_2 .
+
+cpi:Concept_03_1_2_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.3.1.01" ;
+    skos:prefLabel "Garments for infants"@en ;
+    skos:broader cpi:Concept_03_1_2_3 .
+
+cpi:Concept_03_1_2_4_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.2.4.1.01" ;
+    skos:prefLabel "School uniforms"@en ;
+    skos:broader cpi:Concept_03_1_2_4 .
+
+cpi:Concept_03_1_3_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.3.1.1.01" ;
+    skos:prefLabel "Gamchha, towel and handkerchief"@en ;
+    skos:broader cpi:Concept_03_1_3_1 .
+
+cpi:Concept_03_1_3_1_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.3.1.1.02" ;
+    skos:prefLabel "Shawl and chaddar"@en ;
+    skos:broader cpi:Concept_03_1_3_1 .
+
+cpi:Concept_03_1_3_1_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.3.1.1.03" ;
+    skos:prefLabel "Other articles of clothing (including knitting wool)"@en ;
+    skos:broader cpi:Concept_03_1_3_1 .
+
+cpi:Concept_03_1_4_1_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.4.1.2.01" ;
+    skos:prefLabel "Washerman, laundry, ironing, dry cleaning and dyeing"@en ;
+    skos:broader cpi:Concept_03_1_4_1 .
+
+cpi:Concept_03_1_4_2_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.1.4.2.2.01" ;
+    skos:prefLabel "Tailor"@en ;
+    skos:broader cpi:Concept_03_1_4_2 .
+
+cpi:Concept_03_2_1_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.2.1.1.1.01" ;
+    skos:prefLabel "Footwear for men"@en ;
+    skos:broader cpi:Concept_03_2_1_1 .
+
+cpi:Concept_03_2_1_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.2.1.2.1.01" ;
+    skos:prefLabel "Footwear for women"@en ;
+    skos:broader cpi:Concept_03_2_1_2 .
+
+cpi:Concept_03_2_1_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "03.2.1.3.1.01" ;
+    skos:prefLabel "Footwear for infants and children"@en ;
+    skos:broader cpi:Concept_03_2_1_3 .
+
+cpi:Concept_04_1_1_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.1.1.0.2.01" ;
+    skos:prefLabel "House Rent"@en ;
+    skos:broader cpi:Concept_04_1_1_0 .
+
+cpi:Concept_04_3_1_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.3.1.1.1.01" ;
+    skos:prefLabel "Plugs, switches and other electrical fittings"@en ;
+    skos:broader cpi:Concept_04_3_1_1 .
+
+cpi:Concept_04_3_2_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.3.2.0.2.01" ;
+    skos:prefLabel "Residential building and land (minor repairs)"@en ;
+    skos:broader cpi:Concept_04_3_2_0 .
+
+cpi:Concept_04_3_2_0_2_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.3.2.0.2.02" ;
+    skos:prefLabel "Repair charges for non-durables (electricity charges, plumbing charges etc.)"@en ;
+    skos:broader cpi:Concept_04_3_2_0 .
+
+cpi:Concept_04_3_2_0_2_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.3.2.0.2.03" ;
+    skos:prefLabel "Watchmen/security guard"@en ;
+    skos:broader cpi:Concept_04_3_2_0 .
+
+cpi:Concept_04_3_2_0_2_04 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.3.2.0.2.04" ;
+    skos:prefLabel "Other consumer rent"@en ;
+    skos:broader cpi:Concept_04_3_2_0 .
+
+cpi:Concept_04_4_1_1_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.4.1.1.2.01" ;
+    skos:prefLabel "Water charges"@en ;
+    skos:broader cpi:Concept_04_4_1_1 .
+
+cpi:Concept_04_4_4_9_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.4.4.9.2.01" ;
+    skos:prefLabel "Sweeper"@en ;
+    skos:broader cpi:Concept_04_4_4_9 .
+
+cpi:Concept_04_5_1_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.1.0.2.01" ;
+    skos:prefLabel "Electricity charges"@en ;
+    skos:broader cpi:Concept_04_5_1_0 .
+
+cpi:Concept_04_5_2_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.2.2.1.01" ;
+    skos:prefLabel "LPG cylinder and piped natural gas"@en ;
+    skos:broader cpi:Concept_04_5_2_2 .
+
+cpi:Concept_04_5_3_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.3.0.1.01" ;
+    skos:prefLabel "Kerosene"@en ;
+    skos:broader cpi:Concept_04_5_3_0 .
+
+cpi:Concept_04_5_3_0_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.3.0.1.02" ;
+    skos:prefLabel "Kerosene PDS"@en ;
+    skos:broader cpi:Concept_04_5_3_0 .
+
+cpi:Concept_04_5_4_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.4.1.1.01" ;
+    skos:prefLabel "Coal"@en ;
+    skos:broader cpi:Concept_04_5_4_1 .
+
+cpi:Concept_04_5_4_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.4.2.1.01" ;
+    skos:prefLabel "Firewood and chips"@en ;
+    skos:broader cpi:Concept_04_5_4_2 .
+
+cpi:Concept_04_5_4_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.4.3.1.01" ;
+    skos:prefLabel "Charcoal"@en ;
+    skos:broader cpi:Concept_04_5_4_3 .
+
+cpi:Concept_04_5_4_9_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.4.9.1.01" ;
+    skos:prefLabel "Dung cake"@en ;
+    skos:broader cpi:Concept_04_5_4_9 .
+
+cpi:Concept_04_5_4_9_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "04.5.4.9.1.02" ;
+    skos:prefLabel "Fuel (biogas and gobar gas)"@en ;
+    skos:broader cpi:Concept_04_5_4_9 .
+
+cpi:Concept_06_1_1_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.1.1.1.01" ;
+    skos:prefLabel "Medicine"@en ;
+    skos:broader cpi:Concept_06_1_1_1 .
+
+cpi:Concept_06_1_1_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.1.2.1.01" ;
+    skos:prefLabel "Health supplements (chawanprash)"@en ;
+    skos:broader cpi:Concept_06_1_1_2 .
+
+cpi:Concept_06_1_2_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.2.1.1.01" ;
+    skos:prefLabel "Other medical equipment"@en ;
+    skos:broader cpi:Concept_06_1_2_1 .
+
+cpi:Concept_06_1_2_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.2.2.1.01" ;
+    skos:prefLabel "Family planning devices"@en ;
+    skos:broader cpi:Concept_06_1_2_2 .
+
+cpi:Concept_06_1_2_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.2.3.1.01" ;
+    skos:prefLabel "Nebulizer"@en ;
+    skos:broader cpi:Concept_06_1_2_3 .
+
+cpi:Concept_06_1_3_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.3.1.1.01" ;
+    skos:prefLabel "Spectacles/goggles, contact lenses"@en ;
+    skos:broader cpi:Concept_06_1_3_1 .
+
+cpi:Concept_06_1_3_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.3.2.1.01" ;
+    skos:prefLabel "Hearing aids and orthopaedic equipment"@en ;
+    skos:broader cpi:Concept_06_1_3_2 .
+
+cpi:Concept_06_1_3_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.3.3.1.01" ;
+    skos:prefLabel "Massager"@en ;
+    skos:broader cpi:Concept_06_1_3_3 .
+
+cpi:Concept_06_1_3_3_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.1.3.3.1.02" ;
+    skos:prefLabel "Wheelchair"@en ;
+    skos:broader cpi:Concept_06_1_3_3 .
+
+cpi:Concept_06_2_3_1_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.2.3.1.2.01" ;
+    skos:prefLabel "Doctor's/surgeon's fee"@en ;
+    skos:broader cpi:Concept_06_2_3_1 .
+
+cpi:Concept_06_2_3_1_2_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.2.3.1.2.02" ;
+    skos:prefLabel "Other medical expenses"@en ;
+    skos:broader cpi:Concept_06_2_3_1 .
+
+cpi:Concept_06_3_1_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.3.1.0.2.01" ;
+    skos:prefLabel "Hospital and nursing home charges"@en ;
+    skos:broader cpi:Concept_06_3_1_0 .
+
+cpi:Concept_06_4_1_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "06.4.1.0.2.01" ;
+    skos:prefLabel "X-ray, ECG and pathological test"@en ;
+    skos:broader cpi:Concept_06_4_1_0 .
+
+cpi:Concept_07_1_1_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.1.1.1.1.01" ;
+    skos:prefLabel "Motor car and jeep"@en ;
+    skos:broader cpi:Concept_07_1_1_1 .
+
+cpi:Concept_07_1_2_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.1.2.0.1.01" ;
+    skos:prefLabel "Motor cycle and scooter"@en ;
+    skos:broader cpi:Concept_07_1_2_0 .
+
+cpi:Concept_07_1_3_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.1.3.0.1.01" ;
+    skos:prefLabel "Bicycle"@en ;
+    skos:broader cpi:Concept_07_1_3_0 .
+
+cpi:Concept_07_2_1_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.1.1.1.01" ;
+    skos:prefLabel "Tyres and tubes"@en ;
+    skos:broader cpi:Concept_07_2_1_1 .
+
+cpi:Concept_07_2_1_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.1.2.1.01" ;
+    skos:prefLabel "Other transport equipment"@en ;
+    skos:broader cpi:Concept_07_2_1_2 .
+
+cpi:Concept_07_2_1_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.1.3.1.01" ;
+    skos:prefLabel "Helmet"@en ;
+    skos:broader cpi:Concept_07_2_1_3 .
+
+cpi:Concept_07_2_2_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.2.1.1.01" ;
+    skos:prefLabel "Diesel"@en ;
+    skos:broader cpi:Concept_07_2_2_1 .
+
+cpi:Concept_07_2_2_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.2.2.1.01" ;
+    skos:prefLabel "Petrol"@en ;
+    skos:broader cpi:Concept_07_2_2_2 .
+
+cpi:Concept_07_2_2_3_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.2.2.3.1.01" ;
+    skos:prefLabel "Other natural gas (CNG)"@en ;
+    skos:broader cpi:Concept_07_2_2_3 .
+
+cpi:Concept_07_3_1_1_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.1.1.2.01" ;
+    skos:prefLabel "Rail fare"@en ;
+    skos:broader cpi:Concept_07_3_1_1 .
+
+cpi:Concept_07_3_1_2_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.1.2.2.01" ;
+    skos:prefLabel "Bus/tram fare: occasional"@en ;
+    skos:broader cpi:Concept_07_3_1_2 .
+
+cpi:Concept_07_3_2_1_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.1.2.01" ;
+    skos:prefLabel "Bus/tram fare for commuting to work: daily"@en ;
+    skos:broader cpi:Concept_07_3_2_1 .
+
+cpi:Concept_07_3_2_1_2_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.1.2.02" ;
+    skos:prefLabel "Bus fare for commuting to work: periodic"@en ;
+    skos:broader cpi:Concept_07_3_2_1 .
+
+cpi:Concept_07_3_2_2_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.2.2.01" ;
+    skos:prefLabel "Taxi fare"@en ;
+    skos:broader cpi:Concept_07_3_2_2 .
+
+cpi:Concept_07_3_2_2_2_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.2.2.02" ;
+    skos:prefLabel "Car/bus hired for ceremonial occasion, picnic, etc"@en ;
+    skos:broader cpi:Concept_07_3_2_2 .
+
+cpi:Concept_07_3_2_3_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.3.2.01" ;
+    skos:prefLabel "Bus fare for school, college: periodic"@en ;
+    skos:broader cpi:Concept_07_3_2_3 .
+
+cpi:Concept_07_3_2_3_2_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.3.2.02" ;
+    skos:prefLabel "Bus /tram fare for school, college: daily"@en ;
+    skos:broader cpi:Concept_07_3_2_3 .
+
+cpi:Concept_07_3_2_9_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.9.2.01" ;
+    skos:prefLabel "Auto-rickshaw/e-rickshaw fare"@en ;
+    skos:broader cpi:Concept_07_3_2_9 .
+
+cpi:Concept_07_3_2_9_2_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.9.2.02" ;
+    skos:prefLabel "Rickshaw fare"@en ;
+    skos:broader cpi:Concept_07_3_2_9 .
+
+cpi:Concept_07_3_2_9_2_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.2.9.2.03" ;
+    skos:prefLabel "Other conveyance expenses"@en ;
+    skos:broader cpi:Concept_07_3_2_9 .
+
+cpi:Concept_07_3_3_1_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.3.1.2.01" ;
+    skos:prefLabel "Airfare"@en ;
+    skos:broader cpi:Concept_07_3_3_1 .
+
+cpi:Concept_07_3_4_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.3.4.0.2.01" ;
+    skos:prefLabel "Steamer, boat fare"@en ;
+    skos:broader cpi:Concept_07_3_4_0 .
+
+cpi:Concept_07_4_1_2_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "07.4.1.2.2.01" ;
+    skos:prefLabel "Postage, couriers and money order"@en ;
+    skos:broader cpi:Concept_07_4_1_2 .
+
+cpi:Concept_08_1_1_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.1.0.1.01" ;
+    skos:prefLabel "Telephone instrument (landline)"@en ;
+    skos:broader cpi:Concept_08_1_1_0 .
+
+cpi:Concept_08_1_2_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.2.0.1.01" ;
+    skos:prefLabel "Mobile handset"@en ;
+    skos:broader cpi:Concept_08_1_2_0 .
+
+cpi:Concept_08_1_3_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.3.1.1.01" ;
+    skos:prefLabel "PC/ Laptop/ tablet and other peripherals incl. software"@en ;
+    skos:broader cpi:Concept_08_1_3_1 .
+
+cpi:Concept_08_1_4_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.4.0.1.01" ;
+    skos:prefLabel "Television"@en ;
+    skos:broader cpi:Concept_08_1_4_0 .
+
+cpi:Concept_08_1_4_0_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.4.0.1.02" ;
+    skos:prefLabel "Headphone, earphone, ear pod, airpod and bluetooth devices"@en ;
+    skos:broader cpi:Concept_08_1_4_0 .
+
+cpi:Concept_08_1_5_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.1.5.0.1.01" ;
+    skos:prefLabel "Pen-drive and external hard disk"@en ;
+    skos:broader cpi:Concept_08_1_5_0 .
+
+cpi:Concept_08_3_3_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3.3.0.2.01" ;
+    skos:prefLabel "Internet expenses"@en ;
+    skos:broader cpi:Concept_08_3_3_0 .
+
+cpi:Concept_08_3_4_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3.4.0.2.01" ;
+    skos:prefLabel "Telephone charges: mobile"@en ;
+    skos:broader cpi:Concept_08_3_4_0 .
+
+cpi:Concept_08_3_4_0_2_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3.4.0.2.02" ;
+    skos:prefLabel "Telephone charges: landline"@en ;
+    skos:broader cpi:Concept_08_3_4_0 .
+
+cpi:Concept_08_3_9_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3.9.2.1.01" ;
+    skos:prefLabel "Cable TV/DTH/set top box"@en ;
+    skos:broader cpi:Concept_08_3_9_2 .
+
+cpi:Concept_08_3_9_2_2_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "08.3.9.2.2.02" ;
+    skos:prefLabel "Online media service provider/streaming services"@en ;
+    skos:broader cpi:Concept_08_3_9_2 .
+
+cpi:Concept_09_1_1_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.1.1.1.1.01" ;
+    skos:prefLabel "Camera and photographic equipment"@en ;
+    skos:broader cpi:Concept_09_1_1_1 .
+
+cpi:Concept_09_2_1_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.2.1.1.1.01" ;
+    skos:prefLabel "Other goods for recreation"@en ;
+    skos:broader cpi:Concept_09_2_1_1 .
+
+cpi:Concept_09_2_2_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.2.2.1.1.01" ;
+    skos:prefLabel "Sports goods"@en ;
+    skos:broader cpi:Concept_09_2_2_1 .
+
+cpi:Concept_09_2_2_1_1_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.2.2.1.1.02" ;
+    skos:prefLabel "Exercise equipment"@en ;
+    skos:broader cpi:Concept_09_2_2_1 .
+
+cpi:Concept_09_2_2_1_1_03 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.2.2.1.1.03" ;
+    skos:prefLabel "Other sports goods"@en ;
+    skos:broader cpi:Concept_09_2_2_1 .
+
+cpi:Concept_09_3_1_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.3.1.2.1.01" ;
+    skos:prefLabel "Flower (fresh)"@en ;
+    skos:broader cpi:Concept_09_3_1_2 .
+
+cpi:Concept_09_3_2_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.3.2.1.1.01" ;
+    skos:prefLabel "Pet animals"@en ;
+    skos:broader cpi:Concept_09_3_2_1 .
+
+cpi:Concept_09_4_6_1_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.4.6.1.2.01" ;
+    skos:prefLabel "Other entertainment (mela, fair, picnic, etc.)"@en ;
+    skos:broader cpi:Concept_09_4_6_1 .
+
+cpi:Concept_09_4_6_2_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.4.6.2.2.01" ;
+    skos:prefLabel "Club, gym, swimming fees and other subscriptions"@en ;
+    skos:broader cpi:Concept_09_4_6_2 .
+
+cpi:Concept_09_5_1_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.5.1.0.1.01" ;
+    skos:prefLabel "Musical instruments"@en ;
+    skos:broader cpi:Concept_09_5_1_0 .
+
+cpi:Concept_09_6_1_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.6.1.0.2.01" ;
+    skos:prefLabel "Cinema, theatre"@en ;
+    skos:broader cpi:Concept_09_6_1_0 .
+
+cpi:Concept_09_6_3_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.6.3.0.1.01" ;
+    skos:prefLabel "Photography"@en ;
+    skos:broader cpi:Concept_09_6_3_0 .
+
+cpi:Concept_09_7_1_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.7.1.1.1.01" ;
+    skos:prefLabel "Books/ journals"@en ;
+    skos:broader cpi:Concept_09_7_1_1 .
+
+cpi:Concept_09_7_2_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.7.2.1.1.01" ;
+    skos:prefLabel "Newspapers and periodicals"@en ;
+    skos:broader cpi:Concept_09_7_2_1 .
+
+cpi:Concept_09_7_4_0_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "09.7.4.0.1.01" ;
+    skos:prefLabel "Stationery"@en ;
+    skos:broader cpi:Concept_09_7_4_0 .
+
+cpi:Concept_10_1_0_2_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.1.0.2.2.01" ;
+    skos:prefLabel "Tuition fees (Primary/Upper Primary class)"@en ;
+    skos:broader cpi:Concept_10_1_0_2 .
+
+cpi:Concept_10_2_0_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.2.0.0.2.01" ;
+    skos:prefLabel "Tuition fees (Secondary/Upper Secondary class)"@en ;
+    skos:broader cpi:Concept_10_2_0_0 .
+
+cpi:Concept_10_4_0_0_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.4.0.0.2.01" ;
+    skos:prefLabel "Tuition fees (Higher education)"@en ;
+    skos:broader cpi:Concept_10_4_0_0 .
+
+cpi:Concept_10_5_0_1_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.5.0.1.2.01" ;
+    skos:prefLabel "Private tutor/ coaching centre"@en ;
+    skos:broader cpi:Concept_10_5_0_1 .
+
+cpi:Concept_10_5_0_1_2_02 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "10.5.0.1.2.02" ;
+    skos:prefLabel "Other educational expenses"@en ;
+    skos:broader cpi:Concept_10_5_0_1 .
+
+cpi:Concept_11_1_1_1_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "11.1.1.1.1.01" ;
+    skos:prefLabel "Cooked meals"@en ;
+    skos:broader cpi:Concept_11_1_1_1 .
+
+cpi:Concept_11_1_1_2_1_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "11.1.1.2.1.01" ;
+    skos:prefLabel "Cooked snacks"@en ;
+    skos:broader cpi:Concept_11_1_1_2 .
+
+cpi:Concept_11_2_0_1_2_01 a skos:Concept ;
+    skos:inScheme cpi:MoSPICPIConceptScheme ;
+    skos:notation "11.2.0.1.2.01" ;
+    skos:prefLabel "Hotel lodging charges"@en ;
+    skos:broader cpi:Concept_11_2_0_1 .
+
 # =============================================================================
 # 2. RDF Data Cube DataStructureDefinition, DataSet & Sample Observations
 # =============================================================================
@@ -1621,6 +3805,7 @@ cpi:MoSPICPICatalog a dcat:Catalog ;
     dcat:dataset cpi:Dataset_all_india_combined_general_2026_sep_oct ;
     dcat:dataset cpi:Dataset_all_india_rural_general_2026_jan_oct ;
     dcat:dataset cpi:Dataset_all_india_urban_general_2026_jan_oct ;
+    dcat:dataset cpi:Dataset_mospi_6states_10divisions_items_2025_2026_nov ;
     dcat:dataset cpi:Dataset_tamil_nadu_combined_food_2026_sep_oct ;
     dcat:dataset cpi:Dataset_tamil_nadu_combined_general_2026_jan_oct ;
     dcat:dataset cpi:Dataset_tamil_nadu_combined_general_2026_oct .
@@ -1693,6 +3878,16 @@ cpi:Dataset_all_india_urban_general_2026_jan_oct a dcat:Dataset, prov:Entity ;
 
 cpi:Dist_all_india_urban_general_2026_jan_oct a dcat:Distribution ;
     dcat:downloadURL "all_india_urban_general_2026_jan_oct.csv" ;
+    dcat:mediaType "text/csv" .
+
+cpi:Dataset_mospi_6states_10divisions_items_2025_2026_nov a dcat:Dataset, prov:Entity ;
+    dcterms:title "mospi_6states_10divisions_items_2025_2026_nov.csv"@en ;
+    dcterms:description "MoSPI CPI (Base 2024=100) item-level series across 6 geographies, 3 sectors, and 10 COICOP divisions for Jan 2025–Nov 2026 (including imputation flags)."@en ;
+    dcterms:publisher "MoSPI eSankhyiki"@en ;
+    dcat:distribution cpi:Dist_mospi_6states_10divisions_items_2025_2026_nov .
+
+cpi:Dist_mospi_6states_10divisions_items_2025_2026_nov a dcat:Distribution ;
+    dcat:downloadURL "mospi_6states_10divisions_items_2025_2026_nov.csv" ;
     dcat:mediaType "text/csv" .
 
 cpi:Dataset_tamil_nadu_combined_food_2026_sep_oct a dcat:Dataset, prov:Entity ;

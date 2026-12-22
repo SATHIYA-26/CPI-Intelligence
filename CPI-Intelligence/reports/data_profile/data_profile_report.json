@@ -1,10 +1,11 @@
 {
-  "generated_at_utc": "2026-12-10T07:27:07.194048+00:00",
-  "total_files": 10,
-  "total_raw_rows": 7265,
-  "exact_cross_file_duplicate_rows": 223,
-  "conflicting_business_keys": 0,
-  "unique_consolidated_rows": 7042,
+  "generated_at_utc": "2026-12-22T16:26:24.624261+00:00",
+  "total_files": 11,
+  "total_raw_rows": 114997,
+  "exact_cross_file_duplicate_rows": 4451,
+  "superseded_revision_rows": 212,
+  "conflicting_business_keys": 212,
+  "unique_consolidated_rows": 110334,
   "files": [
     {
       "filename": "all_india_all_sectors_food_2026_jan_oct.csv",
@@ -903,6 +904,157 @@
         "index_max": 109.22,
         "inflation_min": 2.75,
         "inflation_max": 5.41
+      },
+      "release_status_column_present": false
+    },
+    {
+      "filename": "mospi_6states_10divisions_items_2025_2026_nov.csv",
+      "description": "MoSPI CPI (Base 2024=100) item-level series across 6 geographies, 3 sectors, and 10 COICOP divisions for Jan 2025\u2013Nov 2026 (including imputation flags).",
+      "row_count": 107732,
+      "column_count": 15,
+      "columns": [
+        "base_year",
+        "series",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "division",
+        "group",
+        "class",
+        "sub_class",
+        "item",
+        "code",
+        "index",
+        "inflation",
+        "imputation"
+      ],
+      "schema_matches_expected": true,
+      "dtypes": {
+        "base_year": "int64",
+        "series": "str",
+        "year": "int64",
+        "month": "str",
+        "state": "str",
+        "sector": "str",
+        "division": "str",
+        "group": "str",
+        "class": "str",
+        "sub_class": "str",
+        "item": "str",
+        "code": "string",
+        "index": "float64",
+        "inflation": "float64",
+        "imputation": "str"
+      },
+      "missing_values": {
+        "by_column": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0,
+          "group": 0,
+          "class": 0,
+          "sub_class": 0,
+          "item": 0,
+          "code": 0,
+          "index": 0,
+          "inflation": 56208,
+          "imputation": 0
+        },
+        "missing_required_dimensions": {
+          "base_year": 0,
+          "series": 0,
+          "year": 0,
+          "month": 0,
+          "state": 0,
+          "sector": 0,
+          "division": 0
+        },
+        "missing_numerical_measures": {
+          "index": 0,
+          "inflation": 56208
+        },
+        "missing_hierarchy_metadata": {
+          "group": 0,
+          "class": 0,
+          "sub_class": 0,
+          "item": 0,
+          "code": 0
+        },
+        "missing_imputation_flag": 0
+      },
+      "intra_file_duplicate_rows": 0,
+      "geography_coverage": [
+        "All India",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Jammu And Kashmir",
+        "Karnataka",
+        "Kerala"
+      ],
+      "sector_coverage": [
+        "Combined",
+        "Rural",
+        "Urban"
+      ],
+      "division_coverage": [
+        "Clothing and footwear",
+        "Education services",
+        "Food and beverages",
+        "Health",
+        "Housing, water, electricity, gas and other fuels",
+        "Information and communication",
+        "Paan, tobacco and intoxicants",
+        "Recreation, sport and culture",
+        "Restaurants and accommodation services",
+        "Transport"
+      ],
+      "category_counts": {
+        "groups": 34,
+        "classes": 78,
+        "sub_classes": 137,
+        "items": 272,
+        "codes": 272
+      },
+      "time_period_coverage": {
+        "years": [
+          2025,
+          2026
+        ],
+        "months": [
+          "November",
+          "October",
+          "September",
+          "August",
+          "July",
+          "June",
+          "May",
+          "April",
+          "March",
+          "February",
+          "January",
+          "December"
+        ]
+      },
+      "base_years": [
+        2024
+      ],
+      "series": [
+        "Current"
+      ],
+      "units": {
+        "index": "Index (Base Year 2024 = 100)",
+        "inflation": "Percent (YoY)"
+      },
+      "numerical_ranges": {
+        "index_min": 40.98,
+        "index_max": 261.4,
+        "inflation_min": -59.33,
+        "inflation_max": 208.38
       },
       "release_status_column_present": false
     },

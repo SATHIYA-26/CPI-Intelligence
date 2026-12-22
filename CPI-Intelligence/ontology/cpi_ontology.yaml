@@ -133,6 +133,21 @@ geographies:
   - geography_code: ALL_INDIA
     official_label: "All India"
     geography_type: country
+  - geography_code: ANDHRA_PRADESH
+    official_label: "Andhra Pradesh"
+    geography_type: state
+  - geography_code: GUJARAT
+    official_label: "Gujarat"
+    geography_type: state
+  - geography_code: JAMMU_AND_KASHMIR
+    official_label: "Jammu And Kashmir"
+    geography_type: state
+  - geography_code: KARNATAKA
+    official_label: "Karnataka"
+    geography_type: state
+  - geography_code: KERALA
+    official_label: "Kerala"
+    geography_type: state
   - geography_code: TAMIL_NADU
     official_label: "Tamil Nadu"
     geography_type: state
@@ -168,10 +183,22 @@ aliases:
   - phrase: "all india"
     target_type: geography
     target_id: "ALL_INDIA"
+  - phrase: "all-india"
+    target_type: geography
+    target_id: "ALL_INDIA"
   - phrase: "india"
     target_type: geography
     target_id: "ALL_INDIA"
   - phrase: "national"
+    target_type: geography
+    target_id: "ALL_INDIA"
+  - phrase: "national level"
+    target_type: geography
+    target_id: "ALL_INDIA"
+  - phrase: "nationwide"
+    target_type: geography
+    target_id: "ALL_INDIA"
+  - phrase: "countrywide"
     target_type: geography
     target_id: "ALL_INDIA"
   - phrase: "tamil nadu"
@@ -180,6 +207,24 @@ aliases:
   - phrase: "tn"
     target_type: geography
     target_id: "TAMIL_NADU"
+  - phrase: "andhra pradesh"
+    target_type: geography
+    target_id: "ANDHRA_PRADESH"
+  - phrase: "gujarat"
+    target_type: geography
+    target_id: "GUJARAT"
+  - phrase: "jammu and kashmir"
+    target_type: geography
+    target_id: "JAMMU_AND_KASHMIR"
+  - phrase: "jammu & kashmir"
+    target_type: geography
+    target_id: "JAMMU_AND_KASHMIR"
+  - phrase: "karnataka"
+    target_type: geography
+    target_id: "KARNATAKA"
+  - phrase: "kerala"
+    target_type: geography
+    target_id: "KERALA"
 
   # Sectors
   - phrase: "combined"
@@ -188,7 +233,19 @@ aliases:
   - phrase: "rural"
     target_type: sector
     target_id: "RURAL"
+  - phrase: "villages"
+    target_type: sector
+    target_id: "RURAL"
+  - phrase: "rural areas"
+    target_type: sector
+    target_id: "RURAL"
   - phrase: "urban"
+    target_type: sector
+    target_id: "URBAN"
+  - phrase: "cities"
+    target_type: sector
+    target_id: "URBAN"
+  - phrase: "urban areas"
     target_type: sector
     target_id: "URBAN"
 
@@ -200,6 +257,15 @@ aliases:
     target_type: measure
     target_id: "INFLATION_RATE"
   - phrase: "cpi inflation"
+    target_type: measure
+    target_id: "INFLATION_RATE"
+  - phrase: "price surge"
+    target_type: measure
+    target_id: "INFLATION_RATE"
+  - phrase: "year-over-year price surge"
+    target_type: measure
+    target_id: "INFLATION_RATE"
+  - phrase: "yoy price surge"
     target_type: measure
     target_id: "INFLATION_RATE"
   - phrase: "index"
@@ -216,12 +282,23 @@ aliases:
   - phrase: "general"
     target_type: classification
     target_id: "CPI_GENERAL"
+  - phrase: "cpi (general)"
+    target_type: classification
+    target_id: "CPI_GENERAL"
   - phrase: "general cpi"
     target_type: classification
     target_id: "CPI_GENERAL"
   - phrase: "headline cpi"
     target_type: classification
     target_id: "CPI_GENERAL"
+  - phrase: "headline retail inflation"
+    target_type: classification
+    target_id: "CPI_GENERAL"
+    implied_measure: "INFLATION_RATE"
+  - phrase: "retail inflation"
+    target_type: classification
+    target_id: "CPI_GENERAL"
+    implied_measure: "INFLATION_RATE"
   - phrase: "overall cpi"
     target_type: classification
     target_id: "CPI_GENERAL"
@@ -233,6 +310,12 @@ aliases:
     target_type: classification
     target_id: "01"
   - phrase: "food & beverages"
+    target_type: classification
+    target_id: "01"
+  - phrase: "division 01"
+    target_type: classification
+    target_id: "01"
+  - phrase: "division code 01"
     target_type: classification
     target_id: "01"
   - phrase: "beverages"
@@ -256,7 +339,19 @@ aliases:
   - phrase: "vegetables and pulses"
     target_type: classification
     target_id: "01.1.7"
+  - phrase: "vegetables"
+    target_type: classification
+    target_id: "01.1.7"
+  - phrase: "vegetable"
+    target_type: classification
+    target_id: "01.1.7"
+  - phrase: "veggies"
+    target_type: classification
+    target_id: "01.1.7"
   - phrase: "spices"
+    target_type: classification
+    target_id: "01.1.9.4"
+  - phrase: "spice"
     target_type: classification
     target_id: "01.1.9.4"
   - phrase: "eggs"
