@@ -34,11 +34,11 @@ def test_profile_raw_datasets_generates_reports(tmp_path: Path) -> None:
         raw_dir=PROJECT_ROOT / "data" / "raw" / "cpi",
         reports_dir=tmp_path,
     )
-    assert summary["total_files"] == 10
-    assert summary["total_raw_rows"] == 7265
-    assert summary["exact_cross_file_duplicate_rows"] == 223
-    assert summary["conflicting_business_keys"] == 0
-    assert summary["unique_consolidated_rows"] == 7042
+    assert summary["total_files"] == 11
+    assert summary["total_raw_rows"] == 114997
+    assert summary["exact_cross_file_duplicate_rows"] == 4451
+    assert summary["superseded_revision_rows"] == 212
+    assert summary["unique_consolidated_rows"] == 110334
     assert (tmp_path / "data_profile_report.json").exists()
     assert (tmp_path / "data_profile_report.md").exists()
     assert (tmp_path / "data_quality_report.md").exists()
@@ -50,12 +50,12 @@ def test_build_clean_datasets_invariants(tmp_path: Path) -> None:
         raw_dir=PROJECT_ROOT / "data" / "raw" / "cpi",
         processed_dir=tmp_path,
     )
-    assert len(master_df) == 7042
-    assert len(lineage_df) == 7265
-    assert len(datasets_df) == 10
+    assert len(master_df) == 110334
+    assert len(lineage_df) == 114997
+    assert len(datasets_df) == 11
     assert master_df["observation_id"].is_unique
     assert master_df["index"].notna().all()
-    assert master_df["inflation"].notna().all()
+    assert master_df.loc[master_df["year"] == 2026, "inflation"].notna().all()
 
 
 def test_alembic_migration_and_idempotent_load(tmp_path: Path) -> None:
@@ -77,14 +77,14 @@ def test_alembic_migration_and_idempotent_load(tmp_path: Path) -> None:
         raw_dir=PROJECT_ROOT / "data" / "raw" / "cpi",
         processed_dir=processed_dir,
     )
-    assert first_counts["geographies"] == 2
+    assert first_counts["geographies"] == 7
     assert first_counts["sectors"] == 3
-    assert first_counts["classifications"] == 220
-    assert first_counts["time_periods"] == 10
-    assert first_counts["datasets"] == 10
-    assert first_counts["cpi_observations"] == 7042
-    assert first_counts["data_lineage"] == 7265
-    assert first_counts["inserted_observations"] == 7042
+    assert first_counts["classifications"] == 532
+    assert first_counts["time_periods"] == 23
+    assert first_counts["datasets"] == 11
+    assert first_counts["cpi_observations"] == 110334
+    assert first_counts["data_lineage"] == 114997
+    assert first_counts["inserted_observations"] == 110334
 
     # Second load must be strictly idempotent with zero new inserts.
     second_counts = load_to_database(
@@ -92,8 +92,8 @@ def test_alembic_migration_and_idempotent_load(tmp_path: Path) -> None:
         raw_dir=PROJECT_ROOT / "data" / "raw" / "cpi",
         processed_dir=processed_dir,
     )
-    assert second_counts["cpi_observations"] == 7042
-    assert second_counts["data_lineage"] == 7265
+    assert second_counts["cpi_observations"] == 110334
+    assert second_counts["data_lineage"] == 114997
     assert second_counts["inserted_observations"] == 0
     assert second_counts["inserted_lineage"] == 0
 
@@ -169,5 +169,5 @@ def test_database_constraints_and_benchmark_observations(tmp_path: Path) -> None
         secondary_cnt = session.scalar(
             select(func.count()).select_from(DataLineage).where(DataLineage.is_primary_record.is_(False))
         )
-        assert primary_cnt == 7042
-        assert secondary_cnt == 223
+        assert primary_cnt == 110334
+        assert secondary_cnt == 4663

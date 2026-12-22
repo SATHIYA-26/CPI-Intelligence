@@ -108,7 +108,7 @@ def test_build_knowledge_graph_payload_excludes_numerical_values(tmp_path: Path)
                     "datasets": 10,
                     "aliases": 37,
                     "ambiguous_terms": 11,
-                    "observation_pointers": 7042,
+                    "observation_pointers": 110334,
                 }
             ]
         }
@@ -116,7 +116,7 @@ def test_build_knowledge_graph_payload_excludes_numerical_values(tmp_path: Path)
 
     ontology = load_and_validate_ontology()
     counts = build_knowledge_graph(fake_driver, pg_engine, ontology)
-    assert counts["observation_pointers"] == 7042
+    assert counts["observation_pointers"] == 110334
 
     obs_batches = [
         params["rows"]
@@ -124,7 +124,7 @@ def test_build_knowledge_graph_payload_excludes_numerical_values(tmp_path: Path)
         if "MERGE (o:StatisticalObservation" in query
     ]
     total_obs_rows = sum(len(batch) for batch in obs_batches)
-    assert total_obs_rows == 7042
+    assert total_obs_rows == 110334
 
     sample_row = obs_batches[0][0]
     assert "observation_id" in sample_row
@@ -191,7 +191,7 @@ def test_graph_repository_and_integrity_validation_detects_broken_links(tmp_path
     integrity = validate_graph_integrity(fake_driver, pg_engine)
     assert integrity["valid"] is False
     assert integrity["broken_postgres_links"] == 1
-    assert integrity["missing_from_graph"] == 7042
+    assert integrity["missing_from_graph"] == 110334
 
 
 def test_live_neo4j_graph_build_idempotency_and_integrity() -> None:
@@ -208,8 +208,8 @@ def test_live_neo4j_graph_build_idempotency_and_integrity() -> None:
         counts_second = build_knowledge_graph(driver, pg_engine, ontology)
 
         assert counts_first == counts_second
-        assert counts_first["classifications"] == 220
-        assert counts_first["observation_pointers"] == 7042
+        assert counts_first["classifications"] == 532
+        assert counts_first["observation_pointers"] == 110334
 
         integrity = validate_graph_integrity(driver, pg_engine)
         assert integrity["valid"] is True

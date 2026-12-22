@@ -146,13 +146,13 @@ def test_metadata_health_and_openapi(api_client: TestClient) -> None:
     r_meta = api_client.get("/api/v1/metadata")
     assert r_meta.status_code == 200
     dm = r_meta.json()
-    assert dm["total_observations"] == 7042
-    assert dm["latest_period"] == "2026-10"
-    assert len(dm["geographies"]) == 2
+    assert dm["total_observations"] == 110334
+    assert dm["latest_period"] == "2026-11"
+    assert len(dm["geographies"]) == 7
     assert len(dm["sectors"]) == 3
-    assert len(dm["categories"]) == 220
-    assert len(dm["periods"]) == 10
-    assert len(dm["datasets"]) == 10
+    assert len(dm["categories"]) == 532
+    assert len(dm["periods"]) == 23
+    assert len(dm["datasets"]) == 11
 
     r_health = api_client.get("/api/v1/health")
     assert r_health.status_code == 200

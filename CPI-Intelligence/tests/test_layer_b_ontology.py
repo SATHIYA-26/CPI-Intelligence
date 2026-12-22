@@ -20,16 +20,16 @@ from ontology.rdf_mapper import generate_all_ontology_artifacts
 
 
 def test_ontology_matches_source_classifications_and_rules() -> None:
-    """Ontology taxonomy must exactly match the 220 classifications in cpi_master.csv."""
+    """Ontology taxonomy must contain all classifications in cpi_master.csv plus synthesized ancestors."""
     ontology, ttl_path = generate_all_ontology_artifacts()
-    assert ontology.taxonomy.total_classifications == 220
+    assert ontology.taxonomy.total_classifications == 532
     assert len(ontology.semantic_rules) == 10
     assert ttl_path.exists()
 
     df = pd.read_csv(PROJECT_ROOT / "data" / "processed" / "cpi_master.csv", dtype={"code": "string", "canonical_code": "string"})
     master_codes = set(df["canonical_code"].unique())
     onto_codes = {c.canonical_code for c in ontology.taxonomy.classifications}
-    assert master_codes == onto_codes
+    assert master_codes.issubset(onto_codes)
 
     # Verify measure unit distinction (Rule 1 & 2)
     measures = {m.measure_id: m for m in ontology.measures}
@@ -131,11 +131,11 @@ def test_rdf_turtle_and_semantic_mappings_complete() -> None:
     _, ttl_path = generate_all_ontology_artifacts()
     ttl = ttl_path.read_text(encoding="utf-8")
     assert "a skos:ConceptScheme ;" in ttl
-    assert ttl.count("a skos:Concept ;") == 220
+    assert ttl.count("a skos:Concept ;") == 532
     assert "a qb:DataStructureDefinition ;" in ttl
     assert "a qb:DataSet ;" in ttl
     assert ttl.count("a qb:Observation, prov:Entity ;") == 4
     assert "a dcat:Catalog ;" in ttl
-    assert ttl.count("a dcat:Dataset, prov:Entity ;") == 10
+    assert ttl.count("a dcat:Dataset, prov:Entity ;") == 11
     assert "prov:wasDerivedFrom" in ttl
     assert "prov:wasGeneratedBy cpi:LayerAConsolidationActivity" in ttl

@@ -153,9 +153,9 @@
       "category": "01.1.7.4.1.01",
       "measure": "INFLATION_RATE",
       "period": "2026-10",
-      "expected_value": 116.22,
+      "expected_value": 116.18,
       "release_status": "provisional",
-      "source_file": "all_india_all_sectors_food_2026_jan_oct.csv",
+      "source_file": "mospi_6states_10divisions_items_2025_2026_nov.csv",
       "observation_id": "OBS_2024_CURRENT_2026-10_ALL_INDIA_COMBINED_01.1.7.4.1.01"
     }
   }

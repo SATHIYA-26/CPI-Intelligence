@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T15:22:23.581978+00:00",
+  "generated_at_utc": "2026-12-12T07:07:42.344599+00:00",
   "test_accounting": {
     "planned_test_modules": 7,
     "implemented_test_modules": 7,
@@ -31,14 +31,14 @@
     "unsupported_answer_rate_pct": 0.0,
     "unsupported_answer_definition": "Proportion of all evaluated responses where a non-VALID status contains a fabricated numerical CPI claim.",
     "latency_ms": {
-      "avg_total_ms": 43.23,
-      "p95_total_ms": 51.07,
+      "avg_total_ms": 51.04,
+      "p95_total_ms": 61.63,
       "stage_avg_ms": {
-        "question_understanding": 2.57,
-        "semantic_reasoning": 24.07,
-        "query_planning": 0.05,
-        "retrieval_and_validation": 18.55,
-        "answer_generation": 0.02
+        "question_understanding": 2.62,
+        "semantic_reasoning": 27.84,
+        "query_planning": 0.06,
+        "retrieval_and_validation": 21.43,
+        "answer_generation": 0.03
       }
     }
   },
@@ -56,7 +56,7 @@
         "ollama_used": false,
         "exact_plan_accuracy_pct": 100.0,
         "field_accuracy_pct": 100.0,
-        "avg_total_ms": 41.53,
+        "avg_total_ms": 45.8,
         "fallback_count": 0
       },
       {
@@ -82,7 +82,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 199.49
+      "total_ms": 238.21
     },
     {
       "test_id": "CPI_002",
@@ -92,7 +92,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 49.68
+      "total_ms": 53.69
     },
     {
       "test_id": "CPI_003",
@@ -102,7 +102,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 47.9
+      "total_ms": 48.04
     },
     {
       "test_id": "CPI_004",
@@ -112,7 +112,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 38.53
+      "total_ms": 45.52
     },
     {
       "test_id": "CPI_005",
@@ -122,7 +122,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 45.61
+      "total_ms": 50.5
     },
     {
       "test_id": "CPI_006",
@@ -132,7 +132,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 38.84
+      "total_ms": 52.2
     },
     {
       "test_id": "CPI_007",
@@ -142,7 +142,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 42.58
+      "total_ms": 43.28
     },
     {
       "test_id": "CPI_008",
@@ -152,7 +152,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 49.81
+      "total_ms": 52.33
     },
     {
       "test_id": "CPI_009",
@@ -162,7 +162,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 38.33
+      "total_ms": 44.24
     },
     {
       "test_id": "CPI_010",
@@ -172,7 +172,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 42.64
+      "total_ms": 50.46
     },
     {
       "test_id": "CPI_011",
@@ -182,7 +182,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 41.63
+      "total_ms": 43.34
     },
     {
       "test_id": "CPI_012",
@@ -192,7 +192,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 51.07
+      "total_ms": 43.83
     },
     {
       "test_id": "CPI_013",
@@ -202,7 +202,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 11.03
+      "total_ms": 16.25
     },
     {
       "test_id": "CPI_014",
@@ -212,7 +212,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 42.78
+      "total_ms": 44.36
     },
     {
       "test_id": "CPI_015",
@@ -222,7 +222,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 25.23
+      "total_ms": 33.39
     },
     {
       "test_id": "CPI_016",
@@ -232,7 +232,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 13.9
+      "total_ms": 17.7
     },
     {
       "test_id": "CPI_017",
@@ -242,7 +242,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 22.31
+      "total_ms": 26.0
     },
     {
       "test_id": "CPI_018",
@@ -252,7 +252,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 3.19
+      "total_ms": 4.23
     },
     {
       "test_id": "CPI_019",
@@ -262,7 +262,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 35.78
+      "total_ms": 61.63
     },
     {
       "test_id": "CPI_020",
@@ -272,7 +272,7 @@
       "exact_plan_match": true,
       "field_matches": "8/8",
       "field_diffs": {},
-      "total_ms": 24.28
+      "total_ms": 51.69
     }
   ],
   "observation_results": [
