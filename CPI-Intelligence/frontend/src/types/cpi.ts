@@ -1,5 +1,6 @@
 export type SystemStatus =
   | "VALID"
+  | "PARTIAL_DATA"
   | "NEEDS_CLARIFICATION"
   | "NO_DATA"
   | "INVALID_RESULT"
@@ -46,6 +47,103 @@ export interface ComparisonDelta {
   percent_change: number | null;
 }
 
+export interface AnalyticalFeasibility {
+  feasible_for_statistics: boolean;
+  feasible_for_causation: boolean;
+  observation_count: number;
+  period_coverage: string[];
+  missing_periods: string[];
+  missing_value_count: number;
+  duplicate_count: number;
+  compatible_measures: boolean;
+  component_overlap_detected: boolean;
+  component_overlap_note: string | null;
+  missing_confounders: string[];
+  identification_strategy_available: boolean;
+  blocking_reasons: string[];
+  required_data_notes: string[];
+  warnings: string[];
+}
+
+export interface AnalyticalRegression {
+  dependent_variable: string;
+  independent_variables: string[];
+  model_type: "simple_linear" | "multiple_linear";
+  n_observations: number;
+  slope_coefficients: Record<string, number>;
+  intercept: number;
+  r_squared: number;
+  adjusted_r_squared: number | null;
+  pearson_r: number | null;
+  spearman_rho: number | null;
+  p_values: Record<string, number>;
+  confidence_intervals_95: Record<string, number[]>;
+  residual_std_error: number | null;
+  durbin_watson: number | null;
+  shapiro_p_value: number | null;
+  relationship_direction: "positive" | "negative" | "neutral";
+  relationship_strength: "strong" | "moderate" | "weak";
+  statistically_significant: boolean;
+}
+
+export interface CategoryAssociationItem {
+  classification_code: string;
+  category_label: string;
+  hierarchy_level: string;
+  n_observations: number;
+  pearson_r: number;
+  r_squared: number;
+  p_value: number;
+  slope: number | null;
+}
+
+export interface AnalyticalResult {
+  question_intent: string;
+  method_used: string;
+  observations_analyzed: number;
+  period_range: string | null;
+  geography: string | null;
+  sector: string | null;
+  measure: string | null;
+  unit: string | null;
+  finding: string;
+  relationship_summary: string | null;
+  significance_summary: string | null;
+  interpretation: string;
+  limitations: string[];
+  required_data: string[];
+  conclusion: string;
+  causation_established: boolean;
+  feasibility: AnalyticalFeasibility;
+  regression?: AnalyticalRegression | null;
+  category_rankings?: CategoryAssociationItem[];
+}
+
+export interface ExternalWebSource {
+  title: string;
+  url: string;
+  domain: string;
+  credibility_tier: "official_government_rbi" | "reputed_financial_press" | "unverified";
+  trusted: boolean;
+  extracted_date: string | null;
+  extracted_period: string | null;
+  date_in_scope: boolean;
+  snippet: string;
+  rejection_reason: string | null;
+}
+
+export interface HybridWebEvidence {
+  search_queries: string[];
+  web_available: boolean;
+  web_error: string | null;
+  validated_sources: ExternalWebSource[];
+  rejected_source_count: number;
+  sql_coverage_complete: boolean;
+  missing_sql_notes: string[];
+  synthesis_summary: string;
+  causal_disclaimer: string;
+}
+
 export interface QueryResponse {
   request_id: string;
   status: SystemStatus;
@@ -60,6 +158,7 @@ export interface QueryResponse {
     measure: string | null;
     unit: string | null;
     operation: string;
+    question_intent?: string | null;
   };
   evidence: {
     records: EvidenceRecord[];
@@ -67,6 +166,10 @@ export interface QueryResponse {
     missing_targets: string[];
     partial_comparison: boolean;
     warnings: string[];
+    structured_rows?: Array<Record<string, string | number | null>>;
+    structured_summary_title?: string | null;
+    external_sources?: ExternalWebSource[];
+    hybrid_web?: HybridWebEvidence | null;
   };
   source: {
     publisher: string;
@@ -81,6 +184,7 @@ export interface QueryResponse {
     options: string[];
     preserved_context: Record<string, string>;
   };
+  analysis?: AnalyticalResult | null;
   error: string | null;
 }
 
